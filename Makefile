@@ -119,6 +119,24 @@ sites:
 	$(PY) bam_pipeline.sites.massing_sf_railyards
 	$(PY) bam_pipeline.sites.boundary_central_soma_key_sites
 	$(PY) bam_pipeline.sites.boundary_sf_scan_sites
+	$(PY) bam_pipeline.sites.massing_freedom_west
+	$(PY) bam_pipeline.sites.massing_matson_block
+	$(PY) bam_pipeline.sites.massing_san_francisco_gateway
+	$(PY) bam_pipeline.sites.massing_400_2nd_street
+	$(PY) bam_pipeline.sites.massing_transbay_parcel_f
+	$(PY) bam_pipeline.sites.massing_524_howard
+	$(PY) bam_pipeline.sites.massing_one_oak
+	$(PY) bam_pipeline.sites.massing_98_franklin
+	$(PY) bam_pipeline.sites.massing_598_brannan
+	$(PY) bam_pipeline.sites.massing_725_harrison
+	$(PY) bam_pipeline.sites.massing_530_sansome
+	$(PY) bam_pipeline.sites.massing_536_mission
+	$(PY) bam_pipeline.sites.massing_mission_point
+	$(PY) bam_pipeline.sites.massing_seely_avenue
+	$(PY) bam_pipeline.sites.boundary_santana_row
+	$(PY) bam_pipeline.sites.massing_santana_row
+	$(PY) bam_pipeline.sites.boundary_berkeley_space_center
+	$(PY) bam_pipeline.sites.landuse_berkeley_space_center
 
 photos:
 	$(PY) bam_pipeline.photos

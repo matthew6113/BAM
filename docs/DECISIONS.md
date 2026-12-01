@@ -346,3 +346,39 @@ and One Oak and 98 Franklin at Van Ness and Market. Potrero Yard, an SFMTA bus g
 it can move to Buildings if Matthew prefers. 1338 Mission Street wasn't added: its environmental review was cancelled and its
 authorization withdrawn. None has massing.
 
+
+## 2026-11-23: the Oct 19 pull request closed, its last nine projects added (Matthew)
+
+Matthew: "close #42 and add those nine projects". Pull request #42 (Oct 19, 23 projects) had sat open while most of its
+San Francisco projects reached the map from later research (Oct 21 to Nov 4). It is closed without merging, and the nine
+it alone held are added from a fresh branch: `530-sansome`, `536-mission`, `mission-point`, `seely-avenue`,
+`freedom-circle`, `pleasant-hills`, `santana-row`, `gateway-crossings` and `berkeley-space-center`, with the records,
+boundaries, massing and research notes of the Oct 19 pass. `gateway-crossings` sits inside the mapped
+`santa-clara-station-area` plan; Matthew chose on Oct 19 to draw it as its own project.
+
+Left on the closed branch (`claude/pensive-wozniak-ymmb75`), not carried over: its records, research notes and massing
+for the projects the map already has from the later research (traced or placeholder massing for One Oak, 98 Franklin,
+Transbay Parcel F, 524 Howard, 598 Brannan, 725 Harrison, Freedom West, the Matson Block, 400 2nd Street and San
+Francisco Gateway, none of which has massing on the map). Using that massing means reconciling each with the mapped
+record and boundary first; it is Matthew's call.
+
+## 2026-12-01: massing for ten San Francisco projects (Matthew)
+
+Matthew: "merge #48 and start on the massing for those ten". The ten are One Oak, 98 Franklin, Transbay Parcel F, 524
+Howard, 598 Brannan, 725 Harrison, Freedom West, the Matson Block, 400 2nd Street and San Francisco Gateway, mapped on
+Nov 4 without massing; the closed branch held massing for each. How they were brought over:
+
+- **Current plans, not superseded ones.** The closed branch drew One Oak's tower from the 2017 plans and 725 Harrison
+  from the 2019 plans, because the newer packets couldn't be reached then. Both could on Nov 23, so both are traced from
+  the plans of their current approvals (March 2026 and June 2022).
+- **The documents decide the site.** Transbay Parcel F's and 400 2nd Street's massing didn't fit the mapped outlines; the
+  Planning Commission packets name more lots than the project records did, so the boundaries were corrected.
+- **Buildings follow the project's stage.** Freedom West's envelopes are drawn as in entitlement, like the Railyards' and
+  the Matson Block's, where the closed branch drew them as proposed.
+- **Cameras** come from the closed branch, where they were tuned for these buildings.
+- The mapped records keep their own facts and stage (598 Brannan stays entitled, Freedom West keeps "up to 2,393 homes");
+  where a source document read for the massing settles or adds a doubt, the record says so.
+
+Open for Matthew (details in `docs/official-research/massing-sf-ten-2026-12.md`): the Matson Block's tower is drawn in
+one of the three positions the EIR will study; 98 Franklin is the 2020 design, not the 400-ft revision awaiting its
+development agreement; 524 Howard is a placeholder volume; Freedom West's envelopes fill whole parcels.
