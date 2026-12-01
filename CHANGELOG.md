@@ -3,6 +3,10 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-01 (300 Lake Street re-checked)
+
+- **300-lake-street**: DataSF's Planning records now carry both preliminary project submittals (2026-010218PPS, 2026-010219PPS): opened Nov 23, 2026, status "Accepted", applicant Jim Abrams of J. Abrams Law, P.C. The stage note and timeline now give the filing date and accepted status, and the two DataSF records join the sources. The applicant is a law firm, so `developer` stays empty and in `verify`. `_meta.lastVerified` moves to 2026-12-01 for this record only.
+
 ## 2026-11-23 (300 Lake Street added)
 
 Matthew sent a Chronicle article on a 307-home proposal for the Little Sisters of the Poor property by the Presidio and asked for it on the map. The article could not be opened (the host is not reachable from the session) and nothing from it is used. DataSF's copy of the Planning Department's records ran only to Nov 20, so the project was first added unmapped; Matthew then asked for a direct search, and the two filings were read in the city's Accela public portal (`aca-prod.accela.com/ccsf/`, now listed in `src/projects/official.ts` as the city's own path on a shared vendor host). `_meta.lastVerified` stays 2026-11-23, where the nine-project entry below set it.
