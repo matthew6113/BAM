@@ -4,12 +4,17 @@ The City of Brisbane's corrected revised Notice of Preparation of a Recirculated
 2026, corrected Aug 6; CEQAnet SCH 2022060358, document 5) puts the "Project site" at "a total of
 approximately 153 acres identified in the adopted 1994 Brisbane General Plan as the Quarry Subarea and
 portions of Quarry Road (Figure 2)". Its CEQAnet record lists seven assessor's parcel numbers:
-005-270-110, -100, -090, -080, -070 and 005-260-480, -470 (154 total acres). The boundary is the union of
-those seven parcels in the County of San Mateo parcel layer (data.smcgov.org nr6j-72z7, Public Domain).
+005-270-110, -100, -090, -080, -070 and 005-260-480, -470 (154 total acres); the notice of completion
+filed with it lists four: 005-270-110, -090, -080 and -070, the same four as the first notice of 2022.
 
-The parcels stand in for the "Project Site Boundary" of the notice's Figure 2 (PDF p. 6), which also
-runs along Quarry Road and the proposed secondary access route to South Hill Drive; the file reports
-the acreage of each parcel so the difference from the stated 153 acres can be seen.
+In the County of San Mateo parcel layer (data.smcgov.org nr6j-72z7, Public Domain) the seven parcels
+come to 181.6 acres, well over the stated 153: 005-270-100 is the utility strip that runs off to the
+north-west, and 005-260-470 and -480 are large parcels east of the quarry that Quarry Road crosses, of
+which the project takes only the road. So the boundary drawn is the union of the four quarry parcels
+(the notice's "approximately 146-acre existing quarry property"), which is the main shape of the notice's
+Figure 2, Project Site Map (PDF p. 6). The "portions of Quarry Road", the proposed secondary access route
+to South Hill Drive and the off-site transmission tower are not drawn. The file reports each parcel's
+acreage, including the three left out.
 
     uv run --directory pipeline python -m bam_pipeline.sites.boundary_guadalupe_quarry_innovation_center
 """
@@ -30,12 +35,13 @@ CEQANET = "https://ceqanet.lci.ca.gov/2022060358/5"
 NOP_URL = "https://ceqanet.lci.ca.gov/2022060358/5/Attachment/WghDjT"
 NOP_SHA = "30404f400cf6b7116adfe4e39ed56476b2b33a83694fe35b2cb47dc305a7cbc9"
 STATED_ACRES = 153  # NOP p. 2; the CEQAnet record gives 154 total acres
-APNS = ["005270110", "005270100", "005270090", "005270080", "005270070", "005260480", "005260470"]  # CEQAnet record
+APNS = ["005270110", "005270090", "005270080", "005270070"]  # the quarry property (notice of completion)
+ROAD_APNS = ["005270100", "005260480", "005260470"]  # also on the CEQAnet record; only crossed by roads and utilities
 LANDING = f"{ob.SMC_PARCELS[0]}/d/{ob.SMC_PARCELS[1]}"
 SPEC = {
     "label": "San Mateo County parcels",
     "url": f"{ob.SMC_PARCELS[0]}/resource/{ob.SMC_PARCELS[1]}.json?"
-           + urllib.parse.urlencode({"$where": f"apn in ({ob._sql_list(APNS)})", "$limit": 5000}),
+           + urllib.parse.urlencode({"$where": f"apn in ({ob._sql_list(APNS + ROAD_APNS)})", "$limit": 5000}),
     "landing": LANDING,
     "wkt": {"field": "shape", "crs": "EPSG:2227"},
 }
@@ -54,16 +60,18 @@ def parcel_acres() -> dict[str, float]:
 
 def build() -> None:
     per = parcel_acres()
-    missing = sorted(set(APNS) - set(per))
+    missing = sorted(set(APNS + ROAD_APNS) - set(per))
     if missing:
         raise SystemExit(f"[{PROJECT}] parcels not in the County layer: {missing}")
-    utm = ob._utm_shapes(ob.fetch(PROJECT, SPEC))
+    rows = [r for r in json.loads((ob.RAW / f"{PROJECT}.json").read_text()) if r.get("shape") and r["apn"] in APNS]
+    utm = gpd.GeoSeries([shapely.make_valid(shapely.force_2d(shapely.from_wkt(r["shape"]))) for r in rows],
+                        crs="EPSG:2227").to_crs(tb.UTM)
     site = shapely.union_all(utm.buffer(0.5).to_numpy()).buffer(-0.5).simplify(1.0, preserve_topology=True)
     parts = sorted((round(p.area / tb.ACRE_M2, 2) for p in shapely.get_parts(site)), reverse=True)
     acres = site.area / tb.ACRE_M2
     tb.write(PROJECT, site, {
-        "source": ("County of San Mateo parcels (data.smcgov.org nr6j-72z7): APNs 005-270-070, -080, -090, -100, -110 "
-                   "and 005-260-470, -480, the seven parcels on the CEQAnet record of the City of Brisbane's revised "
+        "source": ("County of San Mateo parcels (data.smcgov.org nr6j-72z7): APNs 005-270-070, -080, -090 and -110, the "
+                   "quarry property, four of the seven parcels on the CEQAnet record of the City of Brisbane's revised "
                    "Notice of Preparation for the Quarry Innovation Center Project (Aug 5, 2026; SCH 2022060358)"),
         "sourceLabel": "San Mateo County parcels",
         "sourceUrl": LANDING,
@@ -72,12 +80,15 @@ def build() -> None:
         "documentSha256": NOP_SHA,
         "accuracy": "approximate",
         "accuracyNote": (
-            "The seven parcels the City's notice of preparation record lists, as the County of San Mateo maps them: "
+            "The four parcels of the quarry property, as the County of San Mateo maps them: "
             f"{acres:,.1f} acres as drawn. The notice gives the project site as approximately {STATED_ACRES} acres "
-            "(154 on the CEQAnet record): the quarry property and portions of Quarry Road. The parcels stand in for "
-            "the Project Site Boundary of the notice's Figure 2, which was not traced. Most of the site stays open: "
-            "the notice says 82 acres would be preserved as open space, and the building, garage and substation sit "
-            "on the quarry floor."),
+            "(154 on the CEQAnet record): the quarry property, which it puts at approximately 146 acres, and portions "
+            "of Quarry Road. The Quarry Road portions, the proposed secondary access route to South Hill Drive and "
+            "the off-site transmission tower in the notice's Figure 2 are not drawn; the other three parcels on the "
+            f"record ({', '.join(f'{a[:3]}-{a[3:6]}-{a[6:]}' for a in ROAD_APNS)}) are left out because the project "
+            "takes only strips of them (all seven come to 181.6 acres). Most of the site stays open: the notice says "
+            "82 acres would be preserved as open space, and the building, garage and substation sit on the quarry "
+            "floor."),
         "license": "Public Domain (County of San Mateo)",
         "features_used": int(len(utm)),
         "parcelAcres": per,

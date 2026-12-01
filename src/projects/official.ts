@@ -89,6 +89,7 @@ const OFFICIAL_PREFIXES = [
   'webapi.legistar.com/v1/santaclara/',
   'webapi.legistar.com/v1/mountainview/',
   'webapi.legistar.com/v1/oakland/',
+  'webapi.legistar.com/v1/sonoma-county/', // County of Sonoma Board of Supervisors
   'webapi.legistar.com/v1/alameda/',
   'd3n9y02raazwpg.cloudfront.net/suisuncityca/', // Suisun City agenda packets
   'd3n9y02raazwpg.cloudfront.net/cityofepa/', // East Palo Alto agenda packets (Granicus)

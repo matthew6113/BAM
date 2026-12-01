@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Bay Area megaprojects: researched project list",
     "preparedBy": "Claude (claude.ai chat) for Matthew Huguet",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-01",
     "notes": [
       "Every figure here came from the listed sources as of the lastVerified date. Items in each project's 'verify' list are known gaps; do not fill them by guessing.",
       "approxCenter values are rough [lon, lat] points for placing a marker only. Real site boundaries must come from official plan documents or parcel data, saved per project with their source.",
@@ -10544,6 +10544,333 @@
         "whether the approved total is 3.18 million sq ft (the City's notices) or about 3.12 million (its own breakdown and the Draft EIR notice)"
       ],
       "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "sonoma-county-administration-center",
+      "name": "County Administration Center Redevelopment",
+      "aliases": [
+        "Sonoma County Government Center",
+        "County Government Center",
+        "County Administration Center Redevelopment Project",
+        "575 Administration Drive"
+      ],
+      "city": "Santa Rosa",
+      "county": "Sonoma",
+      "subregion": "North Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -122.7233,
+        38.4652
+      ],
+      "camera": {
+        "center": [
+          -122.7233,
+          38.4652
+        ],
+        "zoom": 16.3,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "acres": null,
+      "acresNote": "The Draft EIR gives no acreage for the whole project site. It gives approximately 14.6 acres for the residential site east of Ventura Avenue (pp. ES-1 and 2-6), and CEQAnet lists 14.6 total acres. The project boundary of the Draft EIR's Figure 2-2, which also takes in the office site, measures about 27 acres as traced. The site is a part of the County campus, one assessor's parcel (APN 180-030-012) of about 48 acres in the County's parcel layer.",
+      "program": {
+        "homes": 1500,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": 250000,
+        "commercialSqftTotal": null,
+        "retailSqft": 20000,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "Draft EIR (July 2026): an approximately 250,000 sq ft County office building of no more than five stories, with a 3,500 sq ft Board of Supervisors chamber, for up to about 1,200 employees; a single-story Emergency Coordination Center of 7,000 to 13,000 sq ft (up to 263,000 sq ft of County buildings in all, Table 2-1); about 1,050 surface parking stalls under a one-megawatt solar microgrid with battery storage; and, on the residential site, up to 1,500 homes in buildings of up to seven stories (Table 2-1 counts 25 residential buildings) with up to 20,000 sq ft of retail/commercial space. Five County buildings from the 1950s, 185,500 sq ft, would be demolished. The offices are studied at project level; the homes and retail at program level, because no housing application or building layout exists yet. The Board's Aug 18, 2026 staff report describes the homes as \"up to 70 percent\" affordable; the County's Housing Element (Program 4c) counts 200 homes on the campus, at least 180 of them affordable to lower-income households. The Board's Oct 6, 2026 staff report gives the office building as currently planned at approximately 241,320 sq ft for about 890 employees. Earlier figures: the first notice of preparation (Dec 2024) described a 300,000 sq ft office building and up to 1,000 homes."
+      },
+      "developer": "County of Sonoma (Sonoma County Public Infrastructure)",
+      "publicPartners": [
+        "County of Sonoma (lead agency and owner)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The County released the Draft EIR on July 15, 2026 and took comments to Aug 28; the Board of Supervisors, which took original jurisdiction over the review in May 2025, held a hearing on it on Aug 18, 2026. The EIR has not been certified and the project has not been approved. The County land is inside Santa Rosa but the County, not the City, approves the project. Design of the office building is underway (ZGF Architects), and on Oct 6, 2026 the Board awarded McCarthy Building Companies a preconstruction contract.",
+      "timeline": [
+        {
+          "date": "2023-01-31",
+          "event": "Board of Supervisors endorses options for a new County Government Center on the existing campus for further analysis and planning."
+        },
+        {
+          "date": "2024-07-23",
+          "event": "Board approves refinements to the project's scope, including studying housing and mixed-use development alongside the offices, and directs staff to proceed with environmental review."
+        },
+        {
+          "date": "2024-12-10",
+          "event": "Board awards the architecture and engineering contract for the new County Government Center to ZGF Architects."
+        },
+        {
+          "date": "2024-12-24",
+          "event": "The County files a notice of preparation of an EIR (a 300,000 sq ft office building and up to 1,000 homes)."
+        },
+        {
+          "date": "2025-05-13",
+          "event": "Board of Supervisors takes original jurisdiction over the project's environmental review hearings."
+        },
+        {
+          "date": "2025-06-10",
+          "event": "The County recirculates the notice of preparation with a revised project: a 250,000 sq ft office building and up to 1,500 homes. A scoping meeting follows on June 24."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Draft EIR released for comment through Aug 28, 2026."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "Board of Supervisors holds a public hearing on the Draft EIR and directs staff to prepare the Final EIR."
+        },
+        {
+          "date": "2026-10-06",
+          "event": "Board awards McCarthy Building Companies a contract for preconstruction services as construction manager at risk (not to exceed $675,000, plus contingency)."
+        }
+      ],
+      "nextMilestone": "A Board of Supervisors hearing to consider certifying the Final EIR and approving the project, which the Aug 18, 2026 staff report said was scheduled for December 2026. Staff also plan to return to the Board in January or February 2027 with refined cost estimates.",
+      "summary": "Sonoma County's plan to rebuild the southern part of its 1950s administration campus in Santa Rosa: a new County office building of about 250,000 sq ft and an emergency coordination center in place of five aging buildings, and up to 1,500 homes with some shops on County land along Mendocino Avenue. The offices are designed in detail; the housing is studied only in outline, with no building layouts yet. The Draft EIR says construction could start in 2027 at the earliest.",
+      "massingNotes": "Boundary (data/boundaries/sonoma-county-administration-center.geojson, traced): the yellow Project Boundary of the Draft EIR's Figure 2-2, Project Site Location (PDF p. 43), an aerial photo placed on OpenStreetMap building footprints (fit RMS 1.2 m); 27.2 acres as drawn, 99.7% of it inside the County's parcel for APN 180-030-012 (the whole campus, 47.9 acres), which the Draft EIR names. The parcel itself is not used because the project takes only part of it. No massing is drawn: the Draft EIR's Figure 2-3 shows the proposed office building, Emergency Coordination Center and parking lots on the office site, but the housing has no building layouts, and heights are given only in stories (five for the offices, up to seven for the homes).",
+      "officialLinks": [
+        "https://permitsonoma.org/divisions/planning/projectreview/significanteirs",
+        "https://ceqanet.lci.ca.gov/2024121124/4"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2024121124/4",
+        "https://ceqanet.lci.ca.gov/2024121124/4/Attachment/WUGexa",
+        "https://ceqanet.lci.ca.gov/2024121124/4/Attachment/GDKLEz",
+        "https://ceqanet.lci.ca.gov/2024121124/2",
+        "https://ceqanet.lci.ca.gov/2024121124/2/Attachment/TEuoU5",
+        "https://ceqanet.lci.ca.gov/2024121124",
+        "https://ceqanet.lci.ca.gov/Project/2024121124",
+        "https://permitsonoma.org/divisions/planning/projectreview/significanteirs",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14923",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14923/texts/17790",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14923/histories",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14710",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14710/texts/17516",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/14710/histories",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/13507/texts/16092",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/13563/texts/16155",
+        "https://webapi.legistar.com/v1/sonoma-county/matters/12238/texts/14519"
+      ],
+      "verify": [
+        "whether the Board of Supervisors' hearing on the Final EIR and the project is still set for December 2026 (the Aug 18, 2026 staff report's date; no agenda item found yet)",
+        "the acreage of the whole project site: the Draft EIR gives 14.6 acres only for the residential site; the traced boundary measures about 27 acres",
+        "how many homes would be affordable: the Aug 18, 2026 staff report says \"up to 70 percent\", the Draft EIR gives no number",
+        "the office building's size: 250,000 sq ft in the Draft EIR, approximately 241,320 sq ft in the Oct 6, 2026 staff report",
+        "the staff reports and presentations attached to the Board items (sonoma-county.legistar1.com) and the County's public Legistar pages, which could not be opened from here; the Board items were read through the Legistar web API",
+        "the exact motion of July 23, 2024 (\"Approved as amended\"): the minutes were not read"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "san-carlos-northeast-area",
+      "name": "San Carlos Northeast Area Specific Plan",
+      "aliases": [
+        "Northeast Area Specific Plan",
+        "NEASP",
+        "San Carlos Northeast Area"
+      ],
+      "city": "San Carlos",
+      "county": "San Mateo",
+      "subregion": "Peninsula",
+      "category": "buildings",
+      "approxCenter": [
+        -122.264,
+        37.5163
+      ],
+      "camera": {
+        "center": [
+          -122.264,
+          37.5163
+        ],
+        "zoom": 15.2,
+        "pitch": 52,
+        "bearing": -20
+      },
+      "acres": 145,
+      "acresNote": "The City gives the plan area as approximately 145 acres (Draft EIR p. 4; both notices of determination). It is a plan area of many properties, 87 assessor's parcels in the City's list, not one site.",
+      "program": {
+        "homes": 1890,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": 4508000,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "Net new capacity over about 20 years, through 2045, as studied in the Draft EIR (Mar 2026, Table 2.4-1): 1,890 homes (none exist in the area today) and 4,508,000 sq ft of non-residential space. The Final EIR's notice of completion splits the non-residential space into 4,248,000 sq ft of industrial (including R&D), 180,000 sq ft of office and 80,000 sq ft of commercial. Most of the area stays Planned Industrial; about 28 acres are redesignated Mixed-Use at 75 to 90 homes per acre. Base height limits run from 75 to 100 ft, with up to 155 ft above mean sea level in some places through a community benefits program and subject to the San Carlos Airport compatibility plan; buildings within 130 ft of the rear lot line of a single-family home step down to 35 ft. The plan also adds a street from Quarry Road to Bragato Road and remakes Industrial Road as a multi-modal boulevard. These are the figures of the environmental documents; the adopted plan itself could not be opened."
+      },
+      "developer": "Multiple property owners",
+      "publicPartners": [
+        "City of San Carlos"
+      ],
+      "stage": "entitled",
+      "stageNote": "Adopted. The City of San Carlos approved the plan on June 8, 2026 and again on June 22, 2026, after a Final EIR (May 2026), and filed notices of determination on June 9 and June 25; it adopted a statement of overriding considerations for significant air quality and greenhouse gas impacts. A General Plan amendment and rezoning to allow housing were part of the proposal. It is a zoning plan, so each property still needs its own approval.",
+      "timeline": [
+        {
+          "date": "2024-07-02",
+          "event": "The City files a notice of preparation of an EIR for the Northeast Area Specific Plan."
+        },
+        {
+          "date": "2025-05-27",
+          "event": "City Council adopts the 2045 General Plan Reset, whose EIR counted the plan area's expected growth without changing its land uses."
+        },
+        {
+          "date": "2026-03-02",
+          "event": "Draft EIR released for comment through Apr 16, 2026."
+        },
+        {
+          "date": "2026-05-07",
+          "event": "Final EIR filed with the State Clearinghouse."
+        },
+        {
+          "date": "2026-06-08",
+          "event": "The City approves the plan (notice of determination filed June 9)."
+        },
+        {
+          "date": "2026-06-22",
+          "event": "The City's second approval of the plan (notice of determination filed June 25)."
+        }
+      ],
+      "nextMilestone": null,
+      "summary": "A rezoning of about 145 acres of low-rise industrial land in northeast San Carlos, between Old County Road and U.S. 101 south of Belmont Creek, to allow 1,890 homes and about 4.5 million sq ft of new research, industrial and office space over roughly 20 years. It's a zoning plan rather than a single development: each property owner builds under it with its own approvals.",
+      "massingNotes": "Plan-scale: draw the boundary only. Boundary (data/boundaries/san-carlos-northeast-area.geojson, approximate): the County of San Mateo's parcels (data.smcgov.org nr6j-72z7, Public Domain) for the 87 assessor's parcel numbers in the City's list \"Northeast Area Specific Plan - APNs\" (attached to the notices of determination on CEQAnet), joined across the streets between them; 140.0 acres as drawn (124.3 acres of parcels) against the City's approximately 145 acres. The City's own plan-area layer and the plan website could not be reached; the shape matches the Project Boundary of Draft EIR Figure 2.1-3 by eye. No massing is drawn: no invented buildings.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2024070063/5",
+        "https://ceqanet.lci.ca.gov/2024070063/2"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2024070063/5",
+        "https://ceqanet.lci.ca.gov/2024070063/5/Attachment/KoW7AA",
+        "https://ceqanet.lci.ca.gov/2024070063/5/Attachment/VrAgFO",
+        "https://ceqanet.lci.ca.gov/2024070063/4",
+        "https://ceqanet.lci.ca.gov/2024070063/4/Attachment/jd6Zt5",
+        "https://ceqanet.lci.ca.gov/2024070063/3",
+        "https://ceqanet.lci.ca.gov/2024070063/3/Attachment/wRC42Y",
+        "https://ceqanet.lci.ca.gov/2024070063/3/Attachment/W5ABj7",
+        "https://ceqanet.lci.ca.gov/2024070063/2",
+        "https://ceqanet.lci.ca.gov/2024070063/2/Attachment/8egJZ1",
+        "https://ceqanet.lci.ca.gov/2024070063/2/Attachment/GWY7Rc",
+        "https://ceqanet.lci.ca.gov/2024070063",
+        "https://ceqanet.lci.ca.gov/Project/2024070063",
+        "https://data.smcgov.org/d/nr6j-72z7"
+      ],
+      "verify": [
+        "what the City approved on June 8 and on June 22, 2026 (the notices of determination give only the dates: likely the Council's resolutions and the first reading of the zoning, then its second reading), and the resolution and ordinance numbers; the City's agenda system and website could not be opened",
+        "whether the adopted plan's capacity and height limits match the Draft EIR's (1,890 homes; 4,508,000 sq ft; 75 to 100 ft, up to 155 ft with bonuses)",
+        "the plan's affordable housing requirements (not given in the environmental documents read)",
+        "the City's own plan-area boundary (sancarlosnortheastplan.com and the City's GIS could not be reached; the boundary drawn is the listed parcels, 140 acres against the stated 145)",
+        "any development applications filed under the plan since adoption"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "guadalupe-quarry-innovation-center",
+      "name": "Guadalupe Quarry Innovation Center",
+      "aliases": [
+        "Quarry Innovation Center Project",
+        "Guadalupe Quarry Redevelopment Project",
+        "Guadalupe Quarry",
+        "1 Quarry Road"
+      ],
+      "city": "Brisbane",
+      "county": "San Mateo",
+      "subregion": "Peninsula",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4217,
+        37.6835
+      ],
+      "camera": {
+        "center": [
+          -122.4217,
+          37.6835
+        ],
+        "zoom": 15.1,
+        "pitch": 52,
+        "bearing": -20
+      },
+      "acres": 153,
+      "acresNote": "The City's revised notice of preparation (Aug 2026, p. 2) gives the project site as approximately 153 acres: the quarry property, which it puts at approximately 146 acres, and portions of Quarry Road (the CEQAnet record lists 154 acres). The site is in unincorporated San Mateo County, inside Brisbane's sphere of influence; about 104 acres would be annexed to the City.",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": 895000,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": 82,
+        "notes": "Revised notice of preparation (Aug 5, 2026, corrected Aug 6): a two-story light fabrication building of approximately 895,000 sq ft (footprint approximately 448,000 sq ft, maximum height approximately 86 ft) for assembling, processing, treating and packaging, with accessory office, research and development, storage, sales and distribution; a 213,476 sq ft three-level parking garage; a 49.9-megawatt electrical substation and PG&E switching station on about 2.6 acres, fed by new overhead lines from three transmission towers of about 200 ft, one of them off the site; improvements to Quarry Road and a new secondary access road to South Hill Drive. The notice says the project would not include a data center. The quarry would be closed and reclaimed. 82 acres would be preserved as open space: 36 acres under a conservation easement inside the roughly 104 acres to be annexed to Brisbane, and, per the City's project page, 46 acres offered to the County as public open space. The City's project page gives the building as 894,718 sq ft; the CEQAnet record lists 1,694 employees. The notice warns the project may still be refined. Superseded: a three-story, 1,319,000 sq ft warehouse (Draft EIR, Oct 2024), suspended in Feb 2025."
+      },
+      "developer": "Orchard Partners, LLC",
+      "publicPartners": [
+        "City of Brisbane (lead agency)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The City of Brisbane issued a revised notice of preparation of a recirculated Draft EIR on Aug 5, 2026 (corrected Aug 6), scheduled a scoping session for Sept 1 and took comments to Sept 8, 2026. The applications (a General Plan amendment, pre-zoning and a design permit) are under review; no EIR for this scheme has been released and nothing has been approved. Annexation would also need the San Mateo Local Agency Formation Commission, and closing the quarry needs County and state mine-reclamation approvals.",
+      "timeline": [
+        {
+          "date": "2021-07",
+          "event": "Orchard Partners applies to Brisbane for a General Plan amendment and pre-zoning to annex part of the quarry."
+        },
+        {
+          "date": "2022-06-16",
+          "event": "The City issues a first notice of preparation of an EIR."
+        },
+        {
+          "date": "2022-11",
+          "event": "Orchard Partners applies for a design permit for a warehouse; the City reissues the notice of preparation on Dec 15 for a 1,319,000 sq ft warehouse."
+        },
+        {
+          "date": "2024-10-07",
+          "event": "Draft EIR for the warehouse scheme released for comment through Jan 6, 2025."
+        },
+        {
+          "date": "2025-02",
+          "event": "The application and EIR are suspended at the applicant's direction to make way for a new project."
+        },
+        {
+          "date": "2025-11",
+          "event": "Orchard Partners files revised applications for the Quarry Innovation Center: a two-story light fabrication building, a parking garage and a 49.9-megawatt substation."
+        },
+        {
+          "date": "2026-08-05",
+          "event": "The City issues a revised notice of preparation of a recirculated Draft EIR (corrected Aug 6); comments run to Sept 8."
+        },
+        {
+          "date": "2026-09-01",
+          "event": "Scoping session scheduled at Brisbane City Hall."
+        }
+      ],
+      "nextMilestone": "Release of the recirculated Draft EIR for a 45-day review. The City's Nov 2025 update anticipated the Draft EIR in fall 2026; none had been filed with the State Clearinghouse when checked.",
+      "summary": "A plan to close the Guadalupe Quarry on the side of San Bruno Mountain above Brisbane and build one very large two-story building, about 895,000 sq ft, for light fabrication, with a parking garage and its own 49.9-megawatt electrical substation. More than half of the roughly 153-acre site, 82 acres, would be kept as open space, and about 104 acres would be annexed to Brisbane. It replaces an earlier warehouse proposal for the same site.",
+      "massingNotes": "Boundary (data/boundaries/guadalupe-quarry-innovation-center.geojson, approximate): the County of San Mateo's parcels (data.smcgov.org nr6j-72z7, Public Domain) for the four APNs of the quarry property (005-270-070, -080, -090 and -110), 144.3 acres as drawn against the City's approximately 153 acres for the project site (approximately 146 for the quarry property). The portions of Quarry Road, the proposed secondary access route to South Hill Drive and the off-site transmission tower shown in the notice of preparation's Figure 2 are not drawn; the three other parcels on the CEQAnet record are left out because the project takes only strips of them. No massing is drawn: Figure 2 shows the proposed building footprints (light fabrication building, parking garage, substation, switching station), and the notice gives the building's height (approximately 86 ft), so a massing could be traced from it later, but the notice says the project may still be refined.",
+      "officialLinks": [
+        "https://www.brisbaneca.gov/Facilities/Facility/Details/Guadalupe-Quarry-Redevelopment-Project-29",
+        "https://ceqanet.lci.ca.gov/2022060358/5"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2022060358/5",
+        "https://ceqanet.lci.ca.gov/2022060358/5/Attachment/WghDjT",
+        "https://ceqanet.lci.ca.gov/2022060358/5/Attachment/Ay3Zwd",
+        "https://ceqanet.lci.ca.gov/2022060358/3",
+        "https://ceqanet.lci.ca.gov/2022060358/2",
+        "https://ceqanet.lci.ca.gov/2022060358",
+        "https://ceqanet.lci.ca.gov/Project/2022060358",
+        "https://www.brisbaneca.gov/Facilities/Facility/Details/Guadalupe-Quarry-Redevelopment-Project-29",
+        "https://data.smcgov.org/d/nr6j-72z7"
+      ],
+      "verify": [
+        "whether the recirculated Draft EIR has been released (the City anticipated fall 2026; CEQAnet showed nothing after the Aug 2026 notice)",
+        "the building's size: approximately 895,000 sq ft in the notice of preparation, 894,718 sq ft on the City's project page",
+        "the project site line along Quarry Road and the secondary access route (not drawn; the boundary is the four quarry parcels, 144.3 acres against the stated 153)",
+        "the parcel list: the CEQAnet record names seven APNs, the notice of completion four",
+        "the Quarry Road plan set (May 8, 2026) on the City's project page, not opened"
+      ],
+      "lastVerified": "2026-12-01"
     }
   ]
 }
