@@ -1,0 +1,1322 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "725-harrison",
+  "illustrative": true,
+  "summary": "Illustrative massing: the approved 14-story, 185-ft office building traced from the floor plates of the plan set approved in June 2022, in four tiers that step back from Harrison Street, as its western and eastern portions. The 2022 plans fill the gap the 2019 design left at 759 Harrison Street. Terraces, open spaces and mechanical screens (to 205 and 198 ft) are not drawn, and nothing is drawn on the affordable housing lot.",
+  "note": "The approved building as simple volumes at its floor and roof heights, not the final design.",
+  "sourceUrl": "https://citypln-m-extnl.sfgov.org/Commissions/CPC/6_16_2022/Commission%20Packet/2005.0759ENXOFACUA-02VAR-03.pdf",
+  "sourceLabel": "Planning Commission packet, June 2022 (PDF)",
+  "approvalSourceUrl": "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/20220616_cal_min.pdf",
+  "registrationSourceUrl": "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2005.0759ENXOFAVAR.pdf",
+  "georeference": {
+   "floor_plans": {
+    "scale_m_per_unit": 0.04512,
+    "rotation_deg": 45.211,
+    "rms_m": 0.12,
+    "controls": [
+     {
+      "label": "4th and Harrison streets (lot 152)",
+      "residual_m": 0.14
+     },
+     {
+      "label": "4th and Perry streets (lot 152)",
+      "residual_m": 0.13
+     },
+     {
+      "label": "Harrison Street frontage of the former lot 113, midpoint",
+      "residual_m": 0.06
+     }
+    ]
+   },
+   "feet_per_px": 0.148,
+   "render_dpi": 144,
+   "plates_2022_on_2019": {
+    "L3": {
+     "page": 260,
+     "page_2019": 361,
+     "scale_x": 2.9269,
+     "scale_y": 2.9396
+    },
+    "L7": {
+     "page": 262,
+     "page_2019": 363,
+     "scale_x": 2.931,
+     "scale_y": 2.9544
+    },
+    "L11": {
+     "page": 264,
+     "page_2019": 365,
+     "scale_x": 2.9122,
+     "scale_y": 2.9424
+    },
+    "L14": {
+     "page": 266,
+     "page_2019": 367,
+     "scale_x": 2.8857,
+     "scale_y": 2.9045
+    }
+   },
+   "method": "Each 2022 floor plate fitted to the extent of the same plate in the 2019 plan set (same sheets, full size); the 2019 sheets' 4th Street, Harrison Street and Perry Street property lines and the notch around lot 113 matched to DataSF parcel vertices (lot 152, and lot 113 before its 2022 merger) by a least-squares similarity."
+  },
+  "license": "Footprints: traced from public SF Planning documents. Georeference: DataSF parcels (ODC-PDDL)."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Western portion, floors 1 to 6",
+    "stage": "entitled",
+    "height_ft": 80,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 3 (floors 2 to 6 are the same) floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The western portion of the 14-story, 185-ft office building, floors 1 to 6, drawn as the level 3 (floors 2 to 6 are the same) plate up to 80 ft."
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -122.3982717,
+        37.7811373
+       ],
+       [
+        -122.3982933,
+        37.7811563
+       ],
+       [
+        -122.3982592,
+        37.7811832
+       ],
+       [
+        -122.3982315,
+        37.781161
+       ],
+       [
+        -122.3982705,
+        37.7811312
+       ],
+       [
+        -122.3982717,
+        37.7811373
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3991075,
+        37.781005
+       ],
+       [
+        -122.3991262,
+        37.7809897
+       ],
+       [
+        -122.399135,
+        37.7809975
+       ],
+       [
+        -122.3990861,
+        37.7810394
+       ],
+       [
+        -122.3990507,
+        37.7810407
+       ],
+       [
+        -122.3990563,
+        37.7810629
+       ],
+       [
+        -122.3986001,
+        37.7814197
+       ],
+       [
+        -122.3984779,
+        37.7813356
+       ],
+       [
+        -122.3984274,
+        37.7813174
+       ],
+       [
+        -122.3983906,
+        37.781288
+       ],
+       [
+        -122.3984808,
+        37.7812149
+       ],
+       [
+        -122.3985441,
+        37.781215
+       ],
+       [
+        -122.3986055,
+        37.7812084
+       ],
+       [
+        -122.3986284,
+        37.7812006
+       ],
+       [
+        -122.3986333,
+        37.781203
+       ],
+       [
+        -122.3986804,
+        37.7811944
+       ],
+       [
+        -122.3987861,
+        37.7811636
+       ],
+       [
+        -122.3989227,
+        37.781105
+       ],
+       [
+        -122.3991075,
+        37.781005
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3987841,
+        37.780726
+       ],
+       [
+        -122.3988446,
+        37.7806825
+       ],
+       [
+        -122.3988447,
+        37.7806825
+       ],
+       [
+        -122.3987154,
+        37.7808006
+       ],
+       [
+        -122.3985949,
+        37.7808844
+       ],
+       [
+        -122.3985832,
+        37.7808866
+       ],
+       [
+        -122.3986464,
+        37.7808375
+       ],
+       [
+        -122.3986453,
+        37.7808345
+       ],
+       [
+        -122.3986607,
+        37.7808315
+       ],
+       [
+        -122.3986601,
+        37.7808227
+       ],
+       [
+        -122.3986729,
+        37.7808194
+       ],
+       [
+        -122.3987068,
+        37.7807926
+       ],
+       [
+        -122.3987048,
+        37.7807875
+       ],
+       [
+        -122.3987338,
+        37.7807713
+       ],
+       [
+        -122.3987481,
+        37.7807489
+       ],
+       [
+        -122.3987688,
+        37.7807514
+       ],
+       [
+        -122.3987841,
+        37.780726
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3991873,
+        37.7806106
+       ],
+       [
+        -122.3992666,
+        37.7806781
+       ],
+       [
+        -122.3992744,
+        37.7806801
+       ],
+       [
+        -122.3993632,
+        37.780754
+       ],
+       [
+        -122.3993632,
+        37.780754
+       ],
+       [
+        -122.3992594,
+        37.7807174
+       ],
+       [
+        -122.3991958,
+        37.7806359
+       ],
+       [
+        -122.3991406,
+        37.7805791
+       ],
+       [
+        -122.3991444,
+        37.7805763
+       ],
+       [
+        -122.3991693,
+        37.7805961
+       ],
+       [
+        -122.3991723,
+        37.7806059
+       ],
+       [
+        -122.3991873,
+        37.7806106
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Eastern portion, floors 1 to 6",
+    "stage": "entitled",
+    "height_ft": 80,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 3 (floors 2 to 6 are the same) floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The eastern portion of the 14-story, 185-ft office building, floors 1 to 6, drawn as the level 3 (floors 2 to 6 are the same) plate up to 80 ft."
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -122.398382,
+        37.7815827
+       ],
+       [
+        -122.3984437,
+        37.7815452
+       ],
+       [
+        -122.3984449,
+        37.7815506
+       ],
+       [
+        -122.3983663,
+        37.7816126
+       ],
+       [
+        -122.3983615,
+        37.7816121
+       ],
+       [
+        -122.398323,
+        37.7816397
+       ],
+       [
+        -122.3983259,
+        37.7816446
+       ],
+       [
+        -122.3981759,
+        37.7817639
+       ],
+       [
+        -122.3981662,
+        37.7817622
+       ],
+       [
+        -122.3981398,
+        37.781783
+       ],
+       [
+        -122.3978524,
+        37.7815536
+       ],
+       [
+        -122.3978548,
+        37.7815514
+       ],
+       [
+        -122.3979258,
+        37.7815862
+       ],
+       [
+        -122.3979897,
+        37.781608
+       ],
+       [
+        -122.3980887,
+        37.7816279
+       ],
+       [
+        -122.3981717,
+        37.781631
+       ],
+       [
+        -122.3982308,
+        37.781627
+       ],
+       [
+        -122.3983024,
+        37.7816113
+       ],
+       [
+        -122.398382,
+        37.7815827
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3978695,
+        37.7814504
+       ],
+       [
+        -122.3978695,
+        37.7814503
+       ],
+       [
+        -122.3980223,
+        37.7813262
+       ],
+       [
+        -122.3980239,
+        37.7813348
+       ],
+       [
+        -122.3980036,
+        37.7813438
+       ],
+       [
+        -122.3979545,
+        37.7814069
+       ],
+       [
+        -122.3978695,
+        37.7814504
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3982139,
+        37.7812207
+       ],
+       [
+        -122.3981697,
+        37.7812101
+       ],
+       [
+        -122.3982315,
+        37.781161
+       ],
+       [
+        -122.3982592,
+        37.7811832
+       ],
+       [
+        -122.3982139,
+        37.7812207
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Western portion, floors 7 to 10",
+    "stage": "entitled",
+    "height_ft": 132,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 7 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The western portion of the 14-story, 185-ft office building, floors 7 to 10, drawn as the level 7 plate up to 132 ft."
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -122.3985487,
+        37.7814142
+       ],
+       [
+        -122.3985498,
+        37.7814081
+       ],
+       [
+        -122.3985235,
+        37.7813941
+       ],
+       [
+        -122.3984338,
+        37.7813225
+       ],
+       [
+        -122.3984339,
+        37.7813225
+       ],
+       [
+        -122.3984759,
+        37.7813374
+       ],
+       [
+        -122.3986008,
+        37.7814236
+       ],
+       [
+        -122.3985809,
+        37.7814399
+       ],
+       [
+        -122.3985487,
+        37.7814142
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3991803,
+        37.7806557
+       ],
+       [
+        -122.3991338,
+        37.7805765
+       ],
+       [
+        -122.3991339,
+        37.7805764
+       ],
+       [
+        -122.3991933,
+        37.7806373
+       ],
+       [
+        -122.3992543,
+        37.7807158
+       ],
+       [
+        -122.3991973,
+        37.7807094
+       ],
+       [
+        -122.3991803,
+        37.7806557
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Eastern portion, floors 7 to 10",
+    "stage": "entitled",
+    "height_ft": 132,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 7 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The eastern portion of the 14-story, 185-ft office building, floors 7 to 10, drawn as the level 7 plate up to 132 ft."
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -122.3984587,
+        37.7814902
+       ],
+       [
+        -122.3985487,
+        37.7814142
+       ],
+       [
+        -122.3985809,
+        37.7814399
+       ],
+       [
+        -122.3985039,
+        37.7815017
+       ],
+       [
+        -122.3983805,
+        37.7815806
+       ],
+       [
+        -122.3982885,
+        37.7816123
+       ],
+       [
+        -122.3982301,
+        37.7816246
+       ],
+       [
+        -122.3981151,
+        37.7816274
+       ],
+       [
+        -122.3980466,
+        37.7816185
+       ],
+       [
+        -122.3979496,
+        37.7815924
+       ],
+       [
+        -122.3979497,
+        37.7815923
+       ],
+       [
+        -122.3980523,
+        37.7816086
+       ],
+       [
+        -122.3981227,
+        37.7816108
+       ],
+       [
+        -122.3982261,
+        37.7815978
+       ],
+       [
+        -122.3983159,
+        37.7815689
+       ],
+       [
+        -122.398377,
+        37.7815395
+       ],
+       [
+        -122.3984587,
+        37.7814902
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.397967,
+        37.7813956
+       ],
+       [
+        -122.3980069,
+        37.7813451
+       ],
+       [
+        -122.3980284,
+        37.7813356
+       ],
+       [
+        -122.3980062,
+        37.7813769
+       ],
+       [
+        -122.397967,
+        37.7813956
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -122.3985234,
+        37.7813939
+       ],
+       [
+        -122.3985233,
+        37.781394
+       ],
+       [
+        -122.3984398,
+        37.7813601
+       ],
+       [
+        -122.3983772,
+        37.7813014
+       ],
+       [
+        -122.3984337,
+        37.7813224
+       ],
+       [
+        -122.3985234,
+        37.7813939
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Western portion, floors 11 to 13",
+    "stage": "entitled",
+    "height_ft": 171,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 11 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The western portion of the 14-story, 185-ft office building, floors 11 to 13, drawn as the level 11 plate up to 171 ft."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3989817,
+       37.7810547
+      ],
+      [
+       -122.3991078,
+       37.7809979
+      ],
+      [
+       -122.3991078,
+       37.780998
+      ],
+      [
+       -122.3990756,
+       37.7810201
+      ],
+      [
+       -122.3989719,
+       37.7810767
+      ],
+      [
+       -122.3988448,
+       37.7811365
+      ],
+      [
+       -122.3987738,
+       37.7811638
+      ],
+      [
+       -122.3986562,
+       37.7811959
+      ],
+      [
+       -122.398569,
+       37.7812089
+      ],
+      [
+       -122.3984807,
+       37.7812109
+      ],
+      [
+       -122.3983871,
+       37.7812852
+      ],
+      [
+       -122.3982595,
+       37.7811834
+      ],
+      [
+       -122.3982965,
+       37.7811542
+      ],
+      [
+       -122.3982732,
+       37.7811338
+      ],
+      [
+       -122.3982796,
+       37.7811237
+      ],
+      [
+       -122.3983713,
+       37.7810564
+      ],
+      [
+       -122.3983705,
+       37.7810519
+      ],
+      [
+       -122.398435,
+       37.781001
+      ],
+      [
+       -122.3984625,
+       37.781004
+      ],
+      [
+       -122.3984647,
+       37.7809792
+      ],
+      [
+       -122.3984816,
+       37.7809659
+      ],
+      [
+       -122.3985726,
+       37.7808975
+      ],
+      [
+       -122.3987736,
+       37.7807624
+      ],
+      [
+       -122.3987736,
+       37.7807624
+      ],
+      [
+       -122.3987447,
+       37.780802
+      ],
+      [
+       -122.3986436,
+       37.7808651
+      ],
+      [
+       -122.3985961,
+       37.7809026
+      ],
+      [
+       -122.3985498,
+       37.7809492
+      ],
+      [
+       -122.3984869,
+       37.781034
+      ],
+      [
+       -122.3984551,
+       37.7811007
+      ],
+      [
+       -122.3984505,
+       37.7811209
+      ],
+      [
+       -122.3985088,
+       37.7811385
+      ],
+      [
+       -122.3985836,
+       37.781148
+      ],
+      [
+       -122.3986377,
+       37.7811474
+      ],
+      [
+       -122.3987147,
+       37.7811352
+      ],
+      [
+       -122.3988071,
+       37.781114
+      ],
+      [
+       -122.3988259,
+       37.7811017
+      ],
+      [
+       -122.3988334,
+       37.7811064
+      ],
+      [
+       -122.39891,
+       37.7810824
+      ],
+      [
+       -122.3989817,
+       37.7810547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Eastern portion, floors 11 to 13",
+    "stage": "entitled",
+    "height_ft": 171,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 11 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The eastern portion of the 14-story, 185-ft office building, floors 11 to 13, drawn as the level 11 plate up to 171 ft."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3982144,
+       37.781221
+      ],
+      [
+       -122.3982595,
+       37.7811834
+      ],
+      [
+       -122.3983871,
+       37.7812852
+      ],
+      [
+       -122.3983664,
+       37.7813015
+      ],
+      [
+       -122.3983645,
+       37.7812916
+      ],
+      [
+       -122.3983323,
+       37.7812815
+      ],
+      [
+       -122.3983309,
+       37.7812698
+      ],
+      [
+       -122.3983243,
+       37.78127
+      ],
+      [
+       -122.3982929,
+       37.7812495
+      ],
+      [
+       -122.3982546,
+       37.7812341
+      ],
+      [
+       -122.3981341,
+       37.7813425
+      ],
+      [
+       -122.3980791,
+       37.7813541
+      ],
+      [
+       -122.3980082,
+       37.7813804
+      ],
+      [
+       -122.3980236,
+       37.7813477
+      ],
+      [
+       -122.398049,
+       37.7813125
+      ],
+      [
+       -122.39816,
+       37.7812181
+      ],
+      [
+       -122.3981759,
+       37.7812106
+      ],
+      [
+       -122.3982144,
+       37.781221
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Western portion, floor 14",
+    "stage": "entitled",
+    "height_ft": 185,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 14 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The top floor of the western portion of the building, up to the 185-ft roof; the mechanical screen above it rises to 205 ft."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3989884,
+       37.7805664
+      ],
+      [
+       -122.3990606,
+       37.7805094
+      ],
+      [
+       -122.3991194,
+       37.7805646
+      ],
+      [
+       -122.3991676,
+       37.7806348
+      ],
+      [
+       -122.3991978,
+       37.7807118
+      ],
+      [
+       -122.3992666,
+       37.7807219
+      ],
+      [
+       -122.3993155,
+       37.7807362
+      ],
+      [
+       -122.3993607,
+       37.7807555
+      ],
+      [
+       -122.39941,
+       37.7807882
+      ],
+      [
+       -122.3993791,
+       37.7807849
+      ],
+      [
+       -122.3993816,
+       37.7808096
+      ],
+      [
+       -122.3993679,
+       37.7808215
+      ],
+      [
+       -122.3993368,
+       37.7808208
+      ],
+      [
+       -122.3993345,
+       37.7808462
+      ],
+      [
+       -122.3992507,
+       37.7809073
+      ],
+      [
+       -122.3991584,
+       37.7809652
+      ],
+      [
+       -122.3990493,
+       37.7810213
+      ],
+      [
+       -122.3989087,
+       37.7810802
+      ],
+      [
+       -122.3988327,
+       37.781104
+      ],
+      [
+       -122.3988262,
+       37.7810983
+      ],
+      [
+       -122.3988061,
+       37.7811117
+      ],
+      [
+       -122.3987684,
+       37.7811215
+      ],
+      [
+       -122.3986373,
+       37.781145
+      ],
+      [
+       -122.3985838,
+       37.7811456
+      ],
+      [
+       -122.3985314,
+       37.7811403
+      ],
+      [
+       -122.3984527,
+       37.7811191
+      ],
+      [
+       -122.3984897,
+       37.781035
+      ],
+      [
+       -122.398526,
+       37.780983
+      ],
+      [
+       -122.3985763,
+       37.7809249
+      ],
+      [
+       -122.3986727,
+       37.7808472
+      ],
+      [
+       -122.3987472,
+       37.7808034
+      ],
+      [
+       -122.3987954,
+       37.7807487
+      ],
+      [
+       -122.3988897,
+       37.7806559
+      ],
+      [
+       -122.3989711,
+       37.7805867
+      ],
+      [
+       -122.3989884,
+       37.7805664
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Eastern portion, floor 14",
+    "stage": "entitled",
+    "height_ft": 185,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Office, with PDR space, shops, child care and indoor public open space",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the level 14 floor plate traced from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, environmental checklist Exhibits 7, 9, 11 and 13 (PDF pp. 260-266, floor plans of the Revised Project); heights from the Planning Commission packet, Record No. 2005.0759ENX/OFA/CUA-02/VAR-03 (725 Harrison Street), hearing June 16, 2022, draft motion and Harrison Street elevation (PDF p. 267), approved June 16, 2022 (Motion 21128); floor levels from the building section of the Planning Commission packet, Record No. 2005.0759ENX/OFA/VAR-02 (725 Harrison Street), hearing Dec 12, 2019 (PDF p. 356)",
+    "note": "The top floor of the eastern portion of the building, up to the 185-ft roof; the mechanical screen above it rises to 198 ft."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3984707,
+       37.7813748
+      ],
+      [
+       -122.398548,
+       37.7814136
+      ],
+      [
+       -122.3984813,
+       37.7814734
+      ],
+      [
+       -122.3984246,
+       37.7815127
+      ],
+      [
+       -122.3983899,
+       37.7815344
+      ],
+      [
+       -122.3983743,
+       37.7815382
+      ],
+      [
+       -122.3983449,
+       37.7815556
+      ],
+      [
+       -122.3983313,
+       37.7815574
+      ],
+      [
+       -122.3982967,
+       37.7815787
+      ],
+      [
+       -122.3982097,
+       37.7816041
+      ],
+      [
+       -122.3981006,
+       37.7816136
+      ],
+      [
+       -122.3980569,
+       37.7816084
+      ],
+      [
+       -122.3980513,
+       37.7816124
+      ],
+      [
+       -122.3980456,
+       37.7816083
+      ],
+      [
+       -122.397981,
+       37.781598
+      ],
+      [
+       -122.3978992,
+       37.7815743
+      ],
+      [
+       -122.3978017,
+       37.7815131
+      ],
+      [
+       -122.3978049,
+       37.7815078
+      ],
+      [
+       -122.3977996,
+       37.7815031
+      ],
+      [
+       -122.3978358,
+       37.781474
+      ],
+      [
+       -122.3978433,
+       37.7814769
+      ],
+      [
+       -122.397875,
+       37.7814519
+      ],
+      [
+       -122.3979443,
+       37.7814122
+      ],
+      [
+       -122.3980528,
+       37.7813649
+      ],
+      [
+       -122.3981358,
+       37.7813446
+      ],
+      [
+       -122.3982556,
+       37.7812364
+      ],
+      [
+       -122.3982921,
+       37.7812524
+      ],
+      [
+       -122.3983235,
+       37.7812726
+      ],
+      [
+       -122.398329,
+       37.7812717
+      ],
+      [
+       -122.3983293,
+       37.7812833
+      ],
+      [
+       -122.3983637,
+       37.7812934
+      ],
+      [
+       -122.3983635,
+       37.7812976
+      ],
+      [
+       -122.3984205,
+       37.7813415
+      ],
+      [
+       -122.3984298,
+       37.7813588
+      ],
+      [
+       -122.3984413,
+       37.781368
+      ],
+      [
+       -122.3984707,
+       37.7813748
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

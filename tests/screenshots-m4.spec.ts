@@ -79,6 +79,16 @@ for (const [n, id] of [
   ['56', 'santana-row'],
   ['57', 'gateway-crossings'],
   ['58', 'berkeley-space-center'],
+  ['59', 'one-oak'],
+  ['60', '98-franklin'],
+  ['61', 'transbay-parcel-f'],
+  ['62', '524-howard'],
+  ['63', '598-brannan'],
+  ['64', '725-harrison'],
+  ['65', 'freedom-west'],
+  ['66', 'matson-block'],
+  ['67', '400-2nd-street'],
+  ['68', 'san-francisco-gateway'],
 ] as const) {
   test(`${n} landed: ${id}`, async ({ page }) => {
     const errors = collectErrors(page);
