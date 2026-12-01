@@ -5,7 +5,7 @@ says what changed, why and against which source. Code changes live in git histor
 
 ## 2026-12-01 (massing for ten San Francisco projects; two boundaries corrected)
 
-Matthew asked to "start on the massing for those ten": the San Francisco projects the map drew as boundaries only since Nov 4, for which the closed pull request #42 held traced massing. Each was rebuilt from its source document (read Nov 23; no press), checked against the mapped record and boundary, and brought over under the mapped id. What was checked, with quotes, is in `docs/official-research/massing-sf-ten-2026-12.md`; the Oct 19 pass's research notes for these sites are now in `docs/official-research/` too. No `lastVerified` date moves: the projects' status wasn't re-checked. 53 of the 94 projects now have massing.
+Matthew asked to "start on the massing for those ten": the San Francisco projects the map drew as boundaries only since Nov 4, for which the closed pull request #42 held traced massing. Each was rebuilt from its source document (read Nov 23; no press), checked against the mapped record and boundary, and brought over under the mapped id. What was checked, with quotes, is in `docs/official-research/massing-sf-ten-2026-12.md`; the Oct 19 pass's research notes for these sites are now in `docs/official-research/` too. No `lastVerified` date moves: the projects' status wasn't re-checked. 53 of the map's projects now have massing.
 
 Boundaries corrected:
 - **transbay-parcel-f**: the site is the four lots of the Planning Commission's Jan 9, 2020 approvals, Block 3721 lots 016, 135, 136 and 138, "totaling 32,229 square feet (0.74 acres)" (https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2016-013312DNXCUAOFAVARSHDPCAMAPGPA_DRAFT.pdf). The map had lots 016 and 136 only (0.50 acres), from the Planning Department's project records. `acres` 0.5 to 0.74; the lots `verify` item is settled.
@@ -24,6 +24,16 @@ Massing added (all labelled illustrative):
 - **san-francisco-gateway**: the two buildings over their lots at 97 ft, from the Draft EIR (https://ceqanet.lci.ca.gov/2022030286/2/Attachment/fYSuZM).
 
 Also: the ten records' cameras now frame the buildings (they were set for flat outlines), and each record's `massingNotes` and `sources` name the document its massing comes from.
+
+## 2026-12-01 (300 Lake Street re-checked)
+
+- **300-lake-street**: DataSF's Planning records now carry both preliminary project submittals (2026-010218PPS, 2026-010219PPS): opened Nov 23, 2026, status "Accepted", applicant Jim Abrams of J. Abrams Law, P.C. The stage note and timeline now give the filing date and accepted status, and the two DataSF records join the sources. The applicant is a law firm, so `developer` stays empty and in `verify`. `_meta.lastVerified` moves to 2026-12-01 for this record only.
+
+## 2026-11-23 (300 Lake Street added)
+
+Matthew sent a Chronicle article on a 307-home proposal for the Little Sisters of the Poor property by the Presidio and asked for it on the map. The article could not be opened (the host is not reachable from the session) and nothing from it is used. DataSF's copy of the Planning Department's records ran only to Nov 20, so the project was first added unmapped; Matthew then asked for a direct search, and the two filings were read in the city's Accela public portal (`aca-prod.accela.com/ccsf/`, now listed in `src/projects/official.ts` as the city's own path on a shared vendor host). `_meta.lastVerified` stays 2026-11-23, where the nine-project entry below set it.
+
+- **300-lake-street** (new, buildings): proposed. 307 homes on the approximately 6.14-acre Little Sisters of the Poor site at 300 Lake Street after demolition of the existing structures: a 262-unit rental building fronting Lake Street with below-grade parking and 45 for-sale detached townhomes, 10% (about 31) affordable at 50% AMI; 438,925 sq ft residential, up to 8 stories, 352 parking spaces. Two preliminary project submittals, both "Submitted": 2026-010218PPS (Government Code 65941.1, standards fixed as of Nov 23, 2026) and 2026-010219PPS (notice of intent under 65913.4). Neither is a development application. Applicant not shown on the public pages, so `developer` is empty and in `verify`. Boundary: lot 1354/001 from DataSF parcels, official (6.2 acres as drawn; 6.14 stated). No massing: no plans.
 
 ## 2026-11-23 (nine projects carried over from the Oct 19 pass)
 
