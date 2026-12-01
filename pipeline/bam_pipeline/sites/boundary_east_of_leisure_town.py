@@ -8,7 +8,7 @@ hatched in blue-grey. Together they are the 601-acre project site: a block east 
 north of Hawkins Road, and a second one south of Fry Road beside the railroad.
 
 1. The page is rendered at 300 px per inch (the scan's own resolution; about 4.4 m per pixel on the
-   ground) and the grey fill and the hatch are picked by colour inside the map frame (hatch areas count only where they touch the grey sites).
+   ground) and the grey fill and the hatch are picked by colour inside the map frame (hatch counts only between a grey site and the sphere-of-influence line east of it).
 2. The sphere-of-influence line (magenta, about 16 px wide) and the dashed city-limit line (black, about
    7 px) are drawn along the site's edges, outside the fill, so the area is grown to about the middle of
    whichever line borders it.
@@ -81,18 +81,35 @@ def masks(rgb: np.ndarray) -> dict[str, np.ndarray]:
     sat, v = a.max(2) - a.min(2), a.mean(2)
     grey = _in_map(((sat < 14) & (v > 85) & (v < 125)).astype(np.uint8))
     grey = cv2.morphologyEx(grey, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8))  # text edges, the arrows' fringes
-    grey = _filled(cv2.morphologyEx(grey, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8)), 5000)
+    # a 25 px closing seals the slit where the "A&P Children" label nearly reaches the site's edge
+    grey = _filled(cv2.morphologyEx(grey, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), 5000)
     magenta = ((a[..., 0] > 200) & (a[..., 1] < 90) & (a[..., 2] > 140)).astype(np.uint8)
     # the hatch: pale blue-grey stripes (blue above red) on white; the scan blurs their hue
     lines = _in_map(((a[..., 2] - a[..., 0] >= 6) & (v > 110) & (v < 235) & (sat < 110)).astype(np.uint8))
-    lines &= 1 - cv2.dilate(magenta, np.ones((9, 9), np.uint8))  # not the magenta line's fringe
-    hatch = cv2.morphologyEx(lines, cv2.MORPH_CLOSE, np.ones((35, 35), np.uint8))
-    hatch = _filled(cv2.morphologyEx(hatch, cv2.MORPH_OPEN, np.ones((11, 11), np.uint8)), 400)
-    hatch &= 1 - grey
-    # the non-participating parcels adjoin the grey sites: keep only hatch areas that touch one
-    n, lab = cv2.connectedComponents(hatch)
-    near = cv2.dilate(grey, np.ones((25, 25), np.uint8))
-    hatch = np.isin(lab, [i for i in range(1, n) if (near[lab == i]).any()]).astype(np.uint8)
+    # Non-participating parcels lie between a grey site and the sphere-of-influence line to its east,
+    # within the site's own rows: only hatch found there counts (the scan's colour fringes along the
+    # magenta line and under the arrows read as hatch too).
+    allowed = np.zeros_like(grey)
+    n, lab = cv2.connectedComponents(grey)
+    for i in range(1, n):
+        ys = np.nonzero((lab == i).any(axis=1))[0]
+        for y in range(ys.min(), ys.max() + 1):
+            gx = np.nonzero(lab[y] == i)[0]
+            if not len(gx):
+                continue
+            mx = np.nonzero(magenta[y, gx.max():])[0]
+            if len(mx):
+                allowed[y, gx.max() + 1:gx.max() + mx.min()] = 1
+    hatch = cv2.morphologyEx(lines, cv2.MORPH_CLOSE, np.ones((35, 35), np.uint8)) & allowed
+    hatch = _filled(cv2.morphologyEx(hatch, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), 300)
+    # a hatched block runs from the grey site to the line: fill each of its rows across
+    filled = np.zeros_like(hatch)
+    for y in np.nonzero(hatch.any(axis=1))[0]:
+        ax = np.nonzero(allowed[y])[0]
+        hx = np.nonzero(hatch[y])[0]
+        if len(hx) > 0.5 * len(ax):
+            filled[y, ax] = 1
+    hatch = _filled(cv2.morphologyEx(filled, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), 300)
     black = _in_map((v < 60).astype(np.uint8))
     return {"grey": grey, "hatch": hatch, "magenta": magenta, "black": black}
 
@@ -102,8 +119,15 @@ def site_mask(m: dict[str, np.ndarray]) -> np.ndarray:
     grow = lambda line, r: line & cv2.dilate(area, np.ones((2 * r + 1, 2 * r + 1), np.uint8))
     # the black arrows that point at the hatched parcels are not the city-limit line: keep them out
     black = m["black"] & (1 - cv2.dilate(m["hatch"], np.ones((25, 25), np.uint8)))
+    # join the dashes along their own direction, so the edge they mark is grown evenly
+    black = (cv2.morphologyEx(black, cv2.MORPH_CLOSE, np.ones((1, 41), np.uint8))
+             | cv2.morphologyEx(black, cv2.MORPH_CLOSE, np.ones((41, 1), np.uint8)))
     grown = area | grow(m["magenta"], MAGENTA_REACH) | grow(black, BLACK_REACH)
-    grown = cv2.morphologyEx(grown, cv2.MORPH_CLOSE, np.ones((31, 31), np.uint8))  # the gaps between dashes
+    grown = cv2.morphologyEx(grown, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    grown = cv2.morphologyEx(grown, cv2.MORPH_OPEN, np.ones((15, 15), np.uint8))  # spurs running off along a line
+    # Both blocks are plain, nearly convex shapes: a wide closing seals what the labels and arrows cut
+    # into them (the arrowhead on the northern hatch, the "A&P Children" label at the south block's edge)
+    grown = cv2.morphologyEx(_filled(grown, 5000), cv2.MORPH_CLOSE, np.ones((61, 61), np.uint8))
     return _filled(grown, 5000)
 
 
@@ -111,6 +135,12 @@ def _polygons(mask: np.ndarray) -> list[Polygon]:
     cs, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
     return [shapely.make_valid(Polygon(c[:, 0, :].astype(float) + 0.5)).simplify(1.0) for c in cs
             if cv2.contourArea(c) >= 1500]
+
+
+def _areas_only(g):
+    """Polygon parts over half an acre: make_valid leaves line debris where a pixel contour touches itself."""
+    return shapely.union_all([p for p in shapely.get_parts(g, return_index=False)
+                              if p.geom_type == "Polygon" and p.area > 0.5 * tb.ACRE_M2])
 
 
 def georeference(rgb: np.ndarray, magenta: np.ndarray):
@@ -138,7 +168,8 @@ def build() -> None:
     parts = [sim.geometry(p) for p in _polygons(site_mask(m))]
     if len(parts) != 2:
         raise SystemExit(f"[{PROJECT}] expected the north and south blocks, found {len(parts)} areas")
-    site = shapely.union_all(parts).simplify(3.0, preserve_topology=True)
+    parts = [_areas_only(p) for p in parts]
+    site = _areas_only(shapely.union_all(parts).simplify(3.0, preserve_topology=True))
     acres = site.area / tb.ACRE_M2
     by_block = sorted((round(p.area / tb.ACRE_M2, 1) for p in parts), reverse=True)
     inside = {"participating (grey fill)": round(float(m["grey"].sum()) * px_area, 1),

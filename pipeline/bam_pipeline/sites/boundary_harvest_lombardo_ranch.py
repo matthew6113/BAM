@@ -74,13 +74,16 @@ def _blank(mask: np.ndarray) -> np.ndarray:
     return mask
 
 
-def _polygons(mask: np.ndarray, min_px: int = 20000) -> list[Polygon]:
-    cs, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+def _polygons(mask: np.ndarray, min_px: int = 20000, min_hole_px: int = 3000) -> list[Polygon]:
+    """Areas over `min_px`, keeping holes over `min_hole_px` (a non-participating parcel sits inside Harvest)."""
+    cs, hier = cv2.findContours(mask, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)
+    ring = lambda c: c[:, 0, :].astype(float) + 0.5
     out = []
-    for c in cs:
-        if cv2.contourArea(c) < min_px:
+    for i, c in enumerate(cs):
+        if hier[0][i][3] != -1 or cv2.contourArea(c) < min_px:
             continue
-        out.append(shapely.make_valid(Polygon(c[:, 0, :].astype(float) + 0.5)).simplify(1.5))
+        holes = [ring(h) for j, h in enumerate(cs) if hier[0][j][3] == i and cv2.contourArea(h) >= min_hole_px]
+        out.append(shapely.make_valid(Polygon(ring(c), holes)).simplify(1.5))
     return out
 
 
@@ -117,6 +120,12 @@ def areas(rgb: np.ndarray) -> dict[str, list[Polygon]]:
     }
 
 
+def _areas_only(g):
+    """Polygon parts over half an acre: make_valid leaves line debris where a pixel contour touches itself."""
+    return shapely.union_all([p for p in shapely.get_parts(g, return_index=False)
+                              if p.geom_type == "Polygon" and p.area > 0.5 * tb.ACRE_M2])
+
+
 def georeference(rgb: np.ndarray):
     """image pixels -> UTM, fitted to OpenStreetMap street centrelines."""
     g = tb.streets("harvest_dixon", BBOX)
@@ -142,7 +151,8 @@ def build() -> None:
         if utm[k].is_empty:
             raise SystemExit(f"[{PROJECT}] no area found for {k}")
     acres = {k: round(v.area / tb.ACRE_M2, 1) for k, v in utm.items()}
-    site = shapely.union_all([utm["Harvest at Dixon"], utm["Lombardo Ranch"]]).simplify(2.0, preserve_topology=True)
+    utm = {k: _areas_only(v) for k, v in utm.items()}
+    site = _areas_only(shapely.union_all([utm["Harvest at Dixon"], utm["Lombardo Ranch"]]).simplify(2.0, preserve_topology=True))
     total = site.area / tb.ACRE_M2
     annex = round(sum(acres.values()), 1)
     tb.write(PROJECT, site, {
@@ -163,7 +173,8 @@ def build() -> None:
             "acres in all. The rest of the proposed 2,033-acre Southeast Annexation Area, the non-participating "
             "parcels where nothing is proposed, is not drawn, nor are the sphere-of-influence areas or Pond C. "
             "Harvest at Dixon lies on both sides of Pedrick Road, which the figure covers with the Pedrick Parkway "
-            "line, so the road shows as a gap."),
+            "line; the outline is taken to the middle of that line from each side, and to the middle of the red "
+            "annexation outline where that runs along a site's edge."),
         "license": ("Traced facts from a public City of Dixon CEQA notice (the PDF is not redistributed). "
                     f"Georeference: {tb.OSM_LICENSE}."),
         "areas": acres,

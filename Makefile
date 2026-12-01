@@ -95,6 +95,8 @@ sites:
 	$(PY) bam_pipeline.sites.massing_the_orchards
 	$(PY) bam_pipeline.sites.boundary_santa_clara_station_area
 	$(PY) bam_pipeline.sites.boundary_redwood_life
+	$(PY) bam_pipeline.sites.boundary_harvest_lombardo_ranch
+	$(PY) bam_pipeline.sites.boundary_east_of_leisure_town
 	$(PY) bam_pipeline.sites.boundary_sonoma_county_administration_center
 	$(PY) bam_pipeline.sites.boundary_san_carlos_northeast_area
 	$(PY) bam_pipeline.sites.boundary_guadalupe_quarry_innovation_center

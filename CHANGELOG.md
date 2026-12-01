@@ -3,6 +3,31 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-01 (ten projects from the Nov 23 lead scan)
+
+Matthew asked to add all ten leads in `docs/upkeep/leads-2026-11-23.md` ("bring the leads in as well"), including the
+borderline greenfield subdivisions and warehouse sites and the two the scan recommended excluding. Each was researched
+against official sources only (CEQAnet, the agencies' Legistar and Granicus files, VTA's pages, county parcel GIS);
+facts, quotes and what couldn't be opened are in `docs/official-research/candidates-leads-2026-11-23.md`. All are
+boundary only: none has building plans to draw. No Solano County or Solano city parcel layer is reachable, so the four
+Solano sites are traced from their CEQA figures and marked approximate or traced. Where an agency states a total that
+doesn't match its own breakdown (Bridgehead's 3.18 million sq ft), the stated figure is shown and the mismatch is an
+open question; sums the documents don't state aren't shown as key numbers. Two hosts were added to
+`src/projects/official.ts`: Contra Costa County's GIS server (`gis.cccounty.us`, Assessor's parcels) and the County of
+Sonoma's Legistar API (`webapi.legistar.com/v1/sonoma-county/`). The map now has 95 projects. `_meta.lastVerified` moves to
+2026-12-01 (Guadalupe Quarry was checked that day; the others carry 2026-11-23, when their sources were read).
+
+- **apple-north-san-jose** (new, buildings, San José): entitled. 4,151,350 sq ft office/lab. Boundary: official, from Santa Clara County parcels (86.1 acres as drawn against 86.35). No massing.
+- **river-oaks-station** (new, buildings, San José): proposed. 1,095 homes, 333,150 sq ft office/lab, 20,990 sq ft commercial in all. Boundary: approximate, from Santa Clara County parcels (17.5 acres as drawn against 17). No massing.
+- **sonoma-county-administration-center** (new, buildings, Santa Rosa): in entitlement. 1,500 homes, 250,000 sq ft office/lab, 20,000 sq ft retail. Boundary: traced, from Draft EIR, Figure 2-2 (July 2026) (27.2 acres as drawn). No massing.
+- **san-carlos-northeast-area** (new, buildings, San Carlos): entitled. 1,890 homes, 4,508,000 sq ft commercial in all. Boundary: approximate, from San Mateo County parcels (140.0 acres as drawn against 145). No massing.
+- **guadalupe-quarry-innovation-center** (new, buildings, Brisbane): in entitlement. 895,000 sq ft commercial in all. Boundary: approximate, from San Mateo County parcels (144.3 acres as drawn against 153). No massing.
+- **harvest-lombardo-ranch** (new, buildings, Dixon (proposed annexation)): in entitlement. 7,125 homes, 806,258 sq ft commercial in all. Boundary: approximate, from Notice of Preparation, Figure 1 (June 2026). No massing.
+- **east-of-leisure-town** (new, buildings, Vacaville (proposed annexation)): in entitlement. 4,219 homes, 124,600 sq ft commercial in all. Boundary: approximate, from Notice of Preparation, Figure 1 (Nov 2025) (604 acres as drawn against 601). No massing.
+- **rose-estates** (new, buildings, Benicia): in entitlement. 1,620 homes, 110,000 sq ft retail. Boundary: traced, from Notice of Preparation, Figure 3 (June 2026) (528.6 acres as drawn against 527.38). No massing.
+- **suisun-logistics-center** (new, buildings, Suisun City (proposed annexation)): in entitlement. 2,058,667 sq ft commercial in all. Boundary: traced, from Partially Recirculated Draft EIR, Exhibit 2-4 (July 2026) (160.7 acres as drawn against 167.43). No massing.
+- **bridgehead-industrial** (new, buildings, Oakley): entitled. 72,000 sq ft office/lab, 3,180,000 sq ft commercial in all. Boundary: official, from Contra Costa County Assessor's parcels (165.5 acres as drawn against 164). No massing.
+
 ## 2026-11-23 (six-weekly update)
 
 The update due Nov 15 (`docs/UPKEEP.md`). The scheduled run stopped before it began because it had no

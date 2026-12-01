@@ -10871,6 +10871,175 @@
         "the Quarry Road plan set (May 8, 2026) on the City's project page, not opened"
       ],
       "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "harvest-lombardo-ranch",
+      "name": "Harvest and Lombardo Ranch master plans",
+      "aliases": [
+        "Harvest at Dixon",
+        "Harvest Master Plan",
+        "Lombardo Ranch Master Plan",
+        "Southeast Annexation",
+        "Harvest Master Plan, Lombardo Ranch Master Plan, Southeast Annexation, and General Plan Amendment Project"
+      ],
+      "city": "Dixon (proposed annexation)",
+      "county": "Solano",
+      "subregion": "North Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.8102,
+        38.4239
+      ],
+      "camera": {
+        "center": [
+          -121.8102,
+          38.4239
+        ],
+        "zoom": 13.2,
+        "pitch": 52,
+        "bearing": -10
+      },
+      "acres": 1146,
+      "acresNote": "The reissued Notice of Preparation (June 26, 2026, Table 1) gives approximately 999 acres for the Harvest at Dixon site and 147 for Lombardo Ranch (150 with frontage road improvements); 1,146 is their sum. Both sit in a proposed Southeast Annexation Area of approximately 2,033 acres, which also takes in 887 acres of non-participating parcels where nothing is proposed. The whole project area is 4,233 acres, most of it land that would only be added to the city's sphere of influence.",
+      "program": {
+        "homes": 7125,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": 806258,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "Proposed, as described for environmental review; nothing is approved. Harvest at Dixon: up to 6,300 homes (2,638 low-density and 3,662 medium-density in Table 3), 677,358 sq ft of campus mixed-use and 108,900 sq ft of commercial mixed-use space, a 12-acre school site, a fire station site, 98.2 acres of open space and 101.9 acres of stormwater basins on 999 acres, built in four phases at about 300 homes a year over 20 to 25 years. Lombardo Ranch: up to approximately 825 single-family homes, a commercial building of at most 20,000 sq ft, a 5-acre central park and a 5-acre linear park on 147 acres, built in three phases over 8 years. The totals of 7,125 homes and 806,258 sq ft of commercial space are from the Notice of Completion filed with the notice (June 26, 2026); the notice's Table 3 total of 935,510 sq ft for Harvest also counts school, fire station and open-space buildings. No affordable-housing figure is given. The first notice (July 21, 2025) described up to 8,752 homes."
+      },
+      "developer": null,
+      "publicPartners": [
+        "City of Dixon (lead agency)",
+        "Solano LAFCO (responsible agency for the annexation and sphere of influence)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The City of Dixon reissued the Notice of Preparation for the project's environmental impact report on June 26, 2026, with a changed project description; comments closed July 27, 2026. No draft EIR has been posted. The project needs general plan and zoning amendments, master plan approvals and a development agreement from the City, and annexation approval from Solano LAFCO.",
+      "timeline": [
+        {
+          "date": "2025-07-21",
+          "event": "City of Dixon issues the first Notice of Preparation, for a plan of up to 8,752 homes."
+        },
+        {
+          "date": "2026-06-26",
+          "event": "City reissues the Notice of Preparation with a changed project: up to 6,300 homes at Harvest and about 825 at Lombardo Ranch."
+        },
+        {
+          "date": "2026-07-13",
+          "event": "Date set for the scoping meeting at Dixon City Hall."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "Comment period on the reissued notice closes."
+        }
+      ],
+      "nextMilestone": "Draft environmental impact report; the notice anticipates, without fixing a date, Planning Commission review of it in early 2027.",
+      "summary": "Two master-planned neighborhoods proposed on farmland south and east of Dixon, which the city would annex: Harvest, with up to 6,300 homes and a mixed-use center built over 20 to 25 years, and Lombardo Ranch, with about 825 houses. The city is preparing an environmental impact report; nothing has been approved.",
+      "massingNotes": "Boundary (data/boundaries/harvest-lombardo-ranch.geojson, approximate): Solano County's parcel service and the City of Dixon's site couldn't be reached, so the two hatched master plan sites were traced from the reissued Notice of Preparation's Figure 1 (PDF p. 15), a raster map at about 2.6 m per pixel placed on OpenStreetMap street centrelines (trimmed RMS 4.3 m). As drawn Harvest at Dixon is 993 acres (999 in the notice) and Lombardo Ranch 141 (147). The non-participating parcels of the annexation area and the sphere-of-influence areas are not drawn. No massing is drawn: the notice has no site plan.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2025070838/3",
+        "https://ceqanet.lci.ca.gov/2025070838/3/Attachment/sdMAss"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2025070838/3",
+        "https://ceqanet.lci.ca.gov/2025070838/3/Attachment/sdMAss",
+        "https://ceqanet.lci.ca.gov/2025070838/3/Attachment/J5xXtZ",
+        "https://ceqanet.lci.ca.gov/2025070838/3/Attachment/cHjlUL",
+        "https://ceqanet.lci.ca.gov/2025070838",
+        "https://ceqanet.lci.ca.gov/2025070838/Attachment/_Eclb8"
+      ],
+      "verify": [
+        "the developers: the notices name none (CEQAnet lists the City of Dixon as applicant)",
+        "whether the July 13, 2026 scoping meeting was held as noticed (the City's site can't be reached from here)",
+        "the draft EIR release date (none posted on CEQAnet as of Dec 1, 2026)",
+        "the site outlines against Solano County's parcels for the APNs the notice lists (traced from the notice's Figure 1)",
+        "any affordable-housing commitment (none stated in the notice)"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "east-of-leisure-town",
+      "name": "East of Leisure Town Specific Plan",
+      "aliases": [
+        "East of Leisure Town Growth Area Specific Plan",
+        "East of Leisure Town Specific Plan Project",
+        "ELT Specific Plan"
+      ],
+      "city": "Vacaville (proposed annexation)",
+      "county": "Solano",
+      "subregion": "North Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.9272,
+        38.3587
+      ],
+      "camera": {
+        "center": [
+          -121.9272,
+          38.3587
+        ],
+        "zoom": 12.9,
+        "pitch": 52,
+        "bearing": -10
+      },
+      "acres": 601,
+      "acresNote": "The Notice of Preparation (Nov 21, 2025, p. 1) gives approximately 601 acres in unincorporated Solano County east of Leisure Town Road, inside Vacaville's urban growth boundary and sphere of influence: about 508 acres in three developer holdings (Rayson's-Chen 127.3, Donaldson-Ramos 247.8, A&P Children Investments 133.1) and about 93 acres of non-participating parcels along Katleba Lane and Fry Road. The site is in two blocks, one north of Hawkins Road and one south of Fry Road.",
+      "program": {
+        "homes": 4219,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": 124600,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "Proposed, as described in the Notice of Preparation (Nov 21, 2025); nothing is approved. 4,219 homes on the 508 acres of the three developer holdings (939 on Rayson's-Chen, 2,230 on Donaldson-Ramos, 1,050 on A&P Children), from low density (57 homes) to high density (872), with 131 in mixed-use areas; approximately 124,600 sq ft of neighborhood-serving commercial space; an 11-acre elementary school site for about 500 to 600 students; 32.6 acres of parks, 5.1 acres of private recreation and 42.7 acres of buffer and open space; 19 acres of stormwater basins. The 93 acres of non-participating parcels would get a Rural Residential designation with no development proposed. No affordable-housing figure is given. The notice's land use plan is labelled a draft."
+      },
+      "developer": "Owners of the Rayson's-Chen, Donaldson-Ramos and A&P Children Investments properties",
+      "publicPartners": [
+        "City of Vacaville (lead agency)",
+        "Solano LAFCO (annexation)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The City of Vacaville issued the Notice of Preparation for the specific plan's environmental impact report on Nov 21, 2025; comments closed Jan 2, 2026. No draft EIR has been posted. The plan needs a general plan amendment, prezoning and annexation of the land to the city.",
+      "timeline": [
+        {
+          "date": "2025-11-21",
+          "event": "City of Vacaville issues the Notice of Preparation for the environmental impact report."
+        },
+        {
+          "date": "2025-12-16",
+          "event": "Date set for the scoping session at the Planning Commission."
+        },
+        {
+          "date": "2026-01-02",
+          "event": "Comment period on the notice closes."
+        }
+      ],
+      "nextMilestone": "Draft environmental impact report (no official date).",
+      "summary": "A specific plan for 601 acres of farmland on Vacaville's eastern edge, east of Leisure Town Road, that three landowners want annexed to the city. It proposes 4,219 homes, a small neighborhood commercial area, an elementary school site and 32.6 acres of parks. The city is preparing an environmental impact report; nothing has been approved.",
+      "massingNotes": "Boundary (data/boundaries/east-of-leisure-town.geojson, approximate): Solano County's parcel service and the City of Vacaville's site couldn't be reached, so the Project Site and Non-Participating Properties were traced from the Notice of Preparation's Figure 1 (PDF p. 3), a small scanned location map at about 4.2 m per pixel placed on OpenStreetMap main-road centrelines (trimmed RMS 5.5 m). 604 acres as drawn against the notice's 601; the lines drawn along the site's edges are 30 to 70 m wide at that scale, so the outline is good to a few tens of metres. No massing is drawn: the notice's Figure 2 is a draft land use plan, not a site plan.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2025110955",
+        "https://ceqanet.lci.ca.gov/2025110955/Attachment/eOCgoO"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2025110955",
+        "https://ceqanet.lci.ca.gov/2025110955/Attachment/eOCgoO",
+        "https://ceqanet.lci.ca.gov/2025110955/Attachment/piarhd"
+      ],
+      "verify": [
+        "whether the Dec 16, 2025 scoping session was held as noticed (the City's site can't be reached from here)",
+        "the draft EIR release date (none posted on CEQAnet as of Dec 1, 2026)",
+        "the site outline against Solano County's parcels for the twelve APNs the notice lists (traced from the notice's Figure 1)",
+        "the developers' names beyond the three property names in the notice",
+        "any affordable-housing commitment (none stated in the notice)"
+      ],
+      "lastVerified": "2026-11-23"
     }
   ]
 }
