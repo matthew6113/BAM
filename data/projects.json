@@ -10281,6 +10281,269 @@
         "the Oct 2, 2025 minutes head item 8.1 'Developer Selection for Great Mall' though the motion and the agenda are for River Oaks (a clerical slip in the minutes)"
       ],
       "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "rose-estates",
+      "name": "Rose Estates",
+      "aliases": [
+        "Rose Estates Mixed-Use Project",
+        "Rose Estates Mixed Use Project"
+      ],
+      "city": "Benicia",
+      "county": "Solano",
+      "subregion": "North Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -122.1295,
+        38.0871
+      ],
+      "camera": {
+        "center": [
+          -122.1295,
+          38.0871
+        ],
+        "zoom": 14.1,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "acres": 527.38,
+      "acresNote": "The Notice of Completion filed with the Notice of Preparation (June 2026) gives 527.38 total acres, and the land-use table on the notice's Figure 3, Proposed Site Plan (Wood Rodgers, January 2026) totals 527.38 acres. The notice names 13 assessor's parcels: 0080-010-030, -110, -120, 0080-020-010, -120, 0080-030-060, -070, -100, -140, -160, 0083-220-080, 0181-260-060 and -070.",
+      "program": {
+        "homes": 1620,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 110000,
+        "hotelKeys": null,
+        "openSpaceAcres": 245,
+        "notes": "Proposed, as described for environmental review in the Notice of Preparation (June 25, 2026); nothing is approved and every figure is approximate: approximately 1,440 single-family homes and 180 multifamily homes (1,620 in the notice's Figure 3 table and the Notice of Completion), approximately 110,000 sq ft of retail on Lot B and approximately 152,000 sq ft of commercial/light industrial space on Lots C and F, three parks of approximately 2.6, 2.7 and 6.0 acres, and approximately 245 acres of undeveloped land kept as open space. The Figure 3 table lists the open space lots (P to X) at 257.90 gross and 241.83 net acres, and eleven villages of single-family lots plus one apartment lot (Lot A, 180 homes). The notice says nothing about affordable homes."
+      },
+      "developer": "A.D. Seeno Homes Construction Co. (project applicant)",
+      "publicPartners": [
+        "City of Benicia (lead agency)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The City of Benicia issued the Notice of Preparation for an environmental impact report on June 25, 2026 (received by the State Clearinghouse June 24), took comments on its scope until July 24, 2026 and held a scoping meeting at the Planning Commission on July 16, 2026. No draft EIR had been posted on CEQAnet as of Nov 23, 2026.",
+      "timeline": [
+        {
+          "date": "2026-06-25",
+          "event": "City of Benicia issues the Notice of Preparation for the environmental impact report (SCH 2026061114)."
+        },
+        {
+          "date": "2026-07-16",
+          "event": "Planning Commission scoping meeting on the environmental impact report (date set in the notice)."
+        },
+        {
+          "date": "2026-07-24",
+          "event": "Comment period on the scope of the environmental impact report closes."
+        }
+      ],
+      "nextMilestone": "Draft environmental impact report (no official date).",
+      "summary": "A proposal for about 1,620 homes, mostly single-family houses, with shops and light industrial space on 527 acres of grazing land at the north edge of Benicia, between Lake Herman Road and East 2nd Street. About 245 acres would stay open space. The City began the environmental impact report in June 2026; nothing has been approved.",
+      "massingNotes": "Boundary (data/boundaries/rose-estates.geojson, traced): the outer edge of the applicant's site plan in the Notice of Preparation's Figure 3, Proposed Site Plan (PDF p. 7; Wood Rodgers, January 2026), read from the PDF's vectors and placed on OpenStreetMap building footprints (fit RMS 2.4 m over 56 tiles); 528.6 acres as drawn against 527.38 in the figure's table. The figure's own scale bar is about 9% long and was not used for the final scale. Solano County's parcel layer couldn't be reached to check the outline against the 13 parcels the notice names. No massing is drawn: the plan is a lot layout under review, with no building heights.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2026061114"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/2026061114",
+        "https://ceqanet.lci.ca.gov/2026061114/Attachment/0fQTpD",
+        "https://ceqanet.lci.ca.gov/2026061114/Attachment/SWzVpb"
+      ],
+      "verify": [
+        "the City's project page (https://www.ci.benicia.ca.us/roseestates, named in the notice; the host can't be reached from here), for the application date, the approvals requested and any schedule",
+        "the approvals requested (the Notice of Completion's local-action boxes could not be read from the scanned form)",
+        "the outline against Solano County's assessor parcels for the 13 APNs (the County's GIS can't be reached from here)",
+        "whether the July 16, 2026 scoping meeting was held as noticed",
+        "open space acreage: the notice's text says approximately 245 acres, its Figure 3 table 257.90 gross and 241.83 net acres",
+        "whether any homes would be affordable (the notice doesn't say)"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "suisun-logistics-center",
+      "name": "Suisun Logistics Center",
+      "aliases": [
+        "Suisun Logistics Center Project"
+      ],
+      "city": "Suisun City (proposed annexation)",
+      "county": "Solano",
+      "subregion": "North Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.9831,
+        38.2392
+      ],
+      "camera": {
+        "center": [
+          -121.9831,
+          38.2392
+        ],
+        "zoom": 15.1,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "acres": 167.43,
+      "acresNote": "The Partially Recirculated Draft EIR (July 2026, section 2.1.1) gives a 167.43-acre project site in unincorporated Solano County, inside Suisun City's sphere of influence, bounded by Walters Road, Petersen Road, grazing land and State Route 12. Warehouses would cover approximately 120 acres; 47 acres at the southern end stay open space.",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": 2058667,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": 47,
+        "notes": "Proposed, as described in the Partially Recirculated Draft EIR (July 2026); nothing is approved. The City describes it as 2.1 million sq ft of warehouse uses on approximately 120 acres; the EIR's Table 2-1 lists six high-cube warehouses of 145,397 to 644,782 sq ft (36 ft clear height) totalling 2,058,667 sq ft. The 47 acres of open space are approximately 45 acres under the Petersen Ranch West Conservation Easement, recorded in 2021 and held by the Solano Land Trust, and approximately 2 acres reserved for drainage; the area coincides with Zone B1 (inner approach/departure) of the Travis Air Force Base Land Use Compatibility Plan. The whole site and the abutting Petersen Road right-of-way would be annexed to Suisun City."
+      },
+      "developer": "Buzz Oates Construction, Inc. (project applicant)",
+      "publicPartners": [
+        "City of Suisun City (lead agency)",
+        "Solano LAFCo (responsible agency for the annexation)",
+        "Solano County Airport Land Use Commission (land use compatibility review)"
+      ],
+      "stage": "entitlement",
+      "stageNote": "In environmental review. The City of Suisun City published the Draft EIR in July 2024 and recirculated parts of it (project description, greenhouse gases, land use, water supply, alternatives) for comment from July 24 to Sept 8, 2026. The Solano County Airport Land Use Commission found the project conditionally consistent with the Travis Air Force Base plan on Nov 19, 2025 (Resolution 25-12). The project still needs a Final EIR, City approvals (general plan amendment, prezoning, planned unit development, tentative map, use permit) and annexation by Solano LAFCo. No Final EIR had been posted on CEQAnet as of Nov 23, 2026.",
+      "timeline": [
+        {
+          "date": "2021-01-06",
+          "event": "City of Suisun City issues the Notice of Preparation for the environmental impact report (SCH 2021010044)."
+        },
+        {
+          "date": "2024-07-26",
+          "event": "Draft EIR released for public review, to Sept 9, 2024."
+        },
+        {
+          "date": "2025-11-19",
+          "event": "Solano County Airport Land Use Commission finds the project conditionally consistent with the Travis Air Force Base Land Use Compatibility Plan (Resolution 25-12)."
+        },
+        {
+          "date": "2026-07-24",
+          "event": "Partially Recirculated Draft EIR released for public review, to Sept 8, 2026."
+        }
+      ],
+      "nextMilestone": "Final EIR and City hearings (no official dates); annexation then goes to Solano LAFCo.",
+      "summary": "A proposal for six warehouses totalling about 2.1 million sq ft on grazing land east of Walters Road between Petersen Road and State Route 12, just outside Suisun City and half a mile from Travis Air Force Base. The 167-acre site would be annexed to the city, and 47 acres at its southern end would stay open space. The City recirculated parts of the draft environmental impact report in 2026; nothing has been approved.",
+      "massingNotes": "Boundary (data/boundaries/suisun-logistics-center.geojson, traced): the yellow \"Project Site\" outline in the Partially Recirculated Draft EIR's Exhibit 2-4, Conservation Easement (PDF p. 35), a Bing aerial photo at about 1 m per pixel, placed on OpenStreetMap building footprints (fit RMS 2.1 m over 40 tiles; the fitted scale agrees with the scale bar to 0.1%); 160.7 acres as drawn against 167.43 stated, about 4% under (the drawn line is itself about 11 m wide and the trace follows its centre). Solano County's parcel layer couldn't be reached to check it. No massing is drawn: the six buildings on the preliminary site plan (Exhibit 2-5) were not traced.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2021010044/4",
+        "https://ceqanet.lci.ca.gov/Project/2021010044"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/Project/2021010044",
+        "https://ceqanet.lci.ca.gov/2021010044/4",
+        "https://ceqanet.lci.ca.gov/2021010044/4/Attachment/xzN3-o",
+        "https://ceqanet.lci.ca.gov/2021010044/4/Attachment/RfR74F",
+        "https://ceqanet.lci.ca.gov/2021010044/3",
+        "https://ceqanet.lci.ca.gov/2021010044/3/Attachment/P3wFcI",
+        "https://ceqanet.lci.ca.gov/2021010044/2",
+        "https://ceqanet.lci.ca.gov/2021010044/2/Attachment/hE6d7q"
+      ],
+      "verify": [
+        "the building total: the City's notices say 2.1 million sq ft; the EIR's Table 2-1 adds up to 2,058,667 sq ft",
+        "the site's assessor parcel numbers (the project description names none) and the outline against Solano County's parcels (the County's GIS can't be reached from here)",
+        "why the traced outline is 160.7 acres against the stated 167.43",
+        "the Final EIR and hearing dates (the City's site, suisun.com, refuses requests from here)",
+        "whether an annexation application has been filed with Solano LAFCo",
+        "the Draft EIR's first review dates: the City's notice says July 26 to Sept 9, 2024; CEQAnet lists the state review as July 29 to Sept 11, 2024"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "bridgehead-industrial",
+      "name": "Bridgehead Industrial",
+      "aliases": [
+        "Bridgehead Industrial Project",
+        "GPA 02-23, RZ 04-23, TM 10-23, DR 11-23, MSP 01-23, DA 2025-01"
+      ],
+      "city": "Oakley",
+      "county": "Contra Costa",
+      "subregion": "East Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.7402,
+        38.0077
+      ],
+      "camera": {
+        "center": [
+          -121.7402,
+          38.0077
+        ],
+        "zoom": 15.1,
+        "pitch": 52,
+        "bearing": -15
+      },
+      "acres": 164,
+      "acresNote": "The Notice of Preparation (May 10, 2024, p. 1) gives an approximately 164-acre site of three parcels, split by the BNSF railroad into an approximately 87.6-acre North Development Area (APN 037-020-007) and an approximately 76.4-acre South Development Area (APNs 037-040-007 and -015). The Draft EIR's notice of availability gives 87.5 acres for the north. Contra Costa County's Assessor lists the three parcels at 88.757, 6.542 and 69.861 acres (165.2 in all).",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": 72000,
+        "commercialSqftTotal": 3180000,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "Approved, as the City's notices of determination (Mar 2026) describe it: 10 light industrial buildings \"totaling 3.18 million square feet\", including 3,045,777 sq ft of warehouse space and 72,000 sq ft of office space. The total shown is the City’s stated 3.18 million; its own two figures add up to 3,117,777 sq ft, and the Draft EIR's notice of availability says \"approximately 3.12 million square feet\"; the 3.18 million in the City's descriptions doesn't match its own breakdown. The Notice of Preparation's Table 1 (2024) listed 3,046,177 sq ft of warehouse and 72,000 of office (3,118,177 in all), in buildings of 117,180 to 936,571 sq ft, five north of the railroad and five south, built in five phases starting with Building 6 (182,590 sq ft). The 72,000 sq ft is office space inside the warehouse buildings, not a separate office building. Tenants are not known."
+      },
+      "developer": "Oxfoot Oakley LLC (project applicant)",
+      "publicPartners": [
+        "City of Oakley (lead agency)"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved. The City of Oakley approved the project on Mar 10, 2026 (general plan amendment, tentative subdivision map, master sign program, design review, and first readings of the rezoning and development agreement ordinances) and again on Mar 24, 2026, filing notices of determination on Mar 12 and Mar 25. An environmental impact report was prepared, mitigation measures were made conditions of approval and a statement of overriding considerations was adopted.",
+      "timeline": [
+        {
+          "date": "2024-05-10",
+          "event": "City of Oakley issues the Notice of Preparation for the environmental impact report (SCH 2024050471)."
+        },
+        {
+          "date": "2025-09-19",
+          "event": "Draft EIR released for public review, to Nov 3, 2025."
+        },
+        {
+          "date": "2026-01-08",
+          "event": "Final EIR filed with the State Clearinghouse."
+        },
+        {
+          "date": "2026-03-10",
+          "event": "City of Oakley approves the general plan amendment, tentative subdivision map, master sign program and design review, with first readings of the rezoning and development agreement ordinances."
+        },
+        {
+          "date": "2026-03-24",
+          "event": "City of Oakley gives its second approval (the notice of determination filed Mar 25 lists the same entitlements)."
+        }
+      ],
+      "nextMilestone": null,
+      "summary": "Ten light industrial and warehouse buildings totalling about 3.1 million sq ft, approved on 164 acres of vineyard in northwest Oakley between Bridgehead Road, Big Break Road and Main Street. The BNSF railroad splits the site into a north and a south area with five buildings each. The City approved the project in March 2026.",
+      "massingNotes": "Boundary (data/boundaries/bridgehead-industrial.geojson, official): the three Contra Costa County Assessor's parcels the Notice of Preparation names (APNs 037-020-007, 037-040-007 and 037-040-015), from the County's parcel service on gis.cccounty.us; two polygons either side of the BNSF railroad, 165.5 acres as drawn against approximately 164 stated. No massing is drawn: the ten buildings on the notice's site plan (Figure 3) were not traced.",
+      "officialLinks": [
+        "https://ceqanet.lci.ca.gov/2024050471/5",
+        "https://ceqanet.lci.ca.gov/Project/2024050471"
+      ],
+      "sources": [
+        "https://ceqanet.lci.ca.gov/Project/2024050471",
+        "https://ceqanet.lci.ca.gov/2024050471",
+        "https://ceqanet.lci.ca.gov/2024050471/Attachment/uIyp7E",
+        "https://ceqanet.lci.ca.gov/2024050471/2",
+        "https://ceqanet.lci.ca.gov/2024050471/2/Attachment/nac2zz",
+        "https://ceqanet.lci.ca.gov/2024050471/3",
+        "https://ceqanet.lci.ca.gov/2024050471/3/Attachment/DFitzD",
+        "https://ceqanet.lci.ca.gov/2024050471/4",
+        "https://ceqanet.lci.ca.gov/2024050471/4/Attachment/PiIt4q",
+        "https://ceqanet.lci.ca.gov/2024050471/5",
+        "https://ceqanet.lci.ca.gov/2024050471/5/Attachment/P9ciyV",
+        "https://gis.cccounty.us/arcgis/rest/services/CCMAP/Assessment_Parcels_ArcPro/MapServer/0"
+      ],
+      "verify": [
+        "the total floor area: the City's descriptions say 3.18 million sq ft, but the stated warehouse (3,045,777) and office (72,000) figures add to 3,117,777 and the Draft EIR notice says approximately 3.12 million; the Draft and Final EIRs (279 MB and 111 MB) were not opened",
+        "what the Mar 24, 2026 action was (presumably the second readings of the rezoning and development agreement ordinances; the second notice of determination repeats the first's wording) and the resolution and ordinance numbers; the City's site (oakleyca.gov) can't be reached from here",
+        "the date the City Council certified the EIR, and any Planning Commission hearing date",
+        "building heights and the phasing schedule (in the EIR, not opened)",
+        "the north area's acreage: 87.6 in the Notice of Preparation, 87.5 in the Draft EIR notice, 88.757 in the Assessor's record, 85.4 as the parcel is drawn",
+        "whether the approved total is 3.18 million sq ft (the City's notices) or about 3.12 million (its own breakdown and the Draft EIR notice)"
+      ],
+      "lastVerified": "2026-11-23"
     }
   ]
 }
