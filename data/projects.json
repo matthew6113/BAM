@@ -10075,6 +10075,212 @@
         "bed count and cost, which the records don't give"
       ],
       "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "apple-north-san-jose",
+      "name": "Apple North San José campus",
+      "aliases": [
+        "Apple development agreement, North San José",
+        "Orchard Parkway campus",
+        "DA26-001",
+        "North First Street/Component, Legacy, Ellis I and Ellis II sites"
+      ],
+      "city": "San José",
+      "county": "Santa Clara",
+      "subregion": "South Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.9287,
+        37.3787
+      ],
+      "camera": {
+        "center": [
+          -121.9287,
+          37.3787
+        ],
+        "zoom": 15.3,
+        "pitch": 52,
+        "bearing": -20
+      },
+      "acres": 86.35,
+      "acresNote": "The City gives 86.35 gross acres on six parcels (APNs 101-03-004, -007 and -008 and 101-02-011, -016 and -017; Planning Commission staff report, Oct 28, 2026, p. 2), four development sites Apple acquired in 2015: North First Street/Component (about 43 acres), Legacy (about 16.4), Ellis I (about 15.1) and Ellis II (about 11.1). The First Amendment to the development agreement takes an approximately 9.7-acre parcel on North First Street (9.7064 acres in the ordinance's Exhibit 1, to be conveyed to PG&E) out of the agreement once the conveyance is recorded.",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": 4151350,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "The 2016 Amended and Restated Development Agreement lets Apple develop approximately 4,151,350 sq ft of industrial, office and research and development space (\"up to 4,151,350 square feet of research and development, industrial, office, manufacturing and ancillary uses\" in the ordinance). It rests on earlier approvals for the four sites (Planning Commission staff report, Oct 28, 2026, pp. 4-5): approximately 2.8 million sq ft of office and R&D on the North First Street/Component site, with building heights up to 210 ft; 398,350 sq ft on the Legacy site, where a 199,175 sq ft building has been built; a 291,000 sq ft office and testing facility on the Ellis I site, where a 287,000 sq ft building was built; and up to 666,000 sq ft of industrial space on the Ellis II site, which is undeveloped. The staff report says only about 12% of the allowed building area has been built. The First Amendment keeps the 4,151,350 sq ft on the remaining property after the 9.7-acre PG&E parcel is removed. No homes. There are no current building plans: the City notes Apple intends to seek an amendment to the Master Planned Development Permit for the North First Street site."
+      },
+      "developer": "Apple Inc. (owner)",
+      "publicPartners": [
+        "City of San José (lead agency)"
+      ],
+      "stage": "entitled",
+      "stageNote": "Entitled under a 2016 development agreement with the City of San José that runs 15 years, to March 2031. On Nov 10, 2026 the City Council passed for publication Ordinance No. 31369, approving a first amendment that removes a 9.7-acre parcel to be conveyed to PG&E and, with the conditional vacation of Orchard Place and part of Orchard Parkway, lets Apple build one campus; the Planning Commission had recommended it 8-0-3 on Oct 28. Final adoption of the ordinance was on the Council's Nov 17, 2026 consent agenda; the City had not posted that meeting's results or either vote count as of Nov 23, 2026. Two older buildings stand on the property, about 12% of the allowed floor area.",
+      "timeline": [
+        {
+          "date": "2015",
+          "event": "Apple acquires the four development sites along Orchard Parkway, about 86.4 acres."
+        },
+        {
+          "date": "2016-02-02",
+          "event": "City Council adopts Ordinance No. 29685 approving the Amended and Restated Development Agreement with Apple, after a public hearing on Jan 26."
+        },
+        {
+          "date": "2016-03-04",
+          "event": "The City and Apple enter into the development agreement (recorded June 13, 2016); it has a 15-year term and expires in March 2031."
+        },
+        {
+          "date": "2026-05-13",
+          "event": "Apple applies for a certificate of compliance to document conveying a 9.7-acre parcel on North First Street to PG&E."
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Planning Commission votes 8-0-3 to recommend the First Amendment to the development agreement (DA26-001) and its environmental addendum (ER26-132)."
+        },
+        {
+          "date": "2026-11-10",
+          "event": "City Council hears the First Amendment (item 10.2, file 26-1159) and passes Ordinance No. 31369 for publication; the conditional vacation of Orchard Place and part of Orchard Parkway is heard at the same meeting (item 3.4, file 26-1152)."
+        },
+        {
+          "date": "2026-11-17",
+          "event": "Final adoption of Ordinance No. 31369 is on the City Council's consent agenda (item 2.2, file 26-1210)."
+        }
+      ],
+      "nextMilestone": "Apple's master plan for a single campus and its amendment to the Master Planned Development Permit for the North First Street site (no official dates). The development agreement expires in March 2031.",
+      "summary": "Apple's land along Orchard Parkway in North San José, between North First Street and the Guadalupe River, where a 2016 development agreement with the City allows about 4.15 million sq ft of office, research and industrial space on about 86 acres. Only about 12% of that has been built. In November 2026 the City Council moved to amend the agreement so that part of Orchard Parkway can eventually close and the four sites become one campus, with 9.7 acres going to PG&E; Apple has not yet filed building plans.",
+      "massingNotes": "Boundary only (data/boundaries/apple-north-san-jose.geojson, pipeline/bam_pipeline/sites/boundary_apple_north_san_jose.py): official, the Santa Clara County parcels (data.sccgov.org ubcd-cewv) for the six APNs the City's staff report names, 86.1 acres against the City's 86.35 gross acres. It still includes the 9.7-acre parcel on North First Street that the First Amendment removes once Apple conveys it to PG&E (part of APN 101-02-011 in the County's layer; the ordinance's Exhibit 2 plat shows it), and leaves out Orchard Parkway and Orchard Place, which stay open public streets until Apple meets the vacation's conditions. No massing is drawn: there are no current building plans, and the two existing buildings (199,175 and 287,000 sq ft) are part of the existing city.",
+      "officialLinks": [
+        "https://sanjose.legistar.com/LegislationDetail.aspx?ID=8301116&GUID=DCEF5BD1-1E76-465D-9C5C-CD3D54005480",
+        "https://legistar.granicus.com/sanjose/attachments/33a546b0-cfda-4031-8f27-5211a4e444f3.pdf"
+      ],
+      "sources": [
+        "https://sanjose.legistar.com/LegislationDetail.aspx?ID=8301116&GUID=DCEF5BD1-1E76-465D-9C5C-CD3D54005480",
+        "https://legistar.granicus.com/sanjose/attachments/33a546b0-cfda-4031-8f27-5211a4e444f3.pdf",
+        "https://legistar.granicus.com/sanjose/attachments/6152432a-f33a-49bf-bf97-f98fc306b390.pdf",
+        "https://legistar.granicus.com/sanjose/attachments/ed225f83-37b3-442e-ac49-d6cb34fb6150.pdf",
+        "https://legistar.granicus.com/sanjose/attachments/31bc55b8-bb1c-4ec9-bc73-56ff960d9190.pdf",
+        "https://sanjose.legistar.com/LegislationDetail.aspx?ID=8315001&GUID=73E969DD-B0DA-4BBE-A050-7A4987235C6E",
+        "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8124&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+        "https://data.sccgov.org/d/ubcd-cewv"
+      ],
+      "verify": [
+        "the City Council's vote counts on Nov 10, 2026 (the ordinance was passed for publication, per file 26-1210, but the minutes and action details aren't posted) and whether the resolution adopting the environmental addendum (item 10.2(a)) and the street vacation resolution (item 3.4, file 26-1152) were adopted as recommended",
+        "whether Ordinance No. 31369 was finally adopted on Nov 17, 2026 (on the consent agenda; results not posted as of Nov 23, 2026); it takes effect after that, and the amendment itself only once Apple's conveyance to PG&E is recorded",
+        "whether the Council adopted the Mayor's and Councilmembers Cohen and Mulcahy's Nov 6 recommendation that Apple work with the City and VTA on bicycle and pedestrian access through the campus",
+        "the stage: two buildings (199,175 and 287,000 sq ft, about 12% of the allowed area) already stand, built under the sites' earlier permits; 'entitled' is used because nothing has been built or filed under the 2016 agreement's remaining capacity, but 'partly built' is arguable",
+        "the 2016 agreement itself (Ordinance No. 29685, recorded as Document No. 23332999) was not opened; its terms are taken from the 2026 staff report and ordinance",
+        "the staff report's site figures sum to 4,155,350 sq ft and about 85.6 acres against the agreement's 4,151,350 sq ft and 86.35 gross acres (the 2.8 million and the site acreages are approximate)"
+      ],
+      "lastVerified": "2026-11-23"
+    },
+    {
+      "id": "river-oaks-station",
+      "name": "River Oaks Station transit-oriented development",
+      "aliases": [
+        "River Oaks TOD",
+        "VTA River Oaks Administrative Campus",
+        "3331 North First Street",
+        "Riverwalk Landing"
+      ],
+      "city": "San José",
+      "county": "Santa Clara",
+      "subregion": "South Bay",
+      "category": "buildings",
+      "approxCenter": [
+        -121.94,
+        37.4001
+      ],
+      "camera": {
+        "center": [
+          -121.94,
+          37.4001
+        ],
+        "zoom": 16.6,
+        "pitch": 52,
+        "bearing": -20
+      },
+      "acres": 17,
+      "acresNote": "VTA gives its River Oaks headquarters and park-and-ride site at 3331 North First Street as 17 acres (River Oaks Station Access Study, Mar 25, 2026, p. 1; fact sheet, Jan 2025) and as an 18-acre property (project page). The Santa Clara County parcel at that address, APN 097-06-032, is 17.5 acres. The first phase covers an approximately three-acre portion in the southwest of the site (Board memo, Oct 2, 2025).",
+      "program": {
+        "homes": 1095,
+        "affordableHomes": 328,
+        "affordablePct": null,
+        "officeLabSqft": 333150,
+        "commercialSqftTotal": 20990,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "VTA's vision for the full build-out: 1,095 homes, 333,150 sq ft of office space and 20,990 sq ft of commercial space (River Oaks Station Access Study, Mar 25, 2026, printed p. 24). It is a vision, not an application. Phase 1, by Eden Housing: 328 homes, all affordable, in two buildings delivered in two phases on about three acres, at incomes of 30% to 70% of the area median, with 67 parking spaces and a southward extension of Riverview Park along the Guadalupe River with a Magical Bridge playground (Board memo, Oct 2, 2025); Eden's January 2026 open house boards say up to 350 apartments. The affordable count is Phase 1 only: VTA's policy requires at least 25% of homes on a site to be affordable, and later phases are expected to include market-rate homes, retail and commercial uses, with no affordable count stated. The existing headquarters buildings would be demolished after VTA moves downtown; the park-and-ride stays open during the first phases."
+      },
+      "developer": "Eden Housing (Phase 1; in exclusive negotiations with VTA)",
+      "publicPartners": [
+        "Santa Clara Valley Transportation Authority (VTA; landowner)",
+        "City of San José"
+      ],
+      "stage": "proposed",
+      "stageNote": "Proposed. On Oct 2, 2025 VTA's Board authorized an exclusive negotiations agreement with Eden Housing (12 months, with two optional six-month extensions) to negotiate a lease option and long-term ground lease for the first phase. Eden's January 2026 open house boards say the project is in community engagement, to be followed by design and City entitlements, which Eden hopes to receive by mid-2027. No application to the City of San José was found.",
+      "timeline": [
+        {
+          "date": "2009",
+          "event": "VTA's Board of Directors adds the River Oaks campus to VTA's transit-oriented development portfolio."
+        },
+        {
+          "date": "2025-02-13",
+          "event": "VTA holds a community open house on the site and station access."
+        },
+        {
+          "date": "2025-04-03",
+          "event": "VTA's Board authorizes a request for proposals for an approximately three-acre portion of the site; five teams submit proposals by May 30."
+        },
+        {
+          "date": "2025-05",
+          "event": "VTA acquires its new headquarters in downtown San José."
+        },
+        {
+          "date": "2025-10-02",
+          "event": "VTA's Board authorizes an exclusive negotiations agreement with Eden Housing for Phase 1, with Mercy Housing as the alternate."
+        },
+        {
+          "date": "2026-01-31",
+          "event": "Eden Housing hosts a community open house on the first phase and station access."
+        },
+        {
+          "date": "2026-03-25",
+          "event": "VTA publishes the River Oaks Station Access Study final report, which gives the full build-out vision."
+        }
+      ],
+      "nextMilestone": "City entitlements for Phase 1, which Eden Housing hopes to receive by mid-2027; Eden's schedule then has permitting and financing through 2029, about two years of construction through 2031 and occupancy in 2032 (open house boards, Jan 2026).",
+      "summary": "VTA's plan to redevelop its River Oaks headquarters and park-and-ride lot, about 17 acres between North First Street and the Guadalupe River beside the River Oaks light rail station, once its offices move to downtown San José. VTA's vision for the whole site is 1,095 homes, 333,150 sq ft of offices and 20,990 sq ft of commercial space. The first phase, 328 affordable homes and a riverside park by Eden Housing, is in early design; no application has been filed with the City.",
+      "massingNotes": "Boundary only (data/boundaries/river-oaks-station.geojson, pipeline/bam_pipeline/sites/boundary_river_oaks_station.py): approximate, the Santa Clara County parcel (data.sccgov.org ubcd-cewv) at 3331 North First Street, APN 097-06-032, 17.5 acres against VTA's 17 acres (access study, fact sheet) and 18 acres (project page). VTA's documents give the address but not the parcel number or a surveyed site map. No massing is drawn: the access study's Figure 9 (Eden Housing's concept, PDF p. 27) sketches Phase 1 and possible later buildings, but nothing has been filed or approved.",
+      "officialLinks": [
+        "https://www.vta.org/projects/river-oaks-station-transit-oriented-development",
+        "https://www.vta.org/sites/default/files/2026-04/VTA-RiverOaks-Final-Report-3-25-26.pdf"
+      ],
+      "sources": [
+        "https://www.vta.org/projects/river-oaks-station-transit-oriented-development",
+        "https://www.vta.org/sites/default/files/2026-04/VTA-RiverOaks-Final-Report-3-25-26.pdf",
+        "https://www.vta.org/sites/default/files/2026-03/River-Oaks-January-2026-Open-House-Display-Boards.pdf.pdf",
+        "https://www.vta.org/sites/default/files/2025-02/FS-RiverOaksTOD-ENG%20%281%29.pdf",
+        "https://santaclaravta.iqm2.com/Citizens/Detail_LegiFile.aspx?Frame=&MeetingID=4418&MediaPosition=&ID=9730&CssClass=",
+        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=3040&Inline=True",
+        "https://data.sccgov.org/d/ubcd-cewv"
+      ],
+      "verify": [
+        "whether any application has been filed with the City of San José (none found; the City's permit system wasn't searched from here)",
+        "the site's acreage: VTA says 17 acres in the access study and fact sheet and 18 acres on its project page; the County parcel is 17.5 acres",
+        "that APN 097-06-032 is the whole site: it is matched by VTA's address (3331 North First Street), not named in a VTA document",
+        "where the full build-out numbers come from: the access study says 'VTA envisions' them but cites no plan, and they may change as phases are designed",
+        "whether the exclusive negotiations agreement with Eden Housing has been signed and its current term",
+        "the Phase 1 home count: 328 in the Board memo and access study, 'up to 350 apartments' on Eden's January 2026 boards",
+        "VTA's headquarters move: the Board memo (Oct 2025) anticipated 2026; the January 2026 boards call the site VTA's former headquarters, 'which is being relocated'",
+        "the Oct 2, 2025 minutes head item 8.1 'Developer Selection for Great Mall' though the motion and the agenda are for River Oaks (a clerical slip in the minutes)"
+      ],
+      "lastVerified": "2026-11-23"
     }
   ]
 }

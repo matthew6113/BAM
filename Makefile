@@ -95,6 +95,8 @@ sites:
 	$(PY) bam_pipeline.sites.massing_the_orchards
 	$(PY) bam_pipeline.sites.boundary_santa_clara_station_area
 	$(PY) bam_pipeline.sites.boundary_redwood_life
+	$(PY) bam_pipeline.sites.boundary_apple_north_san_jose
+	$(PY) bam_pipeline.sites.boundary_river_oaks_station
 	$(PY) bam_pipeline.sites.boundary_southline
 	$(PY) bam_pipeline.sites.massing_southline
 	$(PY) bam_pipeline.sites.lines_eastridge_bart_regional_connector
