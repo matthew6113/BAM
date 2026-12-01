@@ -1,0 +1,318 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "sonoma-county-administration-center",
+  "source": "traced: County of Sonoma, County Administration Center Redevelopment Project Draft EIR (July 2026; CEQAnet SCH 2024121124), Figure 2-2, Project Site Location (PDF p. 43, document p. 2-4): the yellow Project Boundary",
+  "sourceLabel": "Draft EIR, Figure 2-2 (July 2026)",
+  "sourceUrl": "https://ceqanet.lci.ca.gov/2024121124/4/Attachment/GDKLEz",
+  "query": null,
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2024121124/4",
+   "https://ceqanet.lci.ca.gov/2024121124/4/Attachment/GDKLEz"
+  ],
+  "documentSha256": "3f4cbf75cb7427d514ce275686be29648d6190b66d1ab39f9e569f44d6debf70",
+  "accuracy": "traced",
+  "accuracyNote": "Traced from the yellow Project Boundary in the Draft EIR's Figure 2-2: the office site north and east of Administration Drive and the residential site between Ventura Avenue and Mendocino Avenue, a part of the County campus (APN 180-030-012). 27.2 acres as drawn. The Draft EIR gives no acreage for the whole project site; it gives approximately 14.6 acres for the residential site, and CEQAnet lists 14.6 total acres. 99.7% of it lies inside the County's parcel for APN 180-030-012 (47.9 acres, the whole campus). The photo is placed on OpenStreetMap building footprints (fit RMS 1.2 m).",
+  "license": "Traced facts from a public County of Sonoma document (the PDF is not redistributed). Georeference: OpenStreetMap contributors (ODbL 1.0), via Overture Maps.",
+  "features_used": 1,
+  "identification": {
+   "line_px": 18648,
+   "stroke_px": 7.2,
+   "enclosed_px": 543136,
+   "other_enclosed_regions": 0
+  },
+  "parcelCheck": {
+   "apn": "180-030-012",
+   "parcel_features": 1,
+   "parcel_acres": 47.9,
+   "site_inside_parcel_pct": 99.7,
+   "site_outside_parcel_acres": 0.09,
+   "layer": "https://socogis.sonomacounty.ca.gov/map/rest/services/CRAPublic/ParcelsPublicShapeFile/FeatureServer/0"
+  },
+  "georeference": {
+   "method": "building-footprint match: OpenStreetMap footprints rendered in the figure's frame and correlated with the aerial photo (coarse search over scale and rotation), then tile by tile (160 px tiles, half overlapping); each tile's local shift is a control point for trace.fit_similarity",
+   "start_m_per_px": 0.4417,
+   "scale_m_per_unit": 0.44528,
+   "rotation_deg": 0.595,
+   "rms_m": 1.25,
+   "controls": [],
+   "coarse_correlation": 0.172,
+   "tiles_used": 117,
+   "tiles_dropped_as_outliers": 11,
+   "median_m": 1.07,
+   "max_m": 3.07
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.7264537,
+       38.4653242
+      ],
+      [
+       -122.7264719,
+       38.4650874
+      ],
+      [
+       -122.72645,
+       38.4649351
+      ],
+      [
+       -122.7263815,
+       38.4647027
+      ],
+      [
+       -122.7262929,
+       38.4645146
+      ],
+      [
+       -122.726153,
+       38.4642907
+      ],
+      [
+       -122.7261529,
+       38.4642787
+      ],
+      [
+       -122.7260959,
+       38.4641907
+      ],
+      [
+       -122.7260958,
+       38.4641782
+      ],
+      [
+       -122.7224713,
+       38.4641712
+      ],
+      [
+       -122.7221503,
+       38.4642293
+      ],
+      [
+       -122.7219161,
+       38.4642908
+      ],
+      [
+       -122.7218957,
+       38.4642909
+      ],
+      [
+       -122.7210914,
+       38.4645243
+      ],
+      [
+       -122.7208115,
+       38.4646142
+      ],
+      [
+       -122.7201909,
+       38.4648345
+      ],
+      [
+       -122.7197891,
+       38.4649934
+      ],
+      [
+       -122.7196926,
+       38.4650381
+      ],
+      [
+       -122.7196665,
+       38.4650382
+      ],
+      [
+       -122.7196666,
+       38.4650462
+      ],
+      [
+       -122.7196112,
+       38.4650666
+      ],
+      [
+       -122.7195904,
+       38.4650832
+      ],
+      [
+       -122.719591,
+       38.4651514
+      ],
+      [
+       -122.7196014,
+       38.4651754
+      ],
+      [
+       -122.7196325,
+       38.4652193
+      ],
+      [
+       -122.7196326,
+       38.4652314
+      ],
+      [
+       -122.7198713,
+       38.4656514
+      ],
+      [
+       -122.7198922,
+       38.4657034
+      ],
+      [
+       -122.719918,
+       38.4657354
+      ],
+      [
+       -122.7199493,
+       38.4658034
+      ],
+      [
+       -122.720027,
+       38.4659314
+      ],
+      [
+       -122.7202867,
+       38.4664115
+      ],
+      [
+       -122.7203334,
+       38.4664834
+      ],
+      [
+       -122.7203802,
+       38.4665795
+      ],
+      [
+       -122.7204165,
+       38.4666435
+      ],
+      [
+       -122.7204325,
+       38.4666558
+      ],
+      [
+       -122.7205243,
+       38.4666553
+      ],
+      [
+       -122.7211294,
+       38.466407
+      ],
+      [
+       -122.7212315,
+       38.4663578
+      ],
+      [
+       -122.7212308,
+       38.4662817
+      ],
+      [
+       -122.7209099,
+       38.4658023
+      ],
+      [
+       -122.722461,
+       38.4657933
+      ],
+      [
+       -122.7224707,
+       38.4657973
+      ],
+      [
+       -122.7224713,
+       38.4658615
+      ],
+      [
+       -122.7225025,
+       38.4658653
+      ],
+      [
+       -122.7244619,
+       38.4658499
+      ],
+      [
+       -122.724461,
+       38.466299
+      ],
+      [
+       -122.724477,
+       38.4663113
+      ],
+      [
+       -122.7254926,
+       38.4663094
+      ],
+      [
+       -122.7255998,
+       38.4663048
+      ],
+      [
+       -122.7256711,
+       38.4662883
+      ],
+      [
+       -122.725778,
+       38.4662556
+      ],
+      [
+       -122.7259559,
+       38.4661743
+      ],
+      [
+       -122.7259717,
+       38.4661742
+      ],
+      [
+       -122.7259716,
+       38.4661658
+      ],
+      [
+       -122.7260015,
+       38.4661419
+      ],
+      [
+       -122.7260319,
+       38.4661217
+      ],
+      [
+       -122.7260478,
+       38.4661216
+      ],
+      [
+       -122.7260477,
+       38.4661096
+      ],
+      [
+       -122.726073,
+       38.4660929
+      ],
+      [
+       -122.726169,
+       38.465988
+      ],
+      [
+       -122.7263097,
+       38.4657464
+      ],
+      [
+       -122.7263646,
+       38.4656137
+      ],
+      [
+       -122.7264537,
+       38.4653242
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

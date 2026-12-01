@@ -1,0 +1,146 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "suisun-logistics-center",
+  "source": "traced: City of Suisun City, Suisun Logistics Center Project Partially Recirculated Draft EIR (July 2026; CEQAnet SCH 2021010044), Exhibit 2-4, Conservation Easement (PDF p. 35), the yellow \"Project Site\" outline",
+  "sourceLabel": "Partially Recirculated Draft EIR, Exhibit 2-4 (July 2026)",
+  "sourceUrl": "https://ceqanet.lci.ca.gov/2021010044/4/Attachment/xzN3-o",
+  "query": null,
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2021010044/4",
+   "https://ceqanet.lci.ca.gov/2021010044/4/Attachment/xzN3-o"
+  ],
+  "documentSha256": "ca6596ea28bdb0e04ac2f83192aab5da51b879a4b6b55f0e442d3a524e2abffe",
+  "accuracy": "traced",
+  "accuracyNote": "Traced from the yellow \"Project Site\" outline in the recirculated Draft EIR's Exhibit 2-4 (a Bing aerial photo at about 1 m per pixel), between Walters Road, Petersen Road and State Route 12, placed on OpenStreetMap building footprints (fit RMS 2.1 m over 40 tiles; the fitted scale is 1.0147 m per pixel, the scale bar gives 1.0160). 160.7 acres as drawn; the EIR states 167.43 acres. The outline is the whole site to be annexed, including the 47 acres in its southern corner that stay open space; the Petersen Road right-of-way, also to be annexed, is outside it. Solano County's parcel layer could not be reached to check it.",
+  "license": "Traced facts from a public City of Suisun City CEQA document (the PDF is not redistributed). Georeference: OpenStreetMap contributors (ODbL 1.0), via Overture Maps.",
+  "features_used": 1,
+  "identification": {
+   "yellow_px": 37685,
+   "enclosed_px": 614609,
+   "other_enclosed_px": []
+  },
+  "georeference": {
+   "method": "building-footprint match: OpenStreetMap footprints rendered in the figure's frame and correlated with the aerial photo (coarse search over scale and rotation), then tile by tile (120 px tiles, half overlapping); each tile's local shift is a control point for trace.fit_similarity",
+   "scale_bar_m_per_px": 1.016,
+   "fitted_on": "the photo at 150 dpi (scale_m_per_unit is per pixel at that size)",
+   "scale_m_per_unit": 2.02937,
+   "rotation_deg": -0.052,
+   "rms_m": 2.12,
+   "controls": [],
+   "coarse_correlation": 0.081,
+   "tiles_used": 40,
+   "tiles_dropped_as_outliers": 4,
+   "median_m": 1.85,
+   "max_m": 5.5
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -121.9882367,
+       38.2415181
+      ],
+      [
+       -121.9882545,
+       38.2411017
+      ],
+      [
+       -121.9882472,
+       38.2392727
+      ],
+      [
+       -121.9873533,
+       38.2385785
+      ],
+      [
+       -121.9851776,
+       38.2367658
+      ],
+      [
+       -121.9828065,
+       38.2348506
+      ],
+      [
+       -121.9825204,
+       38.234601
+      ],
+      [
+       -121.9817529,
+       38.2339902
+      ],
+      [
+       -121.979586,
+       38.2322121
+      ],
+      [
+       -121.9794263,
+       38.2322106
+      ],
+      [
+       -121.9794021,
+       38.2330405
+      ],
+      [
+       -121.9794136,
+       38.2330497
+      ],
+      [
+       -121.9794334,
+       38.2432299
+      ],
+      [
+       -121.9878232,
+       38.2434001
+      ],
+      [
+       -121.9878727,
+       38.2433619
+      ],
+      [
+       -121.9878851,
+       38.2433092
+      ],
+      [
+       -121.9879907,
+       38.2432259
+      ],
+      [
+       -121.9880195,
+       38.2428512
+      ],
+      [
+       -121.9880162,
+       38.2423025
+      ],
+      [
+       -121.9880302,
+       38.242138
+      ],
+      [
+       -121.9880799,
+       38.241919
+      ],
+      [
+       -121.9881649,
+       38.2416638
+      ],
+      [
+       -121.9882367,
+       38.2415181
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
