@@ -361,3 +361,24 @@ for the projects the map already has from the later research (traced or placehol
 Transbay Parcel F, 524 Howard, 598 Brannan, 725 Harrison, Freedom West, the Matson Block, 400 2nd Street and San
 Francisco Gateway, none of which has massing on the map). Using that massing means reconciling each with the mapped
 record and boundary first; it is Matthew's call.
+
+## 2026-12-01: massing for ten San Francisco projects (Matthew)
+
+Matthew: "merge #48 and start on the massing for those ten". The ten are One Oak, 98 Franklin, Transbay Parcel F, 524
+Howard, 598 Brannan, 725 Harrison, Freedom West, the Matson Block, 400 2nd Street and San Francisco Gateway, mapped on
+Nov 4 without massing; the closed branch held massing for each. How they were brought over:
+
+- **Current plans, not superseded ones.** The closed branch drew One Oak's tower from the 2017 plans and 725 Harrison
+  from the 2019 plans, because the newer packets couldn't be reached then. Both could on Nov 23, so both are traced from
+  the plans of their current approvals (March 2026 and June 2022).
+- **The documents decide the site.** Transbay Parcel F's and 400 2nd Street's massing didn't fit the mapped outlines; the
+  Planning Commission packets name more lots than the project records did, so the boundaries were corrected.
+- **Buildings follow the project's stage.** Freedom West's envelopes are drawn as in entitlement, like the Railyards' and
+  the Matson Block's, where the closed branch drew them as proposed.
+- **Cameras** come from the closed branch, where they were tuned for these buildings.
+- The mapped records keep their own facts and stage (598 Brannan stays entitled, Freedom West keeps "up to 2,393 homes");
+  where a source document read for the massing settles or adds a doubt, the record says so.
+
+Open for Matthew (details in `docs/official-research/massing-sf-ten-2026-12.md`): the Matson Block's tower is drawn in
+one of the three positions the EIR will study; 98 Franklin is the 2020 design, not the 400-ft revision awaiting its
+development agreement; 524 Howard is a placeholder volume; Freedom West's envelopes fill whole parcels.

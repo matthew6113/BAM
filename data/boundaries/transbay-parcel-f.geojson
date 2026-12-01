@@ -2,14 +2,14 @@
  "type": "FeatureCollection",
  "properties": {
   "project": "transbay-parcel-f",
-  "source": "DataSF Parcels \u2013 Active and Retired, block 3721, lots 016 and 136",
+  "source": "DataSF Parcels \u2013 Active and Retired, block 3721, lots 016, 135, 136 and 138",
   "sourceLabel": "DataSF parcels",
   "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
-  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273721016%27%2C+%273721136%27%29&%24limit=5000",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273721016%27%2C+%273721135%27%2C+%273721136%27%2C+%273721138%27%29&%24limit=5000",
   "accuracy": "official",
-  "accuracyNote": "The lots of the Planning Department's records for 542-550 Howard Street (2016-013312): lot 016 (546 Howard Street), named in the conditional use record and the site permit, and lot 136, which replaced the records' lot 015A in DataSF's parcel map on May 22, 2017. No site area is given in the records read. 0.5 acres as drawn.",
+  "accuracyNote": "The four lots of Transbay Parcel F in the Planning Commission's approvals of Jan 9, 2020: \"Assessor's Block No. 3721, Lots 016, 135, 136, and 138\", \"four contiguous lots ... totaling 32,229 square feet (0.74 acres)\" (packet for record 2016-013312, draft motions); one passage of the packet names lot 137, the bus ramp property, where the others name 138. The Planning Department's project records name lots 015A and 016; lot 015A was retired on May 22, 2017, when lots 135 and 136 were added. The west edge follows the curved line of the Transit Center's bus ramp (lots 134 and 137), which isn't part of the site. 0.7 acres as drawn.",
   "license": "ODC Public Domain Dedication and License (DataSF)",
-  "features_used": 2
+  "features_used": 4
  },
  "features": [
   {
@@ -23,8 +23,8 @@
     "coordinates": [
      [
       [
-       -122.3978262,
-       37.7879065
+       -122.3980946,
+       37.7876951
       ],
       [
        -122.3973878,
@@ -35,28 +35,24 @@
        37.7881542
       ],
       [
-       -122.3974845,
-       37.7879788
+       -122.3974847,
+       37.7879797
       ],
       [
        -122.397207,
        37.7877557
       ],
       [
-       -122.3974537,
-       37.7875615
+       -122.3975243,
+       37.7875059
       ],
       [
-       -122.3976583,
-       37.7877247
+       -122.3979473,
+       37.7876299
       ],
       [
-       -122.3977305,
-       37.7876723
-      ],
-      [
-       -122.3978262,
-       37.7879065
+       -122.3980946,
+       37.7876951
       ]
      ]
     ]

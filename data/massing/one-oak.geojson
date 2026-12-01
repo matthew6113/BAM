@@ -1,0 +1,318 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "one-oak",
+  "illustrative": true,
+  "summary": "Illustrative massing: the 41-story tower and 14-story podium approved in 2026, traced from the plan set of that approval: the tower's floor plate to its 400-ft roof, the podium to about 139 ft with its court on the west side, and the ground floor under that court. The crown and rooftop equipment (to about 437 ft), balconies and the plaza in Oak Street aren't drawn.",
+  "note": "The approved building as simple volumes at its floor and roof heights, not the final design.",
+  "sourceUrl": "https://citypln-m-extnl.sfgov.org/Commissions/CPC/3_19_2026/Commission%20Packet/2024-005509ENVMAPDNXVARSHD_REV1.pdf",
+  "sourceLabel": "Planning Commission packet, March 2026 (PDF)",
+  "heightSourceUrl": "https://sfplanning.org/sites/default/files/agendas/2026-03/20260319_cpc%20%28ID%201559820%29.pdf",
+  "georeference": {
+   "plan": {
+    "scale_m_per_unit": 0.08457,
+    "rotation_deg": 9.457,
+    "rms_m": 0.23,
+    "controls": [
+     {
+      "label": "Oak Street, west end of the site (lot 005)",
+      "residual_m": 0.23
+     },
+     {
+      "label": "Oak Street and Van Ness Avenue (lot 001)",
+      "residual_m": 0.22
+     },
+     {
+      "label": "Van Ness Avenue and Market Street (lot 001)",
+      "residual_m": 0.28
+     },
+     {
+      "label": "Market Street, west end of the site (lot 005)",
+      "residual_m": 0.17
+     }
+    ]
+   },
+   "method": "The lot coverage plan's four site-boundary corners matched to the DataSF parcel corners (least-squares similarity); the tower plan moved onto it by the two sheets' north-west site corners."
+  },
+  "license": "Outlines: traced from a public SF Planning document. Lots: DataSF parcels (ODC-PDDL)."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Base",
+    "stage": "entitled",
+    "height_ft": 16.33,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Loading, parking entry and building services",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the ground floor under the west court, from the Planning Commission packet, Record No. 2024-005509 (One Oak), hearing March 19, 2026, the project sponsor's plans dated Feb 27, 2026, lot coverage plan (PDF p. 150); height from the building sections (PDF pp. 168-171)",
+    "note": "The ground floor where the podium above steps back from the west property line, to the level-2 floor at 16 ft 4 in."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4200904,
+       37.7751337
+      ],
+      [
+       -122.4199915,
+       37.7751439
+      ],
+      [
+       -122.419987,
+       37.7751321
+      ],
+      [
+       -122.4199761,
+       37.775077
+      ],
+      [
+       -122.4199459,
+       37.7749753
+      ],
+      [
+       -122.4199872,
+       37.7749421
+      ],
+      [
+       -122.42005,
+       37.774933
+      ],
+      [
+       -122.4200904,
+       37.7751337
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Podium",
+    "stage": "entitled",
+    "height_ft": 138.67,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Homes, lobby, leasing office and community room",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the building's outline less its west court and the tower, from the Planning Commission packet, Record No. 2024-005509 (One Oak), hearing March 19, 2026, the project sponsor's plans dated Feb 27, 2026, lot coverage plan (PDF p. 150); height from the building sections (PDF pp. 168-171)",
+    "note": "A 14-story podium: the roof is the level-15 floor at 138 ft 8 in, which the Planning Commission's agenda gives as approximately 139 ft. Balconies and the wind canopy aren't drawn."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4201117,
+       37.7752396
+      ],
+      [
+       -122.4197284,
+       37.7752874
+      ],
+      [
+       -122.4199239,
+       37.7752599
+      ],
+      [
+       -122.419951,
+       37.7752512
+      ],
+      [
+       -122.419971,
+       37.7752335
+      ],
+      [
+       -122.4199792,
+       37.7752108
+      ],
+      [
+       -122.4199675,
+       37.775118
+      ],
+      [
+       -122.4199557,
+       37.7750652
+      ],
+      [
+       -122.4199261,
+       37.7749752
+      ],
+      [
+       -122.4199082,
+       37.7749526
+      ],
+      [
+       -122.4198787,
+       37.7749399
+      ],
+      [
+       -122.4198448,
+       37.7749403
+      ],
+      [
+       -122.4198169,
+       37.7749532
+      ],
+      [
+       -122.4197707,
+       37.7749897
+      ],
+      [
+       -122.4197675,
+       37.7749881
+      ],
+      [
+       -122.4200208,
+       37.774788
+      ],
+      [
+       -122.42005,
+       37.774933
+      ],
+      [
+       -122.4199872,
+       37.7749421
+      ],
+      [
+       -122.4199459,
+       37.7749753
+      ],
+      [
+       -122.4199481,
+       37.7749875
+      ],
+      [
+       -122.4199761,
+       37.775077
+      ],
+      [
+       -122.4199915,
+       37.7751439
+      ],
+      [
+       -122.4200904,
+       37.7751337
+      ],
+      [
+       -122.4201117,
+       37.7752396
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "building",
+    "label": "Tower",
+    "stage": "entitled",
+    "height_ft": 400,
+    "podium_ft": null,
+    "base_ft": 0,
+    "use": "Homes (541 in the building), with amenity space on level 15",
+    "phase": null,
+    "illustrative": true,
+    "source": "illustrative: the tower's floor plate from the Planning Commission packet, Record No. 2024-005509 (One Oak), hearing March 19, 2026, the project sponsor's plans dated Feb 27, 2026, tower plan measurement and area (PDF p. 154), placed by the plans' site corners; roof height from the building sections (PDF pp. 168-171)",
+    "note": "Roof at 400 ft, 41 stories; the plans give the tower's footprint as 11,742 sq ft. The crown and the elevator overrun rise to about 437 ft and aren't drawn."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.419967,
+       37.7751181
+      ],
+      [
+       -122.4199787,
+       37.7752109
+      ],
+      [
+       -122.4199706,
+       37.7752333
+      ],
+      [
+       -122.4199507,
+       37.7752508
+      ],
+      [
+       -122.4199238,
+       37.7752595
+      ],
+      [
+       -122.4195806,
+       37.7753052
+      ],
+      [
+       -122.419543,
+       37.7753007
+      ],
+      [
+       -122.4195159,
+       37.7752792
+      ],
+      [
+       -122.4194965,
+       37.7752489
+      ],
+      [
+       -122.4194919,
+       37.77522
+      ],
+      [
+       -122.419509,
+       37.7751941
+      ],
+      [
+       -122.4197669,
+       37.7749882
+      ],
+      [
+       -122.419771,
+       37.77499
+      ],
+      [
+       -122.4198171,
+       37.7749535
+      ],
+      [
+       -122.419845,
+       37.7749406
+      ],
+      [
+       -122.4198785,
+       37.7749403
+      ],
+      [
+       -122.4199079,
+       37.7749529
+      ],
+      [
+       -122.4199257,
+       37.7749753
+      ],
+      [
+       -122.4199552,
+       37.7750652
+      ],
+      [
+       -122.419967,
+       37.7751181
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

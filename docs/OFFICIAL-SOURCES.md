@@ -123,6 +123,12 @@ network access; the "Update with full network access" sections in `docs/official
 supersede it.
 
 ### Next
+- `citypln-m-extnl.sfgov.org`, the Planning Department's document server, answered on 2026-11-23 for Planning Commission
+  packets requested by their full address (the links in each hearing's agenda or minutes); its front page still
+  doesn't. Packets from 2022 on are there, so the items earlier passes left in `verify` for want of it can be
+  checked: 2023+ motion numbers and minutes (536 Mission, San Francisco Gateway, Freedom West), the 2023 plans for 98
+  Franklin's 400-ft revision and the 2024 plans for 524 Howard (its massing is a placeholder). See
+  `docs/official-research/massing-sf-ten-2026-12.md`.
 - The nine projects carried over on 2026-11-23 from the Oct 19 pass (`530-sansome`, `536-mission`, `mission-point`,
   `seely-avenue`, `freedom-circle`, `pleasant-hills`, `santana-row`, `gateway-crossings`, `berkeley-space-center`;
   notes `docs/official-research/candidates-sf-financial-district.md`, `candidates-south-bay-2026-10.md`,

@@ -7,7 +7,7 @@
   "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
   "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%270770027%27%2C+%270783023%27%2C+%270783024%27%2C+%270783025%27%29&%24limit=5000",
   "accuracy": "approximate",
-  "accuracyNote": "The Freedom West lots on the two blocks the Planning Department's project page describes (bounded by Gough Street, Golden Gate Avenue, Laguna Street and Fulton Street, bisected by McAllister Street; a 10.37-acre site). No official lot list was reachable; the lots are those carrying the project's addresses in the Planning records (710 and 867 McAllister Street; 0770/027) and the rest of the block south of McAllister. Lot 0770/027 also holds the adjacent 880 McAllister Street senior housing site, a separate project, which is drawn inside. 10.8 acres as drawn.",
+  "accuracyNote": "The four lots the Draft EIR names (Jan 13, 2026, p. 2-1): \"10.37 acres on Assessor's Block 0783, Lots 023, 024, and 025, and Assessor's Block 0770, Lot 027\", bounded by Golden Gate Avenue, Gough Street, Fulton Street and Laguna Street and bisected by McAllister Street. The site leaves out the Bethel A.M.E. Church, 967-973 Golden Gate Avenue and part of 870-880 McAllister Street, where a separate senior housing project is planned; the parcel map doesn't split lot 0770/027, so that corner is drawn inside and the outline is approximate (10.8 acres). 10.8 acres as drawn.",
   "license": "ODC Public Domain Dedication and License (DataSF)",
   "features_used": 4
  },
