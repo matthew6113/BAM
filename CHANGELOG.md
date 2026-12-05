@@ -3,6 +3,13 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-05 (98 Franklin shown as its 2023 revision)
+
+Matthew: "switch 98 Franklin to the revised building". The six-weekly update (below) found that the development agreement for the revision passed in July 2023 (Ordinance 152-23), and its downtown project authorization closed as approved that August, so the 2020 design the record and massing showed was no longer the approved one.
+
+- **98-franklin**: the record now leads with the revised building, from the Planning Commission's packet for the Mar 30, 2023 hearing (https://citypln-m-extnl.sfgov.org/Commissions/CPC/3_30_2023/Commission%20Packet/2016-014802DNX-02PCAMAPDVASHD-02.pdf): 38 stories, a roof height of up to 400 ft (424 ft 3 in to the parapet, 431 ft 6 in to the elevator penthouse), about 560,543 gross sq ft, 385 homes on floors 6 to 38 over a five-story, 68-ft podium with about 84,991 sq ft of school space and about 2,978 sq ft of retail. `homes` 345 to 385. `affordableHomes` 69 to none shown: the revision meets its affordable housing requirement by dedicating land to the city (600 Van Ness Avenue, entitled for 168 homes, is the site contemplated), and whether any homes are affordable on site is a `verify` item. The 2020 approval (36 stories, about 365 ft, 345 homes) stays in the notes, stage note and timeline. Summary, stage note and program note reworded. `lastVerified` stays 2026-11-23: the project's status wasn't re-checked.
+- **Massing**: re-traced from the revised plan set's L8-20 floor plan (PDF p. 118): a tower 133 ft 6 in by 110 ft with its faces set in at the middle, to the 400-ft roof, on the same 68-ft podium. The plans say the upper floors aren't reduced, so one outline serves the whole tower. The plan's three property-line corners fit the parcels with RMS 0.01 m. The 2020 tower (130 ft by 110 ft, 365 ft) is no longer drawn.
+
 ## 2026-12-01 (the six-weekly update merged with main; 98 Franklin's revised building)
 
 The six-weekly update and its ten new projects (below) were written against the map as it stood on Nov 4. Main has since gained ten projects and massing for ten more (below), so the two were merged record by record: where only one side changed a field it is kept, and lists of sources and open questions are combined. Two records needed more than that:

@@ -152,3 +152,30 @@ for these buildings (for the Matson Block, a wider view from the north that hold
 - **598 Brannan**: the 160 Freelon lot is outlined as under construction inside an entitled project.
 - **725 Harrison**: the floor levels are the 2019 section's (see above).
 - **Freedom West**: whole-parcel envelopes overstate the buildings; the design standards would give footprints.
+
+## Update, 2026-12-05: 98 Franklin re-traced from the 2023 plans
+
+The six-weekly update (merged Dec 1) found that 98 Franklin's development agreement passed on July 25, 2023
+(Ordinance 152-23), and Matthew asked to show the revised building. Source: the Planning Commission packet for
+the hearing of Mar 30, 2023, `https://citypln-m-extnl.sfgov.org/Commissions/CPC/3_30_2023/Commission%20Packet/2016-014802DNX-02PCAMAPDVASHD-02.pdf`
+(sha256 `cffe1d92…47aba65`), read Dec 5, and that hearing's agenda (items 14a-14d).
+
+| fact | source | quote |
+|---|---|---|
+| revised project | executive summary, draft motion | "the construction of a new 38-story mixed-use building reaching a roof height up to 400 feet tall (431'6" inclusive of rooftop screening/mechanical equipment). The Modified Project includes a total of approximately 560,543 gross square feet of uses, with approximately 416,286 gross square feet of residential use (385 dwelling units situated on floors 6 through 38) situated atop a 5-story podium containing approximately 84,991 square feet of school use (French American International High School) and approximately 2,978 square feet of retail" |
+| unit mix, parking | same | "275 studio or one-bedroom units, 72 two-bedroom units, and 38 three-bedroom units"; "up to 110 vehicle parking and 3 car share spaces" |
+| rooftop | draft motion | "a rooftop parapet reaching 424'3" feet tall (24'3 over the 400' height limit) and an elevator penthouse machine room reaching 431' 6"" |
+| podium | draft motion | "a 5-story podium reaching a maximum height of 68'"; "a full lot coverage podium containing non-residential uses" |
+| affordable housing | draft motion, finding U | "the Modified Project's method of affordable housing compliance ... is land dedication as provided for in the Development Agreement ... the Project Sponsor will dedicate a site (currently proposed as 600 Van Ness Avenue) to the City for purposes of constructing an 100% affordable housing project"; "The Modified Project proposes 385 units, 35% of which is 135 units. As currently entitled, the 600 Van Ness project includes 168 units" |
+| the 2020 approval | executive summary | "The Initial Project proposed a 36-story, 365-foot tall (396'8" inclusive of rooftop screening/mechanical equipment), with approximately 524,014 gross square feet, including ... 345 dwelling units" |
+| tower plan | plan set, PDF p. 118 (L8-20) and p. 120 (L33-36) | dimensions 141'-9" and 133'-6" along Oak Street, 125'-0" and 110'-0" along Franklin Street; "The Project's tower average floor size is 11,988sf with a maximum plan length is 133'6" and the maximum diagonal dimension is 173'. The gross floor area of the top one-third of the height of the tower is not reduced" |
+| heights | plan set, PDF pp. 102-105 | "TOP OF ROOF: 400'-0"", "TOP OF PARAPET: 424'-3"", "TOP OF PODIUM ROOF: 68'-0"" |
+
+As traced: the sheet is the 1/32" = 1'-0" drawing reduced to about 94 percent, so its scale is taken from the two
+lot dimensions (299.55 pt for 141'-9", 264.29 pt for 125'-0"); the tower's dimension lines then read 133.5 ft and
+110.0 ft. The outline is the plan's closed heavy line, 13,057 sq ft to the balcony tips against the plans' 11,988
+sq ft average floor (the 2020 trace compared the same way: 12,432 against 11,577). Three property-line corners
+fit the parcels with RMS 0.01 m.
+
+In the tables above, the `98-franklin` row and the "For Matthew's review" item describe the 2020 design as drawn
+on Dec 1; this update replaces it.
