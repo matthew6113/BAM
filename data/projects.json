@@ -9555,22 +9555,22 @@
       "acres": 0.51,
       "acresNote": "No site area is given in the records read. The three lots the project record names (block 0836, lots 008, 009 and 013) come to about 22,400 sq ft (0.51 acres) in DataSF's parcel map.",
       "program": {
-        "homes": 345,
-        "affordableHomes": 69,
+        "homes": 385,
+        "affordableHomes": null,
         "affordablePct": null,
         "officeLabSqft": null,
         "commercialSqftTotal": null,
         "retailSqft": 2978,
         "hotelKeys": null,
         "openSpaceAcres": null,
-        "notes": "As approved in 2020: a 36-story mixed-use building about 365 ft tall (about 397 ft with rooftop screening and mechanical equipment) with 345 homes, 20% of them affordable, about 84,815 gross sq ft of school space for the International High School of the French American International School, about 3,229 gross sq ft of retail and three below-grade levels with up to 111 parking spaces (Ordinance 152-23); the building permit application describes 37 stories. The development agreement approved in July 2023 (Ordinance 152-23) raises the height limit to 400 ft, allows up to 385 homes, lets the developer dedicate land at 600 Van Ness Avenue to the city for affordable housing, and vests the approvals for five years from the agreement's effective date. The revised building, heard with it on Mar 30, 2023, is 38 stories with a roof height of up to 400 ft (431 ft 6 in with rooftop screening), about 560,543 gross sq ft, 385 homes over a five-story podium with about 84,991 sq ft of school use and about 2,978 sq ft of retail (Planning Commission agenda). The pipeline counts 69 affordable homes on site and 2,978 sq ft of retail."
+        "notes": "As revised and approved in 2023: a 38-story mixed-use building with a roof height of up to 400 ft (424 ft 3 in to the parapet, 431 ft 6 in to the elevator penthouse), about 560,543 gross sq ft: 385 homes on floors 6 to 38 (275 studios or one-bedrooms, 72 two-bedrooms and 38 three-bedrooms) over a five-story, 68-ft podium with about 84,991 sq ft of school space for the International High School of the French American International School and about 2,978 sq ft of retail, and three below-grade levels with up to 110 parking spaces (Planning Commission packet, Mar 30, 2023). The development agreement approved in July 2023 (Ordinance 152-23) raises the height limit to 400 ft, allows up to 385 homes, has the developer dedicate land to the city for an affordable housing project (600 Van Ness Avenue, entitled for 168 homes, is the site contemplated) as the project's way of meeting its affordable housing requirement, and vests the approvals for five years from the agreement's effective date. As first approved in 2020: a 36-story building about 365 ft tall (about 397 ft with rooftop screening and mechanical equipment) with 345 homes, 20% of them affordable, about 84,815 gross sq ft of school space, about 3,229 gross sq ft of retail and up to 111 parking spaces (Ordinance 152-23); the building permit application, filed in 2021, describes 37 stories. The pipeline still lists 345 homes, 69 of them affordable on site, with the revision's 2,978 sq ft of retail."
       },
       "developer": "98 Franklin Street, LLC (the owner and developer named in Ordinance 152-23). The building would house the International High School of the French American International School.",
       "publicPartners": [
         "San Francisco Planning Department"
       ],
       "stage": "entitled",
-      "stageNote": "Approved. The Planning Commission approved the project in May 2020 (Motions 20726–20728 on May 28): a 36-story building about 365 ft tall with 345 homes over about 84,815 sq ft of school space. A revision raising the height limit to 400 ft for up to 385 homes came with a development agreement, which the Board of Supervisors finally passed on July 25, 2023 and the Mayor approved on July 28, 2023 (Ordinance 152-23); the Planning Code and zoning map amendments and the revised downtown project authorization closed as approved in July and August 2023, and an addendum to the environmental review on Jan 30, 2025. The Planning Department's own development agreement record still shows as under review. The building permit application filed Feb 18, 2021 hasn't been issued.",
+      "stageNote": "Approved. The Planning Commission approved the project in May 2020 (Motions 20726–20728 on May 28): a 36-story building about 365 ft tall with 345 homes over about 84,815 sq ft of school space. A revision to a 38-story building with a 400-ft roof and 385 homes came with a development agreement, which the Board of Supervisors finally passed on July 25, 2023 and the Mayor approved on July 28, 2023 (Ordinance 152-23); the Planning Code and zoning map amendments and the revised downtown project authorization closed as approved in July and August 2023, and an addendum to the environmental review on Jan 30, 2025. The Planning Department's own development agreement record still shows as under review. The building permit application filed Feb 18, 2021 hasn't been issued.",
       "timeline": [
         {
           "date": "2016-11-09",
@@ -9610,8 +9610,8 @@
         }
       ],
       "nextMilestone": "A building permit: the application filed Feb 18, 2021 was still filed, not issued, on Nov 23, 2026.",
-      "summary": "A 36-story tower on Franklin Street between Market and Oak, half a block from Van Ness Avenue, with 345 homes above new classrooms for the International High School of the French American International School and ground-floor retail. It was approved in 2020 and studied in the Hub Plan's environmental review with 30 Van Ness. A revision would let it rise from 365 to 400 ft with up to 385 homes, under a development agreement the Board of Supervisors approved in July 2023. Construction hasn't started.",
-      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), the three lots the project record names (block 0836, lots 008, 009 and 013), about 0.51 acres; official (pipeline/bam_pipeline/sites/boundary_sf_scan_sites.py). Massing (pipeline/bam_pipeline/sites/massing_98_franklin.py): the 2020 approval's 365-ft tower and five-story, 68-ft podium as two volumes; the tower's outline is the lower tower floor of the approved plans (Planning Commission packet for the May 28, 2020 hearing, PDF p. 126), registered to the parcel corners (RMS 0.01 m), and the podium is the rest of the lots. The rooftop screen (to 396 ft 8 in) and the podium's terraces aren't drawn, nor is the 2023 revision (38 stories, 400 ft, up to 385 homes), whose development agreement passed in July 2023 (Ordinance 152-23); its plans weren't traced. Illustrative, drawn as entitled. How it relates to nearby projects: One Oak (one-oak) is on the same block, about 20 m east; 10 South Van Ness (10-south-van-ness) is about 37 m away across Market Street, and 30 Van Ness (30-van-ness) about 114 m away.",
+      "summary": "A 38-story, 400-ft tower on Franklin Street between Market and Oak, half a block from Van Ness Avenue, with 385 homes above new classrooms for the International High School of the French American International School and ground-floor retail. First approved in 2020 at 36 stories and 345 homes, and studied in the Hub Plan's environmental review with 30 Van Ness, it was revised in 2023 under a development agreement the Board of Supervisors approved that July, which has the developer give the city land for an affordable housing project. Construction hasn't started.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), the three lots the project record names (block 0836, lots 008, 009 and 013), about 0.51 acres; official (pipeline/bam_pipeline/sites/boundary_sf_scan_sites.py). Massing (pipeline/bam_pipeline/sites/massing_98_franklin.py): the 2023 approval's 38-story, 400-ft tower and five-story, 68-ft podium as two volumes; the tower's outline is the L8-20 floor of the approved plans (Planning Commission packet for the Mar 30, 2023 hearing, PDF p. 118), registered to the parcel corners (RMS 0.01 m), and the podium is the rest of the lots. The parapet (424 ft 3 in), the elevator penthouse (431 ft 6 in) and the podium's terraces aren't drawn. Until Dec 5, 2026 the massing was the 2020 approval's 365-ft tower; Matthew asked for the revised building. Illustrative, drawn as entitled. How it relates to nearby projects: One Oak (one-oak) is on the same block, about 20 m east; 10 South Van Ness (10-south-van-ness) is about 37 m away across Market Street, and 30 Van Ness (30-van-ness) about 114 m away.",
       "officialLinks": [],
       "sources": [
         "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2016-014802PRJ",
@@ -9630,12 +9630,14 @@
         "https://sfgov.legistar.com/View.ashx?M=F&ID=12195250&GUID=02A8697E-BD65-4186-9386-603BFDF02BE7",
         "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2016-014802PRJ.pdf",
         "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/20200528_cal_min.pdf",
-        "https://sfplanning.org/sites/default/files/agendas/2023-03/20230330_cal%20%28ID%201361438%29.pdf"
+        "https://sfplanning.org/sites/default/files/agendas/2023-03/20230330_cal%20%28ID%201361438%29.pdf",
+        "https://citypln-m-extnl.sfgov.org/Commissions/CPC/3_30_2023/Commission%20Packet/2016-014802DNX-02PCAMAPDVASHD-02.pdf"
       ],
       "verify": [
         "the development agreement's effective date, and so when the five-year vesting of the approvals ends (the executed agreement in file 221163 wasn't opened)",
         "why the Planning Department's development agreement record (2016-014802DVA) still shows as under review when Ordinance 152-23 passed in July 2023",
-        "which design will be built: the record and the massing show the 2020 approval (36 stories, 365 ft, 345 homes); the 2023 revision (38 stories, 400 ft, 385 homes) has its development agreement and downtown project authorization, and the pipeline's 2,978 sq ft of retail is the revision's figure"
+        "whether any of the 385 homes are affordable on site: the 2023 approval meets the requirement by dedicating land (600 Van Ness Avenue is contemplated), while the pipeline still lists the 2020 approval's 345 homes with 69 affordable",
+        "the Planning Commission's motion number for the revised downtown project authorization (2016-014802DNX-02, closed as approved Aug 15, 2023)"
       ],
       "lastVerified": "2026-11-23"
     },
