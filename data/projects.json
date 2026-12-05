@@ -257,7 +257,7 @@
           "https://sfist.com/2026/06/17/candlestick-point-development-to-finally-start-construction-this-summer/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "hunters-point-shipyard",
@@ -414,7 +414,7 @@
           "https://www.sfchronicle.com/bayarea/article/Huge-Candlestick-project-going-ahead-as-cleanup-14039536.php"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "potrero-power-station",
@@ -524,6 +524,14 @@
         {
           "date": "2026-10-13",
           "event": "Mayor approves the amended and restated development agreement (Ordinance 208-26) and the Special Use District amendments (Ordinance 209-26)."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "An ordinance to vacate fire-access easements on parts of Humboldt Street, Delaware Street and private streets and lots in the project area is introduced at the Board of Supervisors (File 261208); it is on the Land Use and Transportation Committee's Dec 7 agenda."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "The amended and restated development agreement (Ordinance 208-26) takes effect, 31 days after the Mayor signed it."
         }
       ],
       "nextMilestone": null,
@@ -557,7 +565,8 @@
         "https://sfgov.legistar.com/View.ashx?M=F&ID=15819011&GUID=26E5C3B5-7BD9-4A4B-8261-7C2751F2137D",
         "https://sfgov.legistar.com/View.ashx?M=F&ID=15865420&GUID=3E0820DB-AA3F-4A13-81C8-36E02A9C6166",
         "https://media.api.sf.gov/documents/o0208-26.pdf",
-        "https://media.api.sf.gov/documents/o0209-26.pdf"
+        "https://media.api.sf.gov/documents/o0209-26.pdf",
+        "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8311703&GUID=FFFBE54D-96B5-46BD-9E79-98B559BE4690"
       ],
       "verify": [
         "the Sophie Maxwell Building's opening date (press: Oct 2025; the only other record is a developer release reposted on sfbos.org; permit marked complete Aug 28, 2026)",
@@ -589,7 +598,7 @@
           "https://sfyimby.com/category/potrero-power-station"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "pier-70",
@@ -726,7 +735,7 @@
           "https://therealdeal.com/san-francisco/2026/07/16/brookfield-wants-more-apartments-at-pier-70-project/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "mission-rock",
@@ -842,7 +851,7 @@
           "https://sfyimby.com/category/Visa"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "mission-bay",
@@ -958,7 +967,7 @@
         "first construction dates on Block 4 East's permits (202512161871 and 202512172072)",
         "the plan and agreement amendments for Block 12 West (535 more homes and a 250-ft height limit proposed; OCII expects them before its commission in early 2027)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "treasure-island",
@@ -1067,9 +1076,13 @@
         {
           "date": "2026-11-06",
           "event": "TIDA board hears an update on the unit increase as an informational item."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Ordinances to appropriate $58 million to TIDA and to issue up to $58 million in certificates of participation, reimbursing the developer for Stage 2 public improvements, are introduced at the Board of Supervisors (Files 261297 and 261298)."
         }
       ],
-      "nextMilestone": "Planning Commission hearing on the General Plan, Special Use District and Design for Development amendments for the unit increase, to be held on or after Nov 19, 2026 (not on the Nov 19 agenda), with TIDA board and Board of Supervisors action to follow. The dates TIDA targeted in June (TIDA board Oct 14, Planning Commission Oct 22, Board of Supervisors in November) were not met.",
+      "nextMilestone": "Planning Commission hearing on the General Plan, Special Use District and Design for Development amendments for the unit increase; it was not on the Planning Commission agendas through Dec 10, 2026 or the TIDA board's Dec 9 agenda, and no date is published. TIDA board and Board of Supervisors action would follow. The dates TIDA targeted in June (TIDA board Oct 14, Planning Commission Oct 22, Board of Supervisors in November) were not met.",
       "summary": "A former naval base in the middle of the Bay becoming a new neighborhood of up to 8,000 homes and 300 acres of open space, with a smaller set of homes on Yerba Buena Island. More than 1,200 homes are finished.",
       "massingNotes": "Boundary: DataSF Height and Bulk Districts (h9wh-cg3m, Public Domain U.S. Government), the union of height values containing \"-TI\" or \"YBI\" (about 390.4 acres, without Job Corps); it also gives the height envelope, up to 450 ft (75-TI/450 Flex Zone-TI), with the 2024 Design for Development adding 5 ft in some areas. Tallest built so far is Isle House at 22 stories (permit). Massing: 43 Design for Development blocks (2024 update, Fig. T4.q, used for names and checked against the zoning) drawn to the zoning height districts, 45–125 ft, with flex tower zones to 240, 315 and 450 ft over their base (illustrative); built buildings from footprints with DBI stories (Isle House to its mapped 220 ft; others estimated at 10.3 ft per story, illustrative). Yerba Buena Island hillside zones, parks, the historic core and Job Corps are not drawn. The 2010 draft EIR expects about 5–7 residential buildings taller than 23 stories.",
       "officialLinks": [
@@ -1106,7 +1119,10 @@
         "https://citypln-m-extnl.sfgov.org/Commissions/CPC/11_5_2026/Commission%20Packet/20261015_cpc_min.pdf",
         "https://www.sf.gov/meeting-20261106-november-6-2026-tida-board-of-directors-special-meeting-agenda/",
         "https://citypln-m-extnl.sfgov.org/Commissions/CPC/10_15_2026/Commission%20Packet/2007.0903GPA-03.pdf",
-        "https://www.sf.gov/meeting-20261014-october-14-2026-tida-board-of-directors-meeting/"
+        "https://www.sf.gov/meeting-20261014-october-14-2026-tida-board-of-directors-meeting/",
+        "https://sfplanning.org/sites/default/files/agendas/2026-12/20261210_cpc%20%28ID%201598561%29.pdf",
+        "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8340621&GUID=73AF0FEE-C6F5-4EEF-8460-B89B1D4EA9E7",
+        "https://www.sf.gov/meeting-20261209-december-9-2026-tida-board-of-directors-meeting-agenda"
       ],
       "verify": [
         "TIDA, Planning Commission and Board action on the unit increase (targeted Oct–Nov 2026)",
@@ -1130,7 +1146,7 @@
           "https://www.bisnow.com/news/san-francisco/construction-development/these-5-decommissioned-military-bases-are-the-bay-areas-biggest-development-opportunities-74375"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "india-basin",
@@ -1275,7 +1291,7 @@
           "https://www.bcdc.ca.gov/wp-content/uploads/sites/354/2024/12/Applicant-Presentation-IBSP.pdf"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "stonestown",
@@ -1371,7 +1387,7 @@
           "https://www.kqed.org/news/11996058/sf-supervisors-greenlight-stonestown-galleria-revamp-to-add-3500-homes"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "balboa-reservoir",
@@ -1503,7 +1519,7 @@
       "verify": [
         "the open-space total once designs are final (development agreement: about 4.0 acres)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "parkmerced",
@@ -1626,7 +1642,7 @@
           "https://therealdeal.com/sanfrancisco/2022/08/12/maximus-unveils-plans-for-sfs-parkmerced"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "brisbane-baylands",
@@ -1660,7 +1676,7 @@
         "City of Brisbane"
       ],
       "stage": "entitlement",
-      "stageNote": "The Final EIR and staff-recommended 2026 Specific Plan were published May 14, 2026. The Planning Commission recommended approval 5–0 on Aug 13, 2026. City Council hearings began Sept 14, 2026 and continued on Sept 29, Oct 6, Oct 15, Oct 20, Oct 26, Nov 9 and Nov 19; the ninth hearing, on financing, is set for Nov 23, 2026, and the Council has not yet acted. Tentative Baylands meetings are listed for Dec 3 and Dec 7, 2026. The development agreement is expected to be negotiated and adopted after the Council acts on the Specific Plan; the Planning Commission continued its hearing on it off calendar on Sept 24, 2026.",
+      "stageNote": "The Final EIR and staff-recommended 2026 Specific Plan were published May 14, 2026. The Planning Commission recommended approval 5–0 on Aug 13, 2026. City Council hearings began Sept 14, 2026; the eleventh meeting, on Dec 3, reviewed the first set of redline revisions. On Nov 19 the Council directed that the plan be amended to a 1,800-unit baseline. Staff say Council action on the Specific Plan and Final EIR is scheduled for Dec 14, 2026, with Dec 17 if needed; the Council has not yet acted. The development agreement is expected to be negotiated and adopted after the Council acts on the Specific Plan; the Planning Commission continued its hearing on it off calendar on Sept 24, 2026.",
       "timeline": [
         {
           "date": "2006-02-27",
@@ -1697,9 +1713,21 @@
         {
           "date": "2026-11-19",
           "event": "City Council holds the eighth night of its hearing on the plan (after Oct 15, Oct 20, Oct 26 and Nov 9), on water infrastructure, public safety and EIR alternatives; no vote yet."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "City Council directs that the Specific Plan be amended to a 1,800-unit baseline, with west-side remediation required by operable unit and water supply shown in two stages."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "City Council continues its hearing (fiscal analysis and meeting schedule); staff set Council action for Dec 14, 2026."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "City Council holds the eleventh meeting of its hearing, reviewing the first set of redline revisions to the Specific Plan; no action requested."
         }
       ],
-      "nextMilestone": "Continued City Council hearing on financing and revenue-positive development (Nov 23, 2026), then tentative Baylands meetings on Dec 3 and Dec 7, 2026; the Council's vote on the Final EIR, Specific Plan and related amendments has no published date.",
+      "nextMilestone": "A further hearing on the remaining redlines (Dec 7, 2026), then City Council action on the Specific Plan and Final EIR, scheduled for Dec 14, 2026, with additional consideration on Dec 17 if needed.",
       "summary": "A plan for 2,200 homes, 7 million sq ft of commercial space and nearly 150 acres of open space on about 680 acres of the Baylands in Brisbane, a former rail yard and San Francisco landfill on the city line, keeping the historic Roundhouse. Two decades in planning, it was recommended by the Planning Commission in August 2026 and is now before the City Council.",
       "massingNotes": "Boundary: trace the 2026 plan figures (Specific Plan Fig. 2.3.1, General Plan land use map and zoning map). The city's ArcGIS layer 'Baylands Specific Plan Boundary' (org UGpGSV1ugL0pHSgX) is marked DRAFT, last edited June 2022, covers about 702 acres and has no posted license, so it is approximate only. Land use: the 2026 staff-recommended Baylands Specific Plan (not yet adopted; recommended by the Planning Commission Aug 13, 2026), Fig. 2.3.1, fitted to the draft boundary (RMS 1.9 m) and labelled draft; it is newer than the adopted General Plan's two Planned Development designations. Landmark: the Bayshore Roundhouse from its OpenStreetMap footprint at about 25 ft (Council staff report, Sept 29, 2026).",
       "officialLinks": [
@@ -1727,7 +1755,9 @@
         "https://ceqanet.lci.ca.gov/Project/2006022136",
         "https://brisbaneca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12784,plainText=false)",
         "https://www.brisbaneca.gov/baylands",
-        "https://brisbaneca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12742,plainText=false)"
+        "https://brisbaneca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12742,plainText=false)",
+        "https://brisbaneca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12799,plainText=false)",
+        "https://brisbaneca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12792,plainText=false)"
       ],
       "verify": [
         "the City Council's vote and its resolution and ordinance numbers",
@@ -1736,7 +1766,8 @@
         "a non-draft GIS boundary for the plan area",
         "updated remediation schedules (the plan projects remediation west of Caltrain complete in mid-2027) and the phase timing the development agreement will set",
         "the development agreement's terms: the Nov 23, 2026 staff report says it is 'anticipated to be negotiated and adopted after Council acts on the Specific Plan', and the Planning Commission continued its hearing on Development Agreement 2026-DA-01 off calendar on Sept 24, 2026 (replaces the item that cites a Council hearing on Oct 26, 2026)",
-        "what the Council decided on Nov 23, 2026 and whether the tentative Dec 3 and Dec 7 meetings were held (no minutes of the Oct 15 to Nov 19 hearings are posted yet)"
+        "whether the 1,800-unit baseline the Council directed on Nov 19, 2026 is in the plan the Council adopts (the program still shows the staff-recommended 2,200 homes)",
+        "whether the Council acts on Dec 14 or Dec 17, 2026 as staff scheduled, and whether the Dec 7 meeting was held (no minutes of the Sept 14 to Dec 3 hearings are posted yet)"
       ],
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
@@ -1748,7 +1779,7 @@
           "https://thebaylands.com/info"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "willow-village",
@@ -2058,7 +2089,7 @@
           "https://www.svvoice.com/santa-claras-amenity-problem-is-bigger-than-the-super-bowl-and-world-cup/amp/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "downtown-west",
@@ -2161,7 +2192,7 @@
           "https://www.cbsnews.com/sanfrancisco/news/newsom-sb7-environmental-review-san-jose-downtown-west-google"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "north-bayshore",
@@ -2259,7 +2290,7 @@
           "https://www.mv-voice.com/housing/2025/06/02/mountain-view-faces-housing-uncertainty-as-google-looks-to-sell-off-middlefield-park-property/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "moffett-park",
@@ -2316,7 +2347,7 @@
           "event": "Planning Commission approves an 8-story, 265-unit apartment building at 1215 Bordeaux Dr."
         }
       ],
-      "nextMilestone": "Planning Commission hearing on Nov 23, 2026 on 543 apartments in two buildings at 220 Humboldt Ct., 187 of them affordable.",
+      "nextMilestone": "The City Council is to consider, on Dec 8, 2026, a conditional $9 million Housing Fund award to the 187 affordable homes at 220 Humboldt Ct. The 543-apartment project there (two buildings) went to the Planning Commission as a study session on Nov 23, 2026; a formal decision comes at a later hearing (no date published).",
       "summary": "A rezoning of Sunnyvale's bayside office parks to allow up to 20,000 homes alongside 10 million sq ft of new office and R&D space. It's a zoning plan rather than a single development: each property owner builds under it with its own approvals.",
       "massingNotes": "Plan-scale: draw the boundary only, from Sunnyvale GIS GeneralPlan MapServer layer 8 \"Specific Plan Boundary\" (SP_Code='MP'; one polygon of about 1,271.6 acres; no license stated, so confirm terms). No invented buildings. Land use: the city's MP- zoning districts (Sunnyvale GIS ZoningLegend layer 2, as published) from Ordinance 3218-23 (July 2023), with the ecological combining district drawn as open space; 1,158 of 1,278 acres (streets aren't zoned).",
       "officialLinks": [
@@ -2336,12 +2367,14 @@
         "https://gis.sunnyvale.ca.gov/arcgis/rest/services/ZoningLegend/MapServer/1",
         "https://gis.sunnyvale.ca.gov/arcgis/rest/services/ZoningLegend/MapServer/2",
         "https://legistar.granicus.com/Sunnyvale/attachments/9e4fb7da-780f-4864-a6b3-1d608964884b.pdf",
-        "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=8326384&GUID=F54C2461-A513-4F71-86AA-6B09C259D566"
+        "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=8326384&GUID=F54C2461-A513-4F71-86AA-6B09C259D566",
+        "https://webapi.legistar.com/v1/sunnyvaleca/matters/17286/texts"
       ],
       "verify": [
         "other approvals under the plan, including staff-level ones and a padel facility at 1365 Geneva Dr. (Planning Commission, Mar 2025)",
         "the license terms of the Sunnyvale GIS plan boundary",
-        "the Planning Commission's Nov 23, 2026 decision on 543 apartments at 220 Humboldt Ct. (file 26-0863, PLNG-2026-0521), and the City Council's later action on Housing Fund money for its 187 affordable homes"
+        "the City Council's Dec 8, 2026 action on a conditional $9 million Housing Fund award to 220 Humboldt Ct. (file 26-0910; the Housing and Human Services Commission recommended it 5-0 on Nov 23, 2026)",
+        "the date of the Planning Commission's formal hearing on 543 apartments at 220 Humboldt Ct. (PLNG-2026-0521; its Nov 23, 2026 appearance was a study session)"
       ],
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
@@ -2350,7 +2383,7 @@
           "https://siliconvalleyathome.org/resources/sunnyvale-moffett-park-specific-plan/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "the-rise",
@@ -2385,7 +2418,7 @@
         "City of Cupertino"
       ],
       "stage": "infrastructure",
-      "stageNote": "Site work only so far. The developer finished remedial soil excavation on the west side of Wolfe Road in Feb 2024. The City Council approved the Phase 1 final map on July 21, 2026 (Resolution 26-080), and the city will issue no permits for vertical construction on the west side until that map is recorded. A bond hearing for 234 affordable apartments on Block 5 with Eden Housing was postponed on Oct 6, 2026 and tabled on Oct 20, 2026.",
+      "stageNote": "A bond hearing for 234 affordable apartments on Block 5 with Eden Housing was postponed on Oct 6, 2026 and tabled on Oct 20, 2026; it returned to the City Council on Dec 1, 2026 (TEFRA hearing on up to $75 million in CMFA bonds), and the result had not been posted as of Dec 5, 2026.",
       "timeline": [
         {
           "date": "2018-09-21",
@@ -2434,6 +2467,10 @@
         {
           "date": "2026-10-20",
           "event": "City Council tables the bond hearing for the Block 5 affordable apartments, 5-0, without holding it."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "The Block 5 bond hearing (up to $75 million in CMFA bonds for 234 affordable apartments with Eden Housing) returns to the City Council's agenda, continued from Oct 20."
         }
       ],
       "nextMilestone": "Recording of the Phase 1 final map; the city will issue no permits for vertical construction on the west side until it records.",
@@ -2462,14 +2499,15 @@
         "https://cupertino.legistar.com/LegislationDetail.aspx?ID=8261080&GUID=666C4815-E894-4024-97E8-085BD9D0D41B",
         "https://legistar.granicus.com/cupertino/attachments/4cf451ed-304d-45d2-8543-ff33bbee7d28.pdf",
         "https://legistar.granicus.com/cupertino/attachments/5b1048a3-4b88-4637-81de-a1762e0aa578.pdf",
-        "https://cupertino.legistar.com/LegislationDetail.aspx?ID=8288660&GUID=1E8F162F-3C88-42C7-8210-5415AA60A686"
+        "https://cupertino.legistar.com/LegislationDetail.aspx?ID=8288660&GUID=1E8F162F-3C88-42C7-8210-5415AA60A686",
+        "https://legistar.granicus.com/cupertino/attachments/edd154a9-cdd1-4d57-bfd2-9b03b6420ed4.pdf"
       ],
       "verify": [
         "when the Phase 1 final map (Tract 10706) records",
         "when the above-ground mall demolition finished (Sept 2021: demolition permits issued for Macy's and the mall parking structures; the JCPenney garage pending)",
         "a building permit application for the Block 5 affordable building (234 homes with Eden Housing)",
-        "whether the tabled conduit bond hearing for the Block 5 apartments (Resolution 26-103, up to $135 million through the California Municipal Finance Authority) comes back to the City Council (not on any agenda through Nov 24, 2026)",
-        "the informational memo the Mayor asked for on Oct 6, 2026 on the PCE and TCE plume and its effect on design and cleanup for Block 5"
+        "the informational memo the Mayor asked for on Oct 6, 2026 on the PCE and TCE plume and its effect on design and cleanup for Block 5",
+        "the City Council's Dec 1, 2026 action on the Block 5 TEFRA hearing and CMFA bond resolution (file 26-15606, up to $75 million; earlier versions of the item named up to $135 million); minutes not posted as of Dec 5, 2026"
       ],
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
@@ -2487,7 +2525,7 @@
           "https://siliconvalleyathome.org/cupertinos-long-awaited-project-to-begin-construction-in-2026/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "concord-naval-weapons-station",
@@ -2608,7 +2646,7 @@
           "https://www.connectcre.com/stories/navy-city-of-concord-agree-on-transfer-of-former-naval-weapons-station/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "oakland-coliseum",
@@ -2643,7 +2681,7 @@
         "Alameda County"
       ],
       "stage": "proposed",
-      "stageNote": "The City's interest is being sold. Under Ordinance 13895 (July 21, 2026), Oakland Acquisition Company buys the Arena Parcel for $50M in cash and the Stadium Parcel for $60M with seller financing in one closing, targeted for Sept 1, 2026 and no later than Jan 30, 2027. Alameda County approved a non-binding term sheet for its interest on May 28, 2026. No development plan has been approved. As of Nov 24, 2026, the County Board was still negotiating price and terms for its interest in closed session (no reportable action on Oct 20); no closing has been recorded.",
+      "stageNote": "The City's interest is being sold. Under Ordinance 13895 (July 21, 2026), the City and Oakland Acquisition Company executed a second amendment to the sale agreement, effective Nov 23, 2026: the company buys the Arena Parcel for $50M in cash and the Stadium Parcel for $60M with seller financing, in a simultaneous closing targeted for Dec 9, 2026 and no later than Dec 31, 2026 (or, by mutual agreement, Jan 30, 2027). On Dec 1, 2026 the City Council acknowledged the agreement and asked Alameda County to enter into one with the company on similar terms, 7–1. Alameda County approved a non-binding term sheet for its interest on May 28, 2026 and was still negotiating price and terms in closed session, with the item on its Dec 8, 2026 agenda. No development plan has been approved and no closing has been recorded.",
       "timeline": [
         {
           "date": "2015-03-31",
@@ -2672,9 +2710,17 @@
         {
           "date": "2026-07-21",
           "event": "City Council gives final passage to the second amendment of the sale (Ordinance 13895) and allocates $50M of proceeds to CalPERS (Resolution 91262)."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "City and Oakland Acquisition Company execute the second amendment to the sale agreement, setting a target closing of Dec 9, 2026."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "City Council acknowledges the executed agreement and asks Alameda County to enter into one with Oakland Acquisition Company on similar terms, 7–1."
         }
       ],
-      "nextMilestone": "The County's sale agreement and the closing of both parcels' sale (the Sept 1, 2026 target has passed; the deadline is Jan 30, 2027).",
+      "nextMilestone": "The County's sale agreement (closed session again on Dec 8, 2026) and the closing of the City's sale, targeted for Dec 9, 2026 and no later than Dec 31, 2026 (Jan 30, 2027 by mutual agreement).",
       "summary": "The Oakland–Alameda County Coliseum complex next to the Coliseum BART station, being sold to Oakland Acquisition Company, a partnership of Loop Capital and the African American Sports and Entertainment Group. The City will receive $125M in total for its interest; any development needs city approval.",
       "massingNotes": "Boundary: Alameda County Assessor parcels (Alameda County ArcGIS Parcels FeatureServer, county disclaimer only): APN 41-3901-8 (Stadium, 103.2 ac) plus 41-3901-9 (Arena, 8.7 ac), 111.8 acres. No massing (checked Oct 2026): no plan is filed or approved. The site is zoned D-CO-2, with a 159-ft limit measured above mean sea level (Planning Code Table 17.101H.03, Ord. 13302, 2015; unchanged in Ord. 13894, 2026), but that limit covers the whole site with no blocks, so drawing it would look like a project that doesn't exist.",
       "officialLinks": [
@@ -2691,11 +2737,18 @@
         "https://oakland.legistar1.com/oakland/attachments/96560420-1fc5-4f3b-8a34-0d0e9e246ce7.pdf",
         "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_d4e298d1c0e6a7f501cce3ace7f4b72e.pdf&view=1",
         "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_6a9f300f359f2b86fa94b5db9f60e1d3.pdf&view=1",
-        "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_30ba8280d2b9f00f587a211bff53b1be.pdf&view=1"
+        "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_30ba8280d2b9f00f587a211bff53b1be.pdf&view=1",
+        "https://oakland.legistar1.com/oakland/attachments/7493e033-1cc3-41d0-93eb-2ac695541c24.pdf",
+        "https://webapi.legistar.com/v1/oakland/matters/37793/histories",
+        "https://oakland.legistar1.com/oakland/attachments/b3f92e1d-5311-477f-83e4-9e3bc1a3291a.pdf",
+        "https://webapi.legistar.com/v1/oakland/matters/37793",
+        "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198"
       ],
       "verify": [
         "whether the sale closed (no record as of Nov 23, 2026; target Sept 1, 2026, deadline Jan 30, 2027)",
-        "whether the County approves a purchase agreement (closed-session negotiations through Nov 24, 2026)"
+        "whether the County approves a purchase agreement (closed-session negotiations through Nov 24, 2026)",
+        "the number and final text of the City Council's Dec 1, 2026 resolution (File 27-0288, 'Adopted as Amended')",
+        "whether the City's sale closes by the Dec 9, 2026 target (deadline Dec 31, 2026, or Jan 30, 2027 by mutual agreement)"
       ],
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
@@ -2706,7 +2759,7 @@
           "https://www.cbsnews.com/sanfrancisco/news/alameda-county-supervisors-approve-selling-its-share-of-oakland-coliseum/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "alameda-point",
@@ -2833,7 +2886,7 @@
           "https://www.bisnow.com/news/oakland/mixed-use/residential-construction-underway-on-1b-east-bay-waterfront-project-99726"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "brooklyn-basin",
@@ -2955,7 +3008,7 @@
           "https://sfyimby.com/category/brooklyn-basin/page/3"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "suisun-expansion",
@@ -3061,7 +3114,7 @@
           "https://www.publicceo.com/?p=96914"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "berryessa-flea-market",
@@ -3151,7 +3204,7 @@
         "whether any new development application has been filed since the March 2025 status report (the city's planning data show none for the site's parcels in filings Apr 10–Aug 7 and Sept 8–Oct 5, 2026)",
         "the height diagram against the adopted Urban Village Plan document itself (traced from the Planning Commission's May 2021 reproduction; the plan is on sanjoseca.gov, not reachable here)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "mare-island",
@@ -3281,7 +3334,7 @@
         "an official count of homes built under the 1999 plan (the 2024 draft plan counts 356 existing homes)",
         "the 2014 plan amendment (the North Mare Island agreement lists amendments in 2007, 2008, 2013 and 2017)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "middlefield-park",
@@ -3386,7 +3439,7 @@
           "https://sanjosespotlight.com/google-looks-to-sell-middlefield-park-property-in-mountain-view/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "potrero-hope-sf",
@@ -3510,7 +3563,7 @@
         "whether the loan committee approved the $2,000,000 master planning loan on Nov 6, 2026 (the agenda lists the request; no approved evaluation is posted yet), and HUD's approval of the transfer to MidPen Housing",
         "whether MidPen's master planning changes the program or phasing of the remaining phases"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "schlage-lock",
@@ -3634,7 +3687,7 @@
           "https://sfplanning.org/sites/default/files/documents/citywide/VisValley/visvalley_presentation_baylands-103125.pdf"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sonoma-developmental-center",
@@ -3765,7 +3818,7 @@
           "https://www.pressdemocrat.com/article/news/sonoma-developmental-center-lawsuit-eldridge-renewal/"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sunnydale-hope-sf",
@@ -3852,9 +3905,17 @@
         {
           "date": "2026-10-20",
           "event": "Ordinance introduced at the Board of Supervisors to accept the Phase 3 streets and public infrastructure (File 261150)."
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Board of Supervisors' Land Use and Transportation Committee recommends the Phase 3 streets acceptance ordinance (File 261150), 3–0."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Board of Supervisors passes the Phase 3 streets acceptance ordinance on first reading, 11–0 (File 261150)."
         }
       ],
-      "nextMilestone": "Completion of Blocks 7 and 9, under construction since mid-2025; Board of Supervisors action on accepting the Phase 3 streets (File 261150); no dates published.",
+      "nextMilestone": "Completion of Blocks 7 and 9, under construction since mid-2025 (no dates published); final passage of the Phase 3 streets acceptance ordinance (File 261150), on the Board of Supervisors' Dec 8, 2026 agenda.",
       "summary": "The rebuilding of the 775-unit Sunnydale-Velasco public housing site in Visitacion Valley into a mixed-income neighborhood of up to 1,770 homes on a new street grid, with parks and a community hub. Existing households in good standing have the right to a replacement home.",
       "massingNotes": "Boundary: DataSF Zoning Map – Special Use Districts (5yf5-ms5f), feature 'Sunnydale Hope SF' (about 50.3 acres; Public Domain), official. Heights from the Special Use District (Planning Code 249.75) and the Design Standards and Guidelines; building permits give stories for the built blocks (four and five stories). approxCenter is the SUD centroid. Massing: block height zones traced from the Design Standards and Guidelines height diagram, fitted to the SUD boundary and DataSF parcels, illustrative; completed and under-construction buildings from DBI permits, with heights estimated from stories (illustrative). The old public housing stays in the base map; streets and parks are not drawn.",
       "officialLinks": [
@@ -3882,12 +3943,15 @@
         "https://sfgov.legistar.com/LegislationDetail.aspx?ID=7436365&GUID=2DC4A0BD-EE48-4121-98CD-3D724C44C203",
         "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8298234&GUID=68D6ABF0-4B25-463D-869B-BF6BE4A3B073",
         "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202611090571",
-        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202611120686"
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202611120686",
+        "https://sfgov.legistar.com/MeetingDetail.aspx?ID=1471415&GUID=E2CC8466-6D89-460A-B19F-6FEF133B9E1D",
+        "https://sfgov.legistar.com/View.ashx?M=M&ID=1466871&GUID=CDC0D318-1A46-4710-BA83-E82FEB8D9FD1",
+        "https://sfgov.legistar.com/View.ashx?M=M&ID=1468746&GUID=7E9D54E9-3C2A-4895-8A8D-159B38D9DD8B"
       ],
       "verify": [
         "which phase the six Nov 2026 demolition applications (block 6310 lot 011 and block 6315) clear the way for; the permits are in triage, not yet filed or issued"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "tasman-east",
@@ -3997,9 +4061,10 @@
         "certificates of occupancy issued in 2026 (the state's annual report for 2026 isn't out yet)",
         "a certificate of occupancy for the 311-home building at 5123 Calle del Sol (also 2240 Calle de Luna, APN 097-46-019), which the Draft SEIR lists as constructed",
         "hearing dates for the amendment adding 1,500 homes",
-        "the date of the plan's first amendment (Sept or Nov 17, 2020) and the plan area (46 or 45 acres)"
+        "the date of the plan's first amendment (Sept or Nov 17, 2020) and the plan area (46 or 45 acres)",
+        "hearing dates for the amendment adding 1,500 homes (none on Santa Clara's agendas through Dec 8, 2026); the consultant contract for the amendment runs through Dec 31, 2026"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "esmeralda",
@@ -4476,7 +4541,7 @@
         "City of Santa Clara"
       ],
       "stage": "infrastructure",
-      "stageNote": "Early construction, ahead of tunneling. Crews finished excavating the West Portal launch structure for the tunnel boring machine in late August 2026 and poured the concrete floor of its shaft on Oct 24, 2026; demolition, utility relocation and soil testing continue at station sites. In August 2026 VTA signed a restated tunnel contract and gave notice to proceed with pre-tunneling work only; its target date for starting tunnel excavation is April 11, 2028. The federal grant agreement that would fund most of the line is not yet signed (VTA's target is late 2027), the boring machine is in storage in Germany with delivery expected in the second half of 2027, and FTA's oversight consultant rates the project high risk while VTA re-baselines its cost and schedule, work that was still under way in November 2026.",
+      "stageNote": "Early construction, ahead of tunneling. The West Portal launch structure for the tunnel boring machine was substantially complete by late November 2026, with punch-list work under way, and demolition of the buildings on the 28th Street/Little Portugal station block finished in October 2026; soil testing continues at other station sites. In August 2026 VTA signed a restated tunnel contract and gave notice to proceed with pre-tunneling work only, authorized into June 2027. VTA's re-baseline assumes the boring machine launches in the second quarter of 2028. The federal grant agreement is not yet signed: VTA now plans its cash flow and financing to withstand no grant agreement before 2029, and is weighing an 'adaptive plan' of scope, phasing and funding options, seeking consensus and a balanced budget before a June 2027 Board vote on the next round of tunneling.",
       "timeline": [
         {
           "date": "2001-11",
@@ -4539,11 +4604,23 @@
           "event": "Excavation of the West Portal launch structure is complete."
         },
         {
+          "date": "2026-10",
+          "event": "Demolition of the buildings on the future 28th Street/Little Portugal station block is completed."
+        },
+        {
           "date": "2026-10-24",
           "event": "Crews pour the concrete floor of the West Portal launch shaft."
+        },
+        {
+          "date": "2026-11",
+          "event": "The West Portal launch structure is substantially complete, with punch-list work under way."
+        },
+        {
+          "date": "2026-11-12",
+          "event": "VTA's oversight committee hears that the re-baseline assumes a tunnel boring machine launch in the second quarter of 2028 and that VTA is planning for no federal grant agreement before 2029."
         }
       ],
-      "nextMilestone": "VTA's roadmap (as reported to FTA in August 2026): an FFGA risk workshop in December 2026, updated grant documents to FTA in April 2027 and execution of the Full Funding Grant Agreement in November 2027; delivery of the tunnel boring machine is expected in the second half of 2027. The re-baseline of cost, schedule and risk is a fourth-quarter 2026 priority, with a program cash flow model due to the oversight committee in December 2026 and a new funding plan to the Board in early 2027. The launch structure is forecast to be substantially complete on April 3, 2027.",
+      "nextMilestone": "Re-baselined cost, schedule and risk figures and initial 'adaptive plan' options (scope, station phasing and funding scenarios) in December 2026, with community engagement through April 2027 and a Board vote in June 2027 on the next round of tunneling; a detailed cash flow, critical path and drawdown curves in 2027. VTA no longer targets a fixed date to apply for the Full Funding Grant Agreement and is planning for none before 2029.",
       "summary": "VTA's six-mile extension of BART from Berryessa through downtown San José to Santa Clara, with three underground stations, one at-grade station and a rail yard, built around a single tunnel about 53 feet across. Its adopted budget is $12.7 billion. Early works are under way at the tunnel launch site, but the federal grant that would pay for about 40% of it is not yet signed, and service is scheduled for 2039 (VTA aims for 2037).",
       "massingNotes": "Draw as a line with four station points and a yard, not as buildings. Best official geometry: (1) Final SEIS/SEIR Volume III Appendix B, Project Plans and Profiles (Feb 2018, 56 sheets) and the BART station site plan concepts appendix, on vta.org; superseded in detail by the 2022 and 2024 CEQA addenda (larger tunnel, horizontal shifts up to 125 ft west of Diridon), whose figures should be preferred where they differ. (2) VTA's ArcGIS server publishes the track alignment (Hosted/BSVII_Alignment_2022, layer 22, 'Above Ground' and 'Tunnel' tracks) and the station, portal and Newhall Yard sites (Hosted/BSV_Phase_II_Stations) as public feature services; the map's line is drawn from these (accuracy 'official'). The older BART/BART MapServer ('Project boundary' 31, 'Stations' 34, 'Alignment' 35, 'Newhall Yard ROW' 44, station concepts 48–58) lists layers whose data sources are broken ('Layer not found'), so the yard and project boundary polygons are still unavailable. (3) The alignment map in the Feb 2026 CEQA addendum (Figure 2-1) and FTA's oversight report (Attachment F). Station locations: 28th Street/Little Portugal near Santa Clara Street and US 101; Downtown San José on Santa Clara Street near Market Street; Diridon between Montgomery and Cahill streets northeast of the Caltrain station; Santa Clara at grade next to the Santa Clara Caltrain station. Label everything 'Approximate alignment'.",
       "officialLinks": [
@@ -4572,7 +4649,8 @@
         "https://gis.vta.org/gis/rest/services/Hosted/BSV_Phase_II_Stations/FeatureServer/0",
         "https://gis.vta.org/gis/rest/services/Hosted/BSV_Phase_II_Construction/FeatureServer/11",
         "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4546&Inline=True",
-        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4508&Inline=True"
+        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4508&Inline=True",
+        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4547&Inline=True"
       ],
       "verify": [
         "the Record of Decision date: VTA's pages, the 2024 and 2026 addenda and VTA's monthly report say June 4, 2018, while FTA's oversight reports say June 18, 2018",
@@ -4586,9 +4664,11 @@
         "the revised cost and schedule from VTA's re-baseline: due in Q3 2026 but still in development on Oct 30, 2026 and listed as a Q4 2026 priority (update the existing item); the oversight committee asked for the program cash flow model in December 2026",
         "the sales tax forecast: the Sept 10, 2026 oversight committee heard that an updated UCLA forecast is about 2 to 2.4 percent lower, with a project impact staff estimated at $200 to $250 million; a new funding plan is due to the Board in early 2027 (Oct 1, 2026 Board packet, PDF pp. 85-86)",
         "the Downtown San José station south entrance: the task force's near-term approach is to separate it from the project schedule ('no concurrent opening') and place a knockout panel now, with a possible below-ground box along Second Street (Oct 8, 2026 oversight committee summary); no Board decision yet, and it would change the station footprint if adopted",
-        "the date launch-structure excavation finished: the Oct 30, 2026 Board memo says 'As of August 27th', the record's timeline says September 2026 (from the earlier construction update)"
+        "the date launch-structure excavation finished: the Oct 30, 2026 Board memo says 'As of August 27th', the record's timeline says September 2026 (from the earlier construction update)",
+        "the re-baselined cost and schedule and the adaptive plan options presented to the Board on Dec 3, 2026 (item 8.5; not in the packet): check the Board minutes or presentation when posted",
+        "the oversight committee summary says 'Staff confirmed the $5.1 billion federal commitment and pre-award authority for up to $9 billion in eligible spending'; the current $12.7 billion estimate dates to 2023 (Dec 3, 2026 packet, PDF pp. 38-39)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "diridon-station",
@@ -4677,7 +4757,7 @@
           "event": "The Steering Committee receives updates on the construction-authority legislation, funding and environmental review, and approves the program director's 2026-27 goals."
         }
       ],
-      "nextMilestone": "Steering Committee meeting on Dec 18, 2026; the construction-authority bill is to be introduced in the Legislature in December 2026 and its full draft brought to the Steering Committee in January 2027, ahead of a Feb 19, 2027 filing deadline; a community open house in January 2027; federal (NEPA) technical studies and a funding plan in winter 2027. The partners expect to finish environmental review by summer 2029.",
+      "nextMilestone": "Steering Committee meeting on Jan 8, 2027 (moved from Dec 18, 2026); the construction-authority bill is to be introduced in the Legislature in December 2026 and its full draft brought to the Steering Committee in January 2027, ahead of a Feb 19, 2027 filing deadline; a community open house in January 2027; federal (NEPA) technical studies and a funding plan in winter 2027. The partners expect to finish environmental review by summer 2029.",
       "summary": "A plan by five public agencies to rebuild San José's 90-year-old Diridon Station into a hub for Caltrain, high-speed rail, BART, ACE, Capitol Corridor, Amtrak and light rail, keeping the tracks at street level with a new concourse dug beneath them. The partners estimate $3 billion to $6 billion and 7 to 10 years of construction; environmental review has begun, but construction funding has not been found.",
       "massingNotes": "Draw as a station footprint, not buildings, labelled 'Approximate boundary' and 'Concept design'. Leads: Alternatives Development Report (Aug 2025, diridonsj.org), Figure 2-1 'DISC Boundary' (PDF p. 14), Figure 2-3 concourse plan and Figure 2-5 track and platform layout; the August 19, 2026 Steering Committee packet's TOD slide maps the 'Future Station Project Footprint' and the two TOD sites; the 2019 DISC Layout Development Report Appendix B has scaled layout drawings of the earlier elevated concept (superseded). No GIS layer for the footprint was found. The BART Diridon station (BSVII) sits underground on the northeast side and is a separate project; high-speed rail's San José station is part of the Authority's San Francisco to San José and San José to Merced projects.",
       "officialLinks": [
@@ -4699,7 +4779,9 @@
         "https://gtfs.vta.org/gtfs_vta.zip",
         "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4534&Inline=True",
         "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=3179&Inline=True",
-        "https://santaclaravta.iqm2.com/Citizens/Detail_Meeting.aspx?ID=4676"
+        "https://santaclaravta.iqm2.com/Citizens/Detail_Meeting.aspx?ID=4676",
+        "https://santaclaravta.iqm2.com/Citizens/Detail_Meeting.aspx?ID=4758",
+        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4547&Inline=True"
       ],
       "verify": [
         "the City Council's action on June 10, 2025 (file 25-672 was renumbered; no outcome found on Legistar)",
@@ -4710,7 +4792,7 @@
         "the federal lead agency and the NEPA documents: the Nov 2026 packet assumes an environmental assessment for the station project by June 2028 and an EIS-level document by June 2029; no notice of intent or CEQA notice of exemption seen yet",
         "whether the construction-authority bill is introduced on Dec 7, 2026 (author Sen. Dave Cortese) and its bill number"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "valley-link",
@@ -4834,7 +4916,8 @@
         "geometry: the I-580 median and station positions come from the 2024 Draft SEIR figures; check them against the Phase 1A CEQA addendum / NEPA re-evaluation figures when published, and the First Street to Vasco Road connection against final 30% design drawings",
         "geometry: where the Dublin/Pleasanton viaduct crosses the eastbound I-580 lanes into the median is not drawn in any figure found (drawn as a straight join of about 80 m)",
         "the joint CEQA addendum and NEPA re-evaluation for Phase 1A: still not on CEQAnet as of Nov 23, 2026 (latest filing received June 4, 2025); update the date in the existing item",
-        "the MTC final-design allocation: Board action was targeted for October 2026, but the Authority's Oct 14, 2026 meeting was cancelled and MTC's Legistar shows no Valley Link item after Resolution No. 3914, Revised ($4 million, Commission consent Aug 26, 2026); check the Dec 9, 2026 Board packet"
+        "the MTC final-design allocation: Board action was targeted for October 2026, but the Authority's Oct 14, 2026 meeting was cancelled and MTC's Legistar shows no Valley Link item after Resolution No. 3914, Revised ($4 million, Commission consent Aug 26, 2026); check the Dec 9, 2026 Board packet",
+        "the joint CEQA addendum and NEPA re-evaluation for Phase 1A: still not on CEQAnet as of Dec 5, 2026 (update the date in the existing item)"
       ],
       "reported": {
         "note": "Reported by the press but not confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map.",
@@ -4844,7 +4927,7 @@
           "https://www.hacienda.org/news-events/hacienda-online/pulse/2026/feature-stories/commuters-benefit-valley-link-plan"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "ucsf-parnassus",
@@ -4972,7 +5055,7 @@
         "City of San Bruno"
       ],
       "stage": "entitled",
-      "stageNote": "Approved. The Planning Commission recommended approval 4–0 on Nov 5, 2026 (Resolutions 2026-03 and 2026-04), and the City Council approved the project on Nov 17, 2026, certifying the EIR with a statement of overriding considerations (Notice of Determination filed Nov 18, 2026). The ordinances for the planned-development zoning and development plan and for the development agreement with Alexandria Real Estate Equities need a second reading, scheduled for Dec 8, 2026, and take effect 30 days after adoption. The City expects a final map (recordation may occur in mid-2027) and about two years of demolition, grading and infrastructure before buildings start.",
+      "stageNote": "Approved. The Planning Commission recommended approval 4–0 on Nov 5, 2026 (Resolutions 2026-03 and 2026-04), and on Nov 17, 2026 the City Council, 4–0 with the mayor recused, certified the EIR with a statement of overriding considerations (Resolution 2026-113), overrode the Airport Land Use Commission's finding of inconsistency (2026-114) and approved the General Plan amendment and vesting tentative map (2026-115); Notice of Determination filed Nov 18. It introduced Ordinance 1972 (planned-development zoning and development plan) and Ordinance 1973 (development agreement with Alexandria Real Estate Equities, amended on the timing of the affordable housing site dedication); both are on the Dec 8, 2026 consent calendar for adoption and would take effect Jan 7, 2027. The City expects a final map (recordation may occur in mid-2027) and about two years of demolition, grading and infrastructure before buildings start.",
       "timeline": [
         {
           "date": "2023-12",
@@ -5011,8 +5094,8 @@
           "event": "City Council approves the project and certifies the EIR; Notice of Determination filed Nov 18."
         }
       ],
-      "nextMilestone": "Second reading and adoption of the planned-development zoning and development agreement ordinances, scheduled for the Dec 8, 2026 City Council meeting; then a final map (recordation may occur in mid-2027) and demolition and site preparation.",
-      "summary": "A plan to replace most of the Shops at Tanforan mall, next to San Bruno BART, with 1,014 to 1,514 homes, 1.2 to 1.7 million sq ft of lab and office space, new retail around a retail village and possibly a hotel. Target and the cinema stay. The EIR is final and hearings are expected in fall 2026.",
+      "nextMilestone": "Adoption of Ordinances 1972 (planned-development zoning) and 1973 (development agreement) on the Dec 8, 2026 City Council consent calendar, effective Jan 7, 2027; then a final map (recordation may occur in mid-2027) and demolition and site preparation.",
+      "summary": "A plan to replace most of the Shops at Tanforan mall, next to San Bruno BART, with 1,014 to 1,514 homes, 1.2 to 1.7 million sq ft of lab and office space, new retail around a retail village and possibly a hotel. Target and the cinema stay. The City Council approved it on Nov 17, 2026.",
       "massingNotes": "Boundary: County of San Mateo parcels (data.smcgov.org nr6j-72z7, Public Domain) for the six APNs, about 43.9 acres; check against Draft EIR Figure 2-3 (Existing Parcels). Massing: Draft EIR Figure 2-8 (Conceptual Site Plan) and Figure 2-10 (Conceptual Building Height Plan); buildings 1 to 7 stories, 20 to 79 ft 7 in, within the City's 79 ft 7 in limit and SFO safety limits of 127 to 148 ft above sea level (Final EIR revision). Three residential buildings on the north parcels along Sneath Lane; lab/office south of Tanforan Way; flex zones at the northwest and southeast corners. Illustrative massing.",
       "officialLinks": [
         "https://www.sanbruno.ca.gov/1176/Environmental-Review-Documents-CEQAEIR",
@@ -5033,15 +5116,16 @@
         "https://ceqanet.lci.ca.gov/2023120409/4/Attachment/EpUqLP",
         "https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_11172026-2687",
         "https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_11162026-2683",
-        "https://ceqanet.lci.ca.gov/2023120409/4"
+        "https://ceqanet.lci.ca.gov/2023120409/4",
+        "https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_12082026-2696"
       ],
       "verify": [
         "the vacant lot's APN (Draft EIR 014-316-060 vs NOP and County 014-311-060)",
         "how many of the up to 200 affordable homes are committed in the final approvals",
-        "the City Council's Nov 17, 2026 vote counts and resolution and ordinance numbers (minutes not yet posted; approval date is from the Notice of Determination), and the second reading of the zoning and development agreement ordinances scheduled for Dec 8, 2026",
-        "whether the Council changed any development agreement terms from those in the Nov 17, 2026 staff report"
+        "whether the Council adopted Ordinances 1972 and 1973 on Dec 8, 2026 (effective Jan 7, 2027)",
+        "what the Nov 17, 2026 amendment to the development agreement changed about the timing of the affordable housing site dedication (Dec 8, 2026 packet, Attachment 2)"
       ],
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Reported by the developer in a City staff report but framed as the developer's own expectations, not City commitments; held out of the map until approvals confirm them.",
         "timeline": "Developer (ARE) expectations if approved on schedule: demolition and site preparation by the end of 2027; residential partner begins the first building(s) by the end of 2028; first building(s) completed by the end of 2030; full build-out at least 10 to 15 years out (City staff report, May 19, 2026, p. 4).",
@@ -5355,7 +5439,7 @@
         "https://services.arcgis.com/sqS7RNuF1BQinj5N/arcgis/rest/services/BART_AB_2923_Public_Service_20230201/FeatureServer/2"
       ],
       "verify": [],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "lake-merritt-bart",
@@ -5439,7 +5523,7 @@
         "https://services.arcgis.com/sqS7RNuF1BQinj5N/arcgis/rest/services/BART_AB_2923_Public_Service_20230201/FeatureServer/2"
       ],
       "verify": [],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "north-berkeley-bart",
@@ -5532,7 +5616,7 @@
         "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-10-27%20Annotated%20Agenda%20-%20Council.pdf"
       ],
       "verify": [],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "ashby-bart",
@@ -5634,7 +5718,7 @@
       "verify": [
         "the building heights in the developer's updated Ashby West Lot concept (BART, November 2026: four buildings of 6 to as many as 16 stories) and the limits in the objective design standards adopted Nov 17, 2026 (Resolution 72,528-N.S.), which were not opened"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "el-cerrito-plaza-bart",
@@ -5723,7 +5807,7 @@
       "verify": [
         "El Cerrito Plaza building heights in feet for Parcels A-North, B and C-West (the approval letter gives 67–85 ft and stories; the plan sections show only C-East at 76.5 ft and D at 57 ft) and Parcel A-South (6 stories)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "amador-station",
@@ -5806,7 +5890,7 @@
         "https://services.arcgis.com/sqS7RNuF1BQinj5N/arcgis/rest/services/BART_AB_2923_Public_Service_20230201/FeatureServer/9"
       ],
       "verify": [],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "smart-healdsburg",
@@ -5980,7 +6064,7 @@
           "https://www.masstransitmag.com/rail/news/55401111/ca-smart-board-approves-adding-geyserville-stop-after-north-bay-train-line-reaches-healdsburg"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "smart-cloverdale",
@@ -6098,7 +6182,7 @@
           "https://www.pressdemocrat.com/2013/11/03/quirkscloverdale"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "oceanwide-center",
@@ -6194,6 +6278,10 @@
         {
           "date": "2026-10-29",
           "event": "An environmental review application for the modification is opened (2026-008984ENV)."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "An application to revise the First Street Tower's 2017 site permit is submitted to DBI (202611251227, in intake)."
         }
       ],
       "nextMilestone": "Planning review of the modification application filed Oct 11, 2026 (2026-008984PRJ), including a new downtown project authorization and office allocation; no hearing date published.",
@@ -6227,7 +6315,8 @@
         "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2026-008984PRJ",
         "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-008984OFA",
         "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-008984ENV",
-        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-008984DNX"
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-008984DNX",
+        "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202611251227"
       ],
       "verify": [
         "whether the 2016 Planning approvals and the 2017 site permits are still in force",
@@ -6236,9 +6325,10 @@
         "the Mission Street Tower's story count (54 in the CPE checklist, 55 on the DBI permit)",
         "the redesigned First Street Tower's height and story count (the 2026-008984 records give floor area, not height)",
         "the home count under the modification (the record's fields list 156 homes, the Mission Street Tower's; the 2016 First Street Tower had 109 more)",
-        "who the applicant behind the 2026 modification is (filed by Reuben, Junius & Rose, LLP; no owner named)"
+        "who the applicant behind the 2026 modification is (filed by Reuben, Junius & Rose, LLP; no owner named)",
+        "what the Nov 25, 2026 revision to the First Street Tower's site permit (202611251227) changes, and whether it carries the First and Mission Project's redesign"
       ],
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
         "stage": "distressed",
@@ -6402,7 +6492,7 @@
         "the motion number and outcome of the November 2024 large-cap office allocation (record 2024-008290OFA)",
         "the 2021 site permit's 348 homes and 515 ft 4 in height, against the 333 homes and 520 ft approved"
       ],
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
         "timeline": [
@@ -6547,7 +6637,7 @@
         "the exact acreage of the RESHAP campus (8 acres in 2023 reports, 8.5 acres later)",
         "whether Stardust Gardens received its tax credit and bond allocation (MidPen applied Sept 4, 2026) and when construction starts"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "alameda-point-plan",
@@ -6657,7 +6747,7 @@
         "which Alameda Point parcels the Navy still holds",
         "the Main Street Neighborhood Specific Plan's adoption resolution number"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "encinal-terminals",
@@ -6758,7 +6848,7 @@
       "verify": [
         "whether the electric vehicle storage has begun"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "alameda-marina",
@@ -6865,9 +6955,10 @@
         "whether The Foundry started construction in summer 2026",
         "whether the Phase II townhomes are complete",
         "the master plan ordinance's number and final passage date (July 2018)",
-        "whether The Foundry pulled its building permits by Oct 31, 2026, the deadline in the July 21, 2026 settlement (the City's permit portal could not be opened on Nov 23, 2026)"
+        "whether The Foundry pulled its building permits by Oct 31, 2026, the deadline in the July 21, 2026 settlement (the City's permit portal could not be opened on Nov 23, 2026)",
+        "when the City issued building permit CB24-0211 for The Foundry (1999 Clement Ave; applied June 26, 2024; the City's permit portal lists it as 'Issued' on Dec 5, 2026 but the issue date wasn't readable), and so whether the Oct 31, 2026 settlement deadline was met"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "mission-bay-ferry-landing",
@@ -6999,7 +7090,7 @@
         "the total project cost: the Board of Supervisors cites the $4.5 million SFCTA grant plus more than $75.8 million from other sources, while the Port's June 2026 authorization caps Phase 2B at $41 million and WETA carries $39.1 million for its part",
         "whether the water taxi landing in the 2018 MND is still part of the project; the 2026 contract doesn't mention it"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "berkeley-pier-ferry",
@@ -7130,7 +7221,7 @@
         "whether a legal challenge is filed against the Nov 17, 2026 approval (the Notice of Determination was posted Nov 18, 2026; SB 149 streamlining applies) and whether the 90% design, due in fall 2026, is complete",
         "geometry: the Council adopted the shortened breakwater (about 300 ft, not 400 ft); check the drawn breakwater and floats against the Final EIR's Alternative 2 figure or the permit drawings"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "redwood-city-ferry-terminal",
@@ -7226,7 +7317,7 @@
         "the opening date: the Draft EIR puts construction from 2027, while Plan Bay Area 2050+ lists the service for 2036-2050",
         "the 2024 pilot start date, which comes from WETA's news page title (July 28, 2024)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "santa-clara-station-area",
@@ -7291,9 +7382,13 @@
         {
           "date": "2026-10-15",
           "event": "The City's Station Area Task Force reviews the complete draft specific plan, dated October 2026."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "VTA's Board receives an information report on the public draft plan, ahead of City Council consideration of adoption in 2027."
         }
       ],
-      "nextMilestone": "A Draft Program EIR (no date published), then hearings on the draft plan.",
+      "nextMilestone": "A Draft Program EIR (no date published), then a revised plan to the Planning Commission and City Council, which the City and VTA aim to adopt in late spring or early summer 2027.",
       "summary": "A City of Santa Clara specific plan for about 244 acres around the Santa Clara Caltrain station, where BART's Silicon Valley extension is planned to end, to turn a mix of homes, shops and industrial lots into a mixed-use, transit-oriented neighborhood. The plan under study allows up to 8,300 homes, 2.1 million sq ft of offices and 1.7 million sq ft of light industrial space; its environmental review began in June 2026.",
       "massingNotes": "Plan-scale: boundary only (data/boundaries/santa-clara-station-area.geojson, pipeline/bam_pipeline/sites/boundary_santa_clara_station_area.py): the Santa Clara County parcels (data.sccgov.org ubcd-cewv) for the APNs on the CEQAnet record, 174 of 185 found plus four re-mapped successors, joined over the streets (25 m closing); about 249 acres against the NOP's 244. Approximate: the parcel list fits the notice's written bounds (De La Cruz, Reed and Martin to the northeast; Franklin and El Camino Real to the southwest) but takes in residential blocks, a Santa Clara University parcel and parcels on De La Cruz Boulevard, Grant Street and Campbell Avenue that the notice's small-scale Figure 2 leaves out or crosses; the outline first traced from Figure 2 (about 208 acres) lies up to about 300 m away at those edges. No land use: the plan is at the notice-of-preparation stage and no official land-use map has been published. The BART Silicon Valley Phase II surface tracks and Santa Clara station, and the Caltrain corridor that cahsr-sf-sj draws, run through the plan area.",
       "officialLinks": [
@@ -7307,7 +7402,8 @@
         "https://gis.vta.org/gis/rest/services/Hosted/BSV_Phase_II_Stations/FeatureServer/0",
         "https://data.sccgov.org/d/ubcd-cewv",
         "https://santaclara.legistar.com/LegislationDetail.aspx?ID=8283112&GUID=9584BBD9-E098-4F80-B1AC-47C852C8D5E6",
-        "https://santaclara.legistar1.com/santaclara/attachments/469250e5-7551-4388-be56-f9e8cfbeccc6.pdf"
+        "https://santaclara.legistar1.com/santaclara/attachments/469250e5-7551-4388-be56-f9e8cfbeccc6.pdf",
+        "https://santaclaravta.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4547&Inline=True"
       ],
       "verify": [
         "the plan area's exact line: drawn from the Santa Clara County parcels the CEQAnet record lists (11 of the 185 APNs aren't in the County's current layer; four re-mapped successors inside the notice's boundary are added), which differ at the edges from the notice of preparation's small-scale Figure 2; check against the City's plan-area map when the draft plan is published",
@@ -7315,9 +7411,10 @@
         "the Draft Program EIR date (none on CEQAnet as of Nov 23, 2026)",
         "which program the Draft EIR studies: the notice of preparation's 8,300 homes or the October 2026 draft plan's 11,163 (Table 1)",
         "the plan-area line against the draft plan's Figure 13 (Land use plan), and whether to draw its land-use districts and Figure 14 building heights (up to 148 ft and 13 floors)",
-        "what the Oct 29, 2026 open house presented and when the draft plan goes to the Planning Commission and City Council (staff announced the open house at the Oct 15 Task Force meeting; no record of it found on Legistar)"
+        "what the Oct 29, 2026 open house presented and when the draft plan goes to the Planning Commission and City Council (staff announced the open house at the Oct 15 Task Force meeting; no record of it found on Legistar)",
+        "the public draft's growth figures: VTA's Dec 3, 2026 memo rounds them to 'approximately 11,000 residential units, 2 million square feet (sqft) of offices, 200,000 sqft of retail, 2 million sqft of light industrial, 150,000 sqft of hotel, 100,000 sqft of academic space, and 20 acres of open space', and 'approximately 19 acres of parks and plazas', against the draft's Table 1 (11,163 homes, 19.5 acres)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "the-orchards",
@@ -7433,7 +7530,7 @@
         "the APN: City Council Resolution 2026-040 gives 213-701-002 in its heading and 213-120-008 in its text (the Notice of Exemption and the plans give 213-120-008)",
         "the single-family height limit: the design guidelines (Nov 14, 2025) give 35 ft, the plan set's DMU-S standards table (sheet SP4) 30 ft"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "southline",
@@ -7526,7 +7623,7 @@
         "the adopted Specific Plan text: the City's posted plan (ssf.net) could not be opened, so figures here come from the revised plan in the May 2022 Final EIR; the NOD's 28.5 acres and its listing of 80 Tanforan Avenue match that version",
         "the press date for the Council vote (Sept 2022) is later than the July 13, 2022 approval in the City's notice of determination"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "redwood-life",
@@ -7619,7 +7716,7 @@
         "who runs planredwoodlife.org, which the notice names for the current project plans (not reachable from here)",
         "(reword) the Draft EIR and Draft Precise Plan release dates (only the notice of preparation is on CEQAnet as of Nov 23, 2026)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "eastridge-bart-regional-connector",
@@ -7753,7 +7850,7 @@
         "the size of the delay from conduit changes at the Eastridge station and from the August 2026 concrete strike: the Oct 1, 2026 Board memo says both are being evaluated and that service is still expected in early 2028; the project page's status line says construction 'is anticipated to be completed in 2028'",
         "the progress report for the period ending Sept 30, 2026, due at the EBRC Policy Advisory Board meeting of Oct 21, 2026, which was rescheduled to a date to be determined"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "larkspur-ferry-expansion",
@@ -7800,7 +7897,7 @@
         "Metropolitan Transportation Commission (Plan Bay Area 2050+)"
       ],
       "stage": "entitlement",
-      "stageNote": "In environmental review. The District released the Draft EIR on Oct 19, 2026 (filed with the State Clearinghouse Oct 22); comments are due Dec 3, 2026, and an open house was set for Nov 5 at the Larkspur Library. It studies two build alternatives with the same footprint: more ferry service plus parking garages on the North Lot (six levels) and the Main Lot (five levels, or four with stronger demand management). The District expects the Final EIR by the end of 2026. Garage construction would need funding, final design and permits; the notice anticipates the North Lot garage starting in 2033 and the Main Lot garage as early as 2037.",
+      "stageNote": "In environmental review. The District released the Draft EIR on Oct 19, 2026 (filed with the State Clearinghouse Oct 22) and on Nov 23, 2026 extended the comment period to Jan 8, 2027 (77 days in all); an open house was set for Nov 5 at the Larkspur Library. It studies two build alternatives with the same footprint: more ferry service plus parking garages on the North Lot (six levels) and the Main Lot (five levels, or four with stronger demand management). Garage construction would need funding, final design and permits; the notice anticipates the North Lot garage starting in 2033 and the Main Lot garage as early as 2037.",
       "timeline": [
         {
           "date": "2019",
@@ -7825,9 +7922,13 @@
         {
           "date": "2026-10-19",
           "event": "The District releases the Draft EIR for comment through Dec 3, 2026; it is filed with the State Clearinghouse on Oct 22."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "The District extends the Draft EIR comment period to Jan 8, 2027."
         }
       ],
-      "nextMilestone": "Draft EIR comments close Dec 3, 2026 (state review ends Dec 7). The District expects the Final EIR by the end of 2026; its Board then decides on a preferred alternative and whether to approve the project.",
+      "nextMilestone": "Draft EIR comments close Jan 8, 2027 (extended from Dec 3). Then a Final EIR (the District had expected it by the end of 2026, before the extension; no new date published) and the Board's decision on a preferred alternative and whether to approve the project.",
       "summary": "The Golden Gate Bridge District's plan to grow ferry service from Larkspur, from 42 to as many as 76 daily trips by 2050 and possibly a new route to Mission Bay, with more parking and better bus, rail, bike and walking access at the terminal. An EIR has been in preparation since 2024; the Draft hasn't been released.",
       "massingNotes": "Added 2026-10-19 (Matthew: \"add the proposed ferries for farther down the line\"). Boundary traced from the notice of preparation's Figure 2, Project Location (PDF p. 5): the four outlined areas (ferry terminal, main parking lot, overflow parking, SMART station), picked by colour and placed by fitting the aerial photo to OpenStreetMap building footprints (pipeline/bam_pipeline/sites/boundary_larkspur_ferry_expansion.py). Approximate: a location map, not a site plan, and the Country Mart lot the text names isn't outlined. No massing: the parking design isn't defined yet.",
       "officialLinks": [
@@ -7842,16 +7943,19 @@
         "https://planbayarea.org/sites/default/files/documents/2026-04/Final_Plan_Bay_Area_2050_Plus_Transportation_Project_List_Report.pdf",
         "https://ceqanet.lci.ca.gov/2024091190/4/Attachment/7jYVzt",
         "https://ceqanet.lci.ca.gov/2024091190/4",
-        "https://ceqanet.lci.ca.gov/2024091190/4/Attachment/avs4zf"
+        "https://ceqanet.lci.ca.gov/2024091190/4/Attachment/avs4zf",
+        "https://ceqanet.lci.ca.gov/2024091190/4/Attachment/079b0x",
+        "https://ceqanet.lci.ca.gov/2024091190/4/Attachment/ckYWEw"
       ],
       "verify": [
         "the District's Nov 20, 2025 contract amendment for the environmental work and its schedule, which couldn't be read on Oct 19 (goldengate.org was unreachable)",
         "whether the Nov 5, 2026 open house at the Larkspur Library was held (the notice of availability schedules it; goldengate.org couldn't be reached on Nov 23)",
         "the Main Lot garage stall count for Alternative 2: the Draft EIR gives 3,258 stalls as 401 surface plus 2,851 garage stalls in the Executive Summary and 401 plus 2,857 in Chapter 2 (401 + 2,857 = 3,258)",
         "the garage heights in feet (the Draft EIR parts read give levels, not heights), and which alternative the Board prefers",
-        "the notice of availability calls the project the 'Larkspur Ferry Service Expansion and Parking Project'; CEQAnet titles it 'The Larkspur Ferry Service and Parking Expansion Project'"
+        "the notice of availability calls the project the 'Larkspur Ferry Service Expansion and Parking Project'; CEQAnet titles it 'The Larkspur Ferry Service and Parking Expansion Project'",
+        "the Final EIR date: the District expected it by the end of 2026 before extending Draft EIR comments to Jan 8, 2027; no revised date found"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sf-railyards",
@@ -7965,7 +8069,7 @@
         "how the earlier Railyards Area Design and Development planning record (2023-000384PRJ, CWP and DVA) relates to the 2026 application",
         "which block holds the 855-ft tower: Figure 3 marks only the second (575-ft) tower, on 1A; it also labels Sixth Street as \"8th Street\""
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "655-4th-street",
@@ -8070,7 +8174,7 @@
         "the conditions of approval and staff report for the Dec 14, 2023 motions (21471 and 21472), not read",
         "why the Planning Department closed the project record on Nov 3, 2026, and whether the 2023 approvals' validity period is running"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "88-bluxome",
@@ -8180,7 +8284,7 @@
         "the 2019 office project's size: the July 25, 2019 minutes give 1,197,280 gross sq ft with 775,000 of office, against about 840,000 sq ft of offices in the project record",
         "Bluxome Linear Park's size: about 13,157 sq ft in the 2019 approval; the 2025 project's figure isn't given"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "flower-mart",
@@ -8315,7 +8419,7 @@
         "the Sept 23, 2021 amendment (Motion 20993, 676,801 sq ft of additional office allocation), cited in the Oct 1, 2026 memo but not read",
         "the revised project's heights and scenarios differ between the 2025 Planning record (up to 270, 500 and 480 ft) and the Oct 2026 memo and sponsor letter (350 ft commercial, up to 600 ft residential)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "freedom-west",
@@ -8361,7 +8465,7 @@
         "San Francisco Planning Department (lead agency)"
       ],
       "stage": "entitlement",
-      "stageNote": "In environmental review, with hearings scheduled. MacFarlane Partners filed the application in July 2020 (2020-006887PRJ). The Planning Department published the Draft EIR on Jan 13, 2026 and the responses to comments on Nov 16, 2026. The Planning Commission initiated the General Plan amendments on Sept 3, 2026 (Resolution 21951). Ordinances for the development agreement (File 261144) and the Freedom West Special Use District (File 261146) were introduced at the Board of Supervisors on Oct 20, 2026. A joint Planning Commission and Recreation and Park Commission hearing, including certification of the Final EIR, is scheduled for Dec 3, 2026. No approvals yet.",
+      "stageNote": "In environmental review, with hearings scheduled. MacFarlane Partners filed the application in July 2020 (2020-006887PRJ). The Planning Department published the Draft EIR on Jan 13, 2026 and the responses to comments on Nov 16, 2026. The Planning Commission initiated the General Plan amendments on Sept 3, 2026 (Resolution 21951). Ordinances for the development agreement (File 261144) and the Freedom West Special Use District (File 261146) were introduced at the Board of Supervisors on Oct 20, 2026. The joint Planning Commission and Recreation and Park Commission hearing set for Dec 3, 2026 was cancelled and its items, including certification of the Final EIR, continued to Dec 10, 2026. No approvals yet.",
       "timeline": [
         {
           "date": "1966",
@@ -8398,9 +8502,13 @@
         {
           "date": "2026-11-16",
           "event": "The Planning Department publishes the responses to comments on the Draft EIR, with a Final EIR certification hearing set for Dec 3, 2026."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "A revised draft development agreement dated Nov 19, 2026 is added to the Board of Supervisors file (File 261144)."
         }
       ],
-      "nextMilestone": "Joint Planning Commission and Recreation and Park Commission hearing on Dec 3, 2026, including certification of the Final EIR; then the Board of Supervisors' Land Use and Transportation Committee, Budget and Finance Committee and two readings (listed as upcoming, no dates).",
+      "nextMilestone": "Joint Planning Commission and Recreation and Park Commission hearing on Dec 10, 2026 (moved from a cancelled Dec 3 hearing): Final EIR certification, raising the Civic Center Plaza cumulative shadow limit, Section 295 shadow findings, then the Planning Commission's CEQA findings, General Plan, Planning Code and zoning map amendments, development agreement and other approvals; then the Board of Supervisors' Land Use and Transportation Committee, Budget and Finance Committee and two readings (no dates).",
       "summary": "The rebuilding of Freedom West, a housing cooperative of 382 homes founded in the 1960s on two Fillmore blocks between Golden Gate Avenue and Fulton Street, into 15 buildings of 85 to 335 ft with up to about 2,400 homes. The co-op's homes would be replaced and cooperative ownership kept, alongside new apartments, an optional 150-room hotel, shops and community space including a STEM training center: about 3.7 million sq ft in three phases over about seven years. The Draft EIR was published in January 2026, and the rezoning and development agreement applications followed in May.",
       "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), the four lots the Draft EIR names (Jan 13, 2026, p. 2-1): Assessor's Block 0783, Lots 023, 024 and 025, and Block 0770, Lot 027; 10.8 acres as drawn against its 10.37; approximate (pipeline/bam_pipeline/sites/boundary_sf_scan_sites.py). Lot 0770/027 also holds 870-880 McAllister Street, which the Draft EIR leaves out of the site and where a separate senior housing project (115 homes, building permit issued July 1, 2026) is planned; the parcel map doesn't split it, so it is drawn inside. The outline is in two parts, split by McAllister Street. Massing (pipeline/bam_pipeline/sites/massing_freedom_west.py): the 15 building parcels of the Draft EIR's site plan (Figure 2-9), each drawn whole at its proposed height limit (Figure 2-8): 85 ft on most, 105 ft for the hotel, and 165, 185, 225 and 335 ft. Envelopes, not building designs, which aren't final: the real buildings have courtyards and setbacks. Octavia Green isn't drawn. Illustrative, drawn as in entitlement. Nearby mapped projects: 30 Van Ness (30-van-ness) is about 470 m away.",
       "officialLinks": [
@@ -8427,16 +8535,19 @@
         "https://sfgov.legistar.com/View.ashx?M=F&ID=16148271&GUID=58491DC2-06BC-4D57-ACC7-487CF25A0E30",
         "https://citypln-m-extnl.sfgov.org/external/link.ashx?Action=Download&ObjectVersion=-1&vault=%7bA4A7DACD-B0DC-4322-BD29-F6F07103C6E0%7d&objectGUID=%7bDFA13E45-6EBD-4E5D-A24A-CBC013D7482D%7d&fileGUID=%7bCA7D8FA2-74DA-4567-B602-67B8C4FB35C3%7d&showopendialog=1",
         "https://ceqanet.lci.ca.gov/2025050078/2/Attachment/wdfI_L",
-        "https://ceqanet.lci.ca.gov/Project/2025050078"
+        "https://ceqanet.lci.ca.gov/Project/2025050078",
+        "https://sfplanning.org/sites/default/files/agendas/2026-12/20261210_cpc_Jnthrg%20%28ID%201598557%29.pdf",
+        "https://sfgov.legistar.com/View.ashx?M=F&ID=16165930&GUID=6B48DE43-BEEF-447A-BAA2-9619DD8049E7"
       ],
       "verify": [
         "the home count: the Draft EIR studies 2,291 (267 replacement co-op homes and 2,024 more), the project page says up to 2,393 and the pipeline counts 2,537 proposed",
         "the affordable share (the pipeline counts 597 affordable homes)",
         "the outcome of the Dec 3, 2026 joint Planning Commission and Recreation and Park Commission hearing (Final EIR certification, General Plan amendments, special use district, development agreement, Section 295 shadow findings), and the Board of Supervisors hearing dates",
         "the replacement co-op count: at least 247 in the draft development agreement's digest (File 261144), 267 on the project page and in the Responses to Comments",
-        "building footprints and podium heights, from the design standards and guidelines (the massing is each parcel at its proposed height limit)"
+        "building footprints and podium heights, from the design standards and guidelines (the massing is each parcel at its proposed height limit)",
+        "the outcome of the Dec 10, 2026 joint Planning Commission and Recreation and Park Commission hearing (Final EIR certification, Civic Center Plaza shadow limit, Section 295 findings, General Plan, Planning Code, zoning map and development agreement recommendations), and the Board of Supervisors hearing dates"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "matson-block",
@@ -8512,7 +8623,15 @@
         },
         {
           "date": "2026-11-19",
-          "event": "A permit application is filed for interior soft demolition and asbestos abatement at 77 Beale Street (202609188382), after similar applications for 45 Beale Street on Nov 2 (202609158122 and 202609238535)."
+          "event": "A permit application is filed for interior soft demolition and asbestos abatement at 77 Beale Street (202609188382), after a similar application for 45 Beale Street on Nov 2 (202609158122)."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "DBI issues the permits to drill groundwater test borings under 77 and 45 Beale Street (202610300149 and 202610300147)."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Permit applications are filed for asbestos abatement of fireproofing, stucco and paint at 77 Beale Street ($28.5 million, 202609228482) and of exterior paint at 45 Beale Street (202609238535)."
         }
       ],
       "nextMilestone": "A Draft EIR; no date published.",
@@ -8535,7 +8654,9 @@
         "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609188382",
         "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202610300149",
         "https://ceqanet.lci.ca.gov/2025120794/Attachment/gufVD2",
-        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609158122"
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202609158122",
+        "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202610300149",
+        "https://data.sf.gov/resource/i98e-djp9.json?permit_number=202609228482"
       ],
       "verify": [
         "the Draft EIR date",
@@ -8545,7 +8666,7 @@
         "the program figures against the notice of preparation's tables (the notice was read for the tower's height, envelope and office area; the other figures are CEQAnet's summary and the Planning record)",
         "where the tower will stand: the notice of preparation studies positions against Mission, Main and Beale streets, and the massing shows the Mission Street one"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "3333-california",
@@ -8676,7 +8797,7 @@
         "whether Enhanced Infrastructure Financing District No. 3 has been formed by the EIFD Public Financing Authority No. 1 (the Board approved its financing plan on Jan 27, 2026)",
         "the open space figure: about 2.87 acres of privately owned, publicly accessible open space in the title of Ordinance 276-19, about 236,000 sq ft of open area (52% of the lot) in Resolution 35-26, against about 4.47 acres in the record"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "5m",
@@ -8790,7 +8911,7 @@
         "the affordable homes delivered and planned (33% on and off site in 2015; the pipeline counts 38)",
         "the current developer (the 2015 applicant was Forest City)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "san-francisco-gateway",
@@ -8902,7 +9023,7 @@
         "the Planning Department's project record now reads \"On Hold\" and its development agreement record \"Under Review\", though the Board adopted the agreement in December 2025",
         "the Planning Commission's resolution numbers for the special use district, development agreement and design standards (Sept 25, 2025)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "400-2nd-street",
@@ -9008,7 +9129,7 @@
         "permit issuance and a construction schedule",
         "the residential tower's permit (201912068933, 657 Harrison Street, 35 stories, 489 homes) shows as approved Nov 13, 2023 and not issued; the stage note mentions only the office building's permit"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "transbay-parcel-f",
@@ -9113,7 +9234,7 @@
         "the affordable housing fee's amount and the development agreement's terms (the ordinance wasn't reachable)",
         "whether any construction has started beyond the 2020 archaeological exploration"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "524-howard",
@@ -9200,7 +9321,7 @@
         "the building's area: 818,922 gross sq ft in the project record against 882,251 sq ft of building area (818,275 of residential floor area) in the transportation record (2023-010883TDM)",
         "the tower's footprint and podium, from the approved plans (the massing is a placeholder)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "transbay-block-4",
@@ -9316,7 +9437,7 @@
         "whether the 2018 Planning application (2018-015785PRJ) and the two 2019 site permit applications for the earlier design will be withdrawn",
         "which redevelopment plan amendment Ordinance 009-23 (Jan 24, 2023) made (Resolution 07-2026 lists it; not read)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "10-south-van-ness",
@@ -9423,7 +9544,7 @@
         "whether the demolition permit has been issued",
         "the law the 2026 approval was granted under (the preliminary application cites Government Code section 65913.4)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "one-oak",
@@ -9525,7 +9646,7 @@
         "the affordable homes in the 2026 approval (the pipeline estimates 91; the project record lists none)",
         "the approval record for the July 2022 modification"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "98-franklin",
@@ -9639,7 +9760,7 @@
         "whether any of the 385 homes are affordable on site: the 2023 approval meets the requirement by dedicating land (600 Van Ness Avenue is contemplated), while the pipeline still lists the 2020 approval's 345 homes with 69 affordable",
         "the Planning Commission's motion number for the revised downtown project authorization (2016-014802DNX-02, closed as approved Aug 15, 2023)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "potrero-yard",
@@ -9766,7 +9887,7 @@
         "the SFMTA's own project page and Board of Directors records (sfmta.com couldn't be reached on Nov 23)",
         "the city's pipeline (end of September 2026) still lists 513 homes, and 514 affordable"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "598-brannan",
@@ -9892,7 +10013,7 @@
         "whether the five-year extension applied for on Nov 5, 2026 (2012.0640ENX-02 and OFA-03) is granted, and its hearing date",
         "Motion 20816, named in the extension request alongside Motions 20459 and 20460 (presumably the December 2020 Phase 2 office allocation; not read)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "725-harrison",
@@ -9972,6 +10093,10 @@
         {
           "date": "2026-09-24",
           "event": "The Planning Commission extends the Large Project Authorization and conditional use authorization by eighteen months, to Mar 24, 2028 (Motions 21962 and 21963, 6–0); the acting Zoning Administrator indicates an intent to grant the variance."
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Planning's record of the conditional use authorization extension closes as approved (2005.0759CUA-03)."
         }
       ],
       "nextMilestone": "The site permit, which the sponsor says it is processing in 2026; the extended approvals now run to Mar 24, 2028. The office allocation extension and the variance decision are still open.",
@@ -10010,7 +10135,8 @@
         "https://sfplanning.org/sites/default/files/agendas/2026-09/20260924_cpc%20%28ID%201588046%29.pdf",
         "https://citypln-m-extnl.sfgov.org/Commissions/CPC/9_24_2026/Commission%20Packet/2005.0759ENX-03CUA-03VAR-04_Final.pdf",
         "https://citypln-m-extnl.sfgov.org/Commissions/CPC/6_16_2022/Commission%20Packet/2005.0759ENXOFACUA-02VAR-03.pdf",
-        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2005.0759ENXOFAVAR.pdf"
+        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2005.0759ENXOFAVAR.pdf",
+        "https://data.sf.gov/resource/y673-d69b.json?record_id=2005.0759CUA-03"
       ],
       "verify": [
         "the building's height in stories: 14 in the 2022 approval, 15 in the 2019 building permit applications",
@@ -10020,7 +10146,7 @@
         "whether 'BXP, LP' is a renaming of Boston Properties, LP (the records don't say)",
         "the floor levels of the 2022 design (taken from the 2019 building section; the 2022 elevation shows the same 14 levels and 185-ft roof, but its level heights can't be read)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "kaiser-2190-ofarrell",
@@ -10098,7 +10224,7 @@
         "the environmental document type and schedule (the record lists a negative declaration as its document type)",
         "bed count and cost, which the records don't give"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "530-sansome",
@@ -10230,7 +10356,7 @@
         "when construction starts: no building permit for this design had been filed as of Nov 23, 2026",
         "the 530 Sansome special use district's polygon in the City's zoning layer, which doesn't match the four lots the EIR names"
       ],
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Found by web search but not opened (the press sites couldn't be reached from this session) and not confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until an official source confirms it.",
         "developer": "Related California, through its affiliate EQX Jackson SQ Holdco LLC",
@@ -10332,7 +10458,7 @@
         "the lot area (0.76 acres as mapped)",
         "the Zoning Administrator's decision letter on the Jessie Street variance and whether it was appealed (Planning's record closed as approved on Nov 20, 2026; the letter wasn't opened)"
       ],
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Found by web search but not opened (the press sites couldn't be reached from this session) and not confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until an official source confirms it.",
         "developer": "McCourt Partners and Lincoln Property Company",
@@ -10413,6 +10539,10 @@
         {
           "date": "2024-12-03",
           "event": "The City takes a further approval for the project (second notice of determination)."
+        },
+        {
+          "date": "2025-04-29",
+          "event": "City Council amends the Housing Element's sites inventory to add the Mission Point site, contingent on a settlement agreement."
         }
       ],
       "nextMilestone": null,
@@ -10434,17 +10564,20 @@
         "https://ceqanet.lci.ca.gov/2018072068/6/Attachment/WU7KF1",
         "https://ceqanet.lci.ca.gov/2018072068/7",
         "https://ceqanet.lci.ca.gov/2018072068/7/Attachment/l2As6p",
-        "https://data.sccgov.org/d/ubcd-cewv"
+        "https://data.sccgov.org/d/ubcd-cewv",
+        "https://webapi.legistar.com/v1/santaclara/matters/24955/histories",
+        "https://webapi.legistar.com/v1/santaclara/matters/24439/histories",
+        "https://webapi.legistar.com/v1/santaclara/matters/24340/histories",
+        "https://santaclara.legistar1.com/santaclara/attachments/eee42b8f-18db-4f2c-8f76-48361ef7567f.pdf"
       ],
       "verify": [
-        "what the City approved on Dec 3, 2024: the notice of determination's file name refers to a development agreement; the Council's agenda and ordinance (santaclara.legistar.com) couldn't be reached",
-        "the approval's exact actions on Nov 19, 2024 (the Draft EIR describes a General Plan amendment to a new Urban Center Mixed Use designation and a rezoning to Planned Development); the resolutions weren't reachable",
         "open space: the notices of determination say up to 24 acres publicly accessible and 13 acres private; Draft EIR Table 5-4 says up to 16.2 acres publicly accessible",
         "the number of affordable homes, which the approval leaves to the City's inclusionary housing policy",
         "the heights drawn: Figure 5-3 (the approved alternative) gives Area A up to 138 ft and Area C up to 108 ft, while Table 2-3 (the proposed project, which Table 5-1 says the alternative matches) gives 123 ft and 132 ft",
-        "whether any permit, demolition or construction has started (Santa Clara's permit records couldn't be reached)"
+        "whether any permit, demolition or construction has started (Santa Clara's permit records couldn't be reached)",
+        "the number of affordable homes: the development agreement (Option B, Sect. 4.6) requires the City's 15% inclusionary baseline with an average of 80% AMI under the project's Affordable Housing Plan; its term extensions are tied to building permits for 90 very low income homes before Jan 15, 2031, then 180 and 270 affordable homes (Sect. 1.2), but no total is fixed (replaces the existing affordable-homes item)"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "seely-avenue",
@@ -10481,7 +10614,7 @@
         "retailSqft": 18965,
         "hotelKeys": null,
         "openSpaceAcres": 2.5,
-        "notes": "As approved: 1,472 homes in three-story townhomes and six- to seven-story apartment buildings, 18,965 sq ft of neighborhood retail and a 2.5-acre public park, plus about 0.11 acre dedicated to the San José Municipal Water System for a new well (notice of determination, Aug 13, 2024). The Draft EIR splits the homes into 154 for-sale townhomes; Buildings A, B and C with 397, 372 and 371 market-rate apartments over ground-floor retail; and a 178-home affordable apartment building (Tables 2-1 and 2-3; Table 2-4 gives Building A 399). Heights: Building A 69 ft (six stories), Buildings B and C 79 ft (seven stories), the affordable building 82 ft and the townhomes 30 ft (Table 2-2). The park is 2.51 acres in the Draft EIR. Parking is in garages beside the apartment buildings, not underground."
+        "notes": "As approved: 1,472 homes in three-story townhomes and six- to seven-story apartment buildings, 18,965 sq ft of neighborhood retail and a 2.5-acre public park, plus about 0.11 acre dedicated to the San José Municipal Water System for a new well (notice of determination, Aug 13, 2024). The Draft EIR splits the homes into 154 for-sale townhomes; Buildings A, B and C with 397, 372 and 371 market-rate apartments over ground-floor retail; and a 178-home affordable apartment building (Tables 2-1 and 2-3; Table 2-4 gives Building A 399). Heights: Building A 69 ft (six stories), Buildings B and C 79 ft (seven stories), the affordable building 82 ft and the townhomes 30 ft (Table 2-2). The park is 2.51 acres in the Draft EIR. Parking is in garages beside the apartment buildings, not underground. As of May 2026 the City describes the build-out as 1,430 homes: 154 townhomes (Phase 1), Buildings A, B and C with 1,130 apartments (Phase 2) and a 136-home affordable building (Phase 3); the figures shown stay at the approved 1,472."
       },
       "developer": "The Hanover Company",
       "publicPartners": [
@@ -10489,7 +10622,7 @@
         "San José Municipal Water System (well site)"
       ],
       "stage": "entitled",
-      "stageNote": "Approved. The San José City Council approved the Planned Development rezoning and permit on Aug 13, 2024, finding the Final EIR complete and adopting a statement of overriding considerations for the impacts on historical resources. The County's parcel map now shows the project's lots, but no building permit or construction record could be checked.",
+      "stageNote": "Approved. The San José City Council approved the Planned Development rezoning and permit on Aug 13, 2024, finding the Final EIR complete and adopting a statement of overriding considerations for the impacts on historical resources. In 2025 and 2026 the City took up a turnkey park agreement and housing-incentive tax and fee waivers for the first two apartment buildings: Building A (397 homes, developer Hanover) in 2025 and Building B (372 homes, at 681 East Trimble Road), which was 'seeking to start construction in July 2026'. No building permit or construction record could be checked.",
       "timeline": [
         {
           "date": "2022-02-23",
@@ -10502,6 +10635,14 @@
         {
           "date": "2024-08-13",
           "event": "The City Council approves the project with its Final EIR: 1,472 homes, 18,965 sq ft of retail and a 2.5-acre public park."
+        },
+        {
+          "date": "2025",
+          "event": "City takes up a master plan and turnkey parkland agreement for the 2.5-acre public park, to be named Eiichi Edward Sakauye Park."
+        },
+        {
+          "date": "2026-06-23",
+          "event": "City Council agenda: housing-incentive tax and fee waiver of up to $6.25 million for Building B (372 homes), which aims to start construction in July 2026."
         }
       ],
       "nextMilestone": null,
@@ -10520,15 +10661,21 @@
         "https://ceqanet.lci.ca.gov/2022020565/5",
         "https://ceqanet.lci.ca.gov/2022020565/5/Attachment/Yi9Zn9",
         "https://ceqanet.lci.ca.gov/2022020565/5/Attachment/4SIxme",
-        "https://data.sccgov.org/d/ubcd-cewv"
+        "https://data.sccgov.org/d/ubcd-cewv",
+        "https://legistar.granicus.com/sanjose/attachments/dd3d3b53-2754-4760-a4bf-ffb248dce802.pdf",
+        "https://webapi.legistar.com/v1/sanjose/matters/14509/texts",
+        "https://legistar.granicus.com/sanjose/attachments/b89d7c30-ebb9-45a0-b7e2-5db674019ca5.pdf"
       ],
       "verify": [
         "whether construction has started: the County's parcel layer shows the project's subdivision lots (new APNs), which suggests a final map has recorded, but San José's permit records (sjpermits.org) and the City's site couldn't be reached",
-        "Building A's home count: Draft EIR Table 2-1 gives 397 and Table 2-4 gives 399",
         "the boundary: drawn from the lots that replaced the approval's three APNs; the Seely Avenue frontage is not a parcel and isn't drawn",
-        "the final architecture: the heights are the Draft EIR's (2024); the Planned Development permit's approved plans weren't reachable"
+        "the final architecture: the heights are the Draft EIR's (2024); the Planned Development permit's approved plans weren't reachable",
+        "the home count: 1,472 as approved (Aug 2024) and in the May 2025 Housing memo, 1,430 in the May 2026 memo (Phase 2 apartments 1,130 instead of 1,140; the affordable building 136 homes instead of 178); whether the permit was amended",
+        "whether building permits were issued for Building A (it sought the MHIP rate, which needed a permit by Dec 31, 2025) and Building B, and whether construction has started",
+        "the dates of the Council's actions on the park master plan (file 25-445, introduced Apr 2025), Building A's waiver (file 25-727, agenda June 3, 2025; the 2026 memo says 'May 15, 2025') and Building B's waiver (file 26-769, agenda June 23, 2026)",
+        "the home count: 1,472 approved (Aug 2024, with a 178-home affordable building) against 1,430 in the City's May 2026 description (136 affordable); whether the approvals were amended"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "freedom-circle",
@@ -10575,7 +10722,7 @@
         "California Department of Toxic Substances Control (site cleanup)"
       ],
       "stage": "entitled",
-      "stageNote": "Approved. Santa Clara certified the EIR and approved the Focus Area Plan and Greystar's General Plan amendment on June 7, 2022, and approved the Irvine Company's 1,792 homes on Mar 25, 2025 (General Plan amendment, rezoning and vesting tentative map, with an EIR addendum) and their architectural review on May 14, 2025. On Aug 20, 2025 the state Department of Toxic Substances Control approved a cleanup plan for Greystar's site. No construction record was found, and the later approvals for Greystar's buildings (zoning and architecture) couldn't be checked.",
+      "stageNote": "Approved. Santa Clara certified the EIR and approved the Focus Area Plan and Greystar's General Plan amendment and Planned Development rezoning on June 7, 2022, and approved the Irvine Company's 1,792 homes on Mar 25, 2025 (General Plan amendment, rezoning and vesting tentative map, with an EIR addendum) and their architectural review on May 14, 2025. On Aug 20, 2025 the state Department of Toxic Substances Control approved a cleanup plan for Greystar's site, and on Dec 16, 2025 the City Council approved park dedication and maintenance agreements with Greystar's owner entity for 1,079 apartments in three buildings and a 2-acre public park. No construction record was found.",
       "timeline": [
         {
           "date": "2020-06-19",
@@ -10600,6 +10747,10 @@
         {
           "date": "2025-08-20",
           "event": "The Department of Toxic Substances Control approves a remedial action plan for Greystar's site: excavating and removing about 100,000 cubic yards of soil with metals and pesticides."
+        },
+        {
+          "date": "2025-12-16",
+          "event": "City Council approves park dedication and maintenance agreements for Greystar's project: a 2-acre public park built at the developer's cost, about 1.9 acres of private recreation space and $21.5 million in park fees."
         }
       ],
       "nextMilestone": null,
@@ -10620,16 +10771,18 @@
         "https://ceqanet.lci.ca.gov/2020060425/6",
         "https://ceqanet.lci.ca.gov/2020060425/6/Attachment/LrIjgg",
         "https://ceqanet.lci.ca.gov/2020060425/7",
-        "https://data.sccgov.org/d/ubcd-cewv"
+        "https://data.sccgov.org/d/ubcd-cewv",
+        "https://webapi.legistar.com/v1/santaclara/matters/25808/texts",
+        "https://webapi.legistar.com/v1/santaclara/matters/25808/histories"
       ],
       "verify": [
-        "Greystar's project approvals after the 2022 General Plan amendment (rezoning, architectural review, final home count); only the amendment and the 2025 cleanup plan were found",
         "the Irvine Company project's design, heights, affordable homes and open space (in the EIR addendum and plans on santaclaraca.gov, which couldn't be reached)",
         "whether the 1,792 homes count against the focus area's 2,500 additional homes",
         "the focus area's size: 108 gross acres in the 2022 notice of determination and the Draft EIR, 121 acres on CEQAnet",
-        "whether site cleanup or construction has started on either site"
+        "whether site cleanup or construction has started on either site",
+        "the date and outcome of the Development Review Hearing on Greystar's architectural review (file 22-876, PLN2017-12516: up to 1,100 units, 1,379 parking spaces; neighborhood notice published June 22, 2022), and whether the program should use the 1,079 apartments in the City's Dec 2025 park report rather than 1,100"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "pleasant-hills",
@@ -10706,9 +10859,10 @@
       "verify": [
         "the Draft EIR's date and project description (none on CEQAnet as of Oct 19, 2026; the City's active EIR page couldn't be reached)",
         "the APN of the 0.6-acre parcel at 2079 Flint Avenue: the notice of preparation gives 649-21-014; its notice of completion, CEQAnet and the County's layer give 649-24-014",
-        "the annexation's progress with Santa Clara County LAFCO"
+        "the annexation's progress with Santa Clara County LAFCO",
+        "the Draft EIR's date and project description (none on CEQAnet as of Dec 5, 2026; update the date in the existing item)"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "santana-row",
@@ -10804,9 +10958,11 @@
         "what stands on Lots 1A/B/C, 2B and 10A today and whether it would be replaced; the notice doesn't say",
         "the number of new parking spaces: the notice gives about 2,147, but its lot-by-lot changes (1,460 more on Lot 1 and 831 more on Lot 17, 97 fewer on Lot 2B) come to 2,194",
         "the site's area: 42.53 acres in both the 2022 and 2026 notices, although Lot 22 (about 0.54 acres) was added in 2026",
-        "the Draft EIR's date (none on CEQAnet as of Oct 19, 2026; the City's active EIR page couldn't be reached)"
+        "the Draft EIR's date (none on CEQAnet as of Oct 19, 2026; the City's active EIR page couldn't be reached)",
+        "the 2013 Santana Row Expansion's approval date: a 2025 City report cites its EIR as 'Santana Row Expansion Project Environmental Impact Report (Resolution No. 77532)', which gives the certifying resolution but not its date (narrows the existing PDC13-050 item)",
+        "the Draft EIR's date (none on CEQAnet as of Dec 5, 2026; update the date in the existing item)"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "gateway-crossings",
@@ -10845,7 +11001,7 @@
         "openSpaceAcres": 2.6,
         "notes": "As approved: 1,565 homes and 197,000 sq ft of commercial uses, including a 225-room hotel and 45,000 sq ft of ancillary retail, with two public parks totaling about 2.6 acres, structured and surface parking, private streets and a new public street (notice of determination, July 9, 2019). A 2021 City study puts the hotel at 152,000 sq ft and describes the project as a phased development. The 2017 notice of preparation studied up to 1,600 homes and 215,000 sq ft of commercial space. The number of affordable homes, the building heights and the site plan are in the April 2018 Draft EIR, which isn't posted on CEQAnet and couldn't be read."
       },
-      "developer": "Hunter Storm Properties",
+      "developer": "TOD Brokaw, LLC (Hunter Properties)",
       "publicPartners": [
         "City of Santa Clara (lead agency)"
       ],
@@ -10863,6 +11019,22 @@
         {
           "date": "2019-07-09",
           "event": "The City of Santa Clara approves the project with its EIR, a vesting tentative subdivision map and a development agreement: 1,565 homes and 197,000 sq ft of commercial uses, including a 225-room hotel and 45,000 sq ft of retail, with two public parks of about 2.6 acres."
+        },
+        {
+          "date": "2019-08-27",
+          "event": "City Council adopts Ordinance No. 2003, approving the development agreement with TOD Brokaw, LLC (recorded Oct 9, 2019)."
+        },
+        {
+          "date": "2020-08-18",
+          "event": "City Council adopts Ordinance No. 2021, the first amendment to the development agreement."
+        },
+        {
+          "date": "2020-11-17",
+          "event": "City Council approves affordable housing agreements for the first 725 apartments (two buildings of 318 and 407 homes), with 73 affordable homes."
+        },
+        {
+          "date": "2023-11-07",
+          "event": "City Council approves park improvement and maintenance agreements for a 2-acre neighborhood park and a half-acre mini park, built and maintained by the developer."
         },
         {
           "date": "2026-06-12",
@@ -10885,16 +11057,21 @@
         "https://ceqanet.lci.ca.gov/2026060462",
         "https://ceqanet.lci.ca.gov/2026060462/Attachment/mtsQbf",
         "https://www.vta.org/sites/default/files/2024-02/bsv_santa-clara-fact-sheet.pdf",
-        "https://data.sccgov.org/d/ubcd-cewv"
+        "https://data.sccgov.org/d/ubcd-cewv",
+        "https://webapi.legistar.com/v1/santaclara/matters/16958/texts",
+        "https://webapi.legistar.com/v1/santaclara/matters/22794/texts",
+        "https://webapi.legistar.com/v1/santaclara/matters/16631/histories",
+        "https://webapi.legistar.com/v1/santaclara/matters/22794/histories"
       ],
       "verify": [
         "whether construction has started: the County's parcel layer now shows the site as new lots with street addresses (1200 Rickabaugh Way, 330 Chastain Place), which suggests a final map has recorded, but Santa Clara's permit records and project pages (santaclaraca.gov) couldn't be reached; the latest official documents read (March 2021, February 2024) describe the site as vacant or the development as future",
         "the number of affordable homes, the building heights and the site plan, which are in the April 2018 Draft EIR and the approval's resolutions; neither is posted on CEQAnet and the City's site couldn't be reached",
-        "any change to the approval since July 2019, such as an amendment to the development agreement; no later CEQA document for the project is on CEQAnet",
         "the site area: the notice of determination says about 21.4 acres and a 2021 City study about 24 acres; the boundary is drawn from the lots that replaced the approval's two APNs and comes to 21.3 acres",
-        "the developer: the 2019 notice names Hunter Storm Properties as applicant; who is building each phase now hasn't been confirmed from an official source"
+        "what the First Amendment to the development agreement (Ordinance No. 2021, Aug 18, 2020) changed; its report (Legistar file 20-735) wasn't read",
+        "the affordable homes for the whole project: 73 (10%) are set for the first 725 apartments (Nov 2020 agreements); the count for the remaining homes of the 1,565 isn't known",
+        "the park acreage: the 2023 park agreements give a 2.014-acre neighborhood park and a 0.527-acre mini park (about 2.54 acres), against 'about 2.6 acres' in the record"
       ],
-      "lastVerified": "2026-10-19"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "berkeley-space-center",
@@ -11004,9 +11181,10 @@
         "the length and terms of the 2020 Enhanced Use Lease: the Final EIR/EIS gives its date, its size (about 36 acres) and its 2022 assignment, but not its term",
         "who took the Sept 16, 2026 action and in what form: the notice of determination names the University of California, is signed by UC's Director of Physical and Environmental Planning, and says it 'authorized submittal' to NASA; the Regents' agenda and minutes could not be opened, and the notice doesn't say in so many words that the EIR was certified",
         "the housing count: the Final EIR/EIS gives about 145 student and faculty units and about 100 short-term lodging units; the notice of determination says 'up to 300 units of student/faculty housing and short-term lodging'",
-        "the EPA Settlement Agreement and Covenant Not to Sue for the contaminated site, still in draft in August 2026, which the lease requires"
+        "the EPA Settlement Agreement and Covenant Not to Sue for the contaminated site, still in draft in August 2026, which the lease requires",
+        "whether NASA has issued its Record of Decision: not found as of Dec 5, 2026 (CEQAnet unchanged; Federal Register and NASA sites unreachable from here); update the date in the existing item"
       ],
-      "lastVerified": "2026-10-19",
+      "lastVerified": "2026-12-05",
       "reported": {
         "note": "Reported by the press or UC Berkeley's news office but not confirmed by an official source opened for this record (Matthew, 2026-10-02: official sources only). These come from web search summaries; none of the articles could be opened from this session on Oct 19, 2026, so each needs reading before use.",
         "timeline": [
@@ -11097,7 +11275,7 @@
         "what happens to the Little Sisters' existing home and its residents",
         "the Chronicle article that prompted the record (sfchronicle.com, article 22535887), which could not be opened; nothing from it is used"
       ],
-      "lastVerified": "2026-12-01"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "apple-north-san-jose",
@@ -11143,7 +11321,7 @@
         "City of San José (lead agency)"
       ],
       "stage": "entitled",
-      "stageNote": "Entitled under a 2016 development agreement with the City of San José that runs 15 years, to March 2031. On Nov 10, 2026 the City Council passed for publication Ordinance No. 31369, approving a first amendment that removes a 9.7-acre parcel to be conveyed to PG&E and, with the conditional vacation of Orchard Place and part of Orchard Parkway, lets Apple build one campus; the Planning Commission had recommended it 8-0-3 on Oct 28. Final adoption of the ordinance was on the Council's Nov 17, 2026 consent agenda; the City had not posted that meeting's results or either vote count as of Nov 23, 2026. Two older buildings stand on the property, about 12% of the allowed floor area.",
+      "stageNote": "On Nov 10, 2026 the City Council, 9-1 with one recusal, passed for publication Ordinance No. 31369, approving a first amendment that removes a 9.7-acre parcel to be conveyed to PG&E and, with the conditional vacation of Orchard Place and part of Orchard Parkway (adopted 8-2 the same day), lets Apple build one campus; the Planning Commission had recommended it 8-0-3 on Oct 28. Final adoption of the ordinance was on the Council's Nov 17, 2026 consent agenda; the City had not posted that meeting's results as of Dec 5, 2026.",
       "timeline": [
         {
           "date": "2015",
@@ -11189,17 +11367,17 @@
         "https://legistar.granicus.com/sanjose/attachments/31bc55b8-bb1c-4ec9-bc73-56ff960d9190.pdf",
         "https://sanjose.legistar.com/LegislationDetail.aspx?ID=8315001&GUID=73E969DD-B0DA-4BBE-A050-7A4987235C6E",
         "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8124&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
-        "https://data.sccgov.org/d/ubcd-cewv"
+        "https://data.sccgov.org/d/ubcd-cewv",
+        "https://legistar.granicus.com/sanjose/attachments/703842e6-4ba9-4669-a0dd-3ee89a918e99.pdf"
       ],
       "verify": [
-        "the City Council's vote counts on Nov 10, 2026 (the ordinance was passed for publication, per file 26-1210, but the minutes and action details aren't posted) and whether the resolution adopting the environmental addendum (item 10.2(a)) and the street vacation resolution (item 3.4, file 26-1152) were adopted as recommended",
         "whether Ordinance No. 31369 was finally adopted on Nov 17, 2026 (on the consent agenda; results not posted as of Nov 23, 2026); it takes effect after that, and the amendment itself only once Apple's conveyance to PG&E is recorded",
-        "whether the Council adopted the Mayor's and Councilmembers Cohen and Mulcahy's Nov 6 recommendation that Apple work with the City and VTA on bicycle and pedestrian access through the campus",
         "the stage: two buildings (199,175 and 287,000 sq ft, about 12% of the allowed area) already stand, built under the sites' earlier permits; 'entitled' is used because nothing has been built or filed under the 2016 agreement's remaining capacity, but 'partly built' is arguable",
         "the 2016 agreement itself (Ordinance No. 29685, recorded as Document No. 23332999) was not opened; its terms are taken from the 2026 staff report and ordinance",
-        "the staff report's site figures sum to 4,155,350 sq ft and about 85.6 acres against the agreement's 4,151,350 sq ft and 86.35 gross acres (the 2.8 million and the site acreages are approximate)"
+        "the staff report's site figures sum to 4,155,350 sq ft and about 85.6 acres against the agreement's 4,151,350 sq ft and 86.35 gross acres (the 2.8 million and the site acreages are approximate)",
+        "whether Ordinance No. 31369 was finally adopted on Nov 17, 2026 (on the consent agenda, file 26-1210; the minutes and action history weren't posted as of Dec 5, 2026); it takes effect after that, and the amendment itself only once Apple's conveyance to PG&E is recorded"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "river-oaks-station",
@@ -11303,7 +11481,7 @@
         "VTA's headquarters move: the Board memo (Oct 2025) anticipated 2026; the January 2026 boards call the site VTA's former headquarters, 'which is being relocated'",
         "the Oct 2, 2025 minutes head item 8.1 'Developer Selection for Great Mall' though the motion and the agenda are for River Oaks (a clerical slip in the minutes)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "rose-estates",
@@ -11381,7 +11559,7 @@
         "open space acreage: the notice's text says approximately 245 acres, its Figure 3 table 257.90 gross and 241.83 net acres",
         "whether any homes would be affordable (the notice doesn't say)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "suisun-logistics-center",
@@ -11470,7 +11648,7 @@
         "whether an annexation application has been filed with Solano LAFCo",
         "the Draft EIR's first review dates: the City's notice says July 26 to Sept 9, 2024; CEQAnet lists the state review as July 29 to Sept 11, 2024"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "bridgehead-industrial",
@@ -11566,7 +11744,7 @@
         "the north area's acreage: 87.6 in the Notice of Preparation, 87.5 in the Draft EIR notice, 88.757 in the Assessor's record, 85.4 as the parcel is drawn",
         "whether the approved total is 3.18 million sq ft (the City's notices) or about 3.12 million (its own breakdown and the Draft EIR notice)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sonoma-county-administration-center",
@@ -11612,7 +11790,7 @@
         "County of Sonoma (lead agency and owner)"
       ],
       "stage": "entitlement",
-      "stageNote": "In environmental review. The County released the Draft EIR on July 15, 2026 and took comments to Aug 28; the Board of Supervisors, which took original jurisdiction over the review in May 2025, held a hearing on it on Aug 18, 2026. The EIR has not been certified and the project has not been approved. The County land is inside Santa Rosa but the County, not the City, approves the project. Design of the office building is underway (ZGF Architects), and on Oct 6, 2026 the Board awarded McCarthy Building Companies a preconstruction contract.",
+      "stageNote": "In environmental review. The County released the Draft EIR on July 15, 2026 and took comments to Aug 28; the Board of Supervisors, which took original jurisdiction over the review in May 2025, held a hearing on it on Aug 18, 2026. The Final EIR (November 2026) was posted by Permit Sonoma on Nov 30, 2026 as an attachment for the Board, with draft CEQA findings, a statement of overriding considerations and a mitigation monitoring program. The EIR has not been certified and the project has not been approved. The County land is inside Santa Rosa but the County, not the City, approves the project. Design of the office building is underway (ZGF Architects), and on Oct 6, 2026 the Board awarded McCarthy Building Companies a preconstruction contract.",
       "timeline": [
         {
           "date": "2023-01-31",
@@ -11649,6 +11827,10 @@
         {
           "date": "2026-10-06",
           "event": "Board awards McCarthy Building Companies a contract for preconstruction services as construction manager at risk (not to exceed $675,000, plus contingency)."
+        },
+        {
+          "date": "2026-11",
+          "event": "Final EIR published, with responses to comments; Permit Sonoma posts it with draft findings and a statement of overriding considerations for the Board."
         }
       ],
       "nextMilestone": "A Board of Supervisors hearing to consider certifying the Final EIR and approving the project, which the Aug 18, 2026 staff report said was scheduled for December 2026. Staff also plan to return to the Board in January or February 2027 with refined cost estimates.",
@@ -11675,7 +11857,9 @@
         "https://webapi.legistar.com/v1/sonoma-county/matters/14710/histories",
         "https://webapi.legistar.com/v1/sonoma-county/matters/13507/texts/16092",
         "https://webapi.legistar.com/v1/sonoma-county/matters/13563/texts/16155",
-        "https://webapi.legistar.com/v1/sonoma-county/matters/12238/texts/14519"
+        "https://webapi.legistar.com/v1/sonoma-county/matters/12238/texts/14519",
+        "https://permitsonoma.org/Microsites/Permit%20Sonoma/Documents/Divisions/Planning/Environmental%20Notices/County%20Center/Attachment-3-Sonoma-County-Government-Center-Final-EIR.pdf",
+        "https://permitsonoma.org/Microsites/Permit%20Sonoma/Documents/Divisions/Planning/Environmental%20Notices/County%20Center/Exhibit-A-Findings-of-Fact.pdf"
       ],
       "verify": [
         "whether the Board of Supervisors' hearing on the Final EIR and the project is still set for December 2026 (the Aug 18, 2026 staff report's date; no agenda item found yet)",
@@ -11683,9 +11867,10 @@
         "how many homes would be affordable: the Aug 18, 2026 staff report says \"up to 70 percent\", the Draft EIR gives no number",
         "the office building's size: 250,000 sq ft in the Draft EIR, approximately 241,320 sq ft in the Oct 6, 2026 staff report",
         "the staff reports and presentations attached to the Board items (sonoma-county.legistar1.com) and the County's public Legistar pages, which could not be opened from here; the Board items were read through the Legistar web API",
-        "the exact motion of July 23, 2024 (\"Approved as amended\"): the minutes were not read"
+        "the exact motion of July 23, 2024 (\"Approved as amended\"): the minutes were not read",
+        "the date of the Board of Supervisors' hearing to certify the Final EIR (Final EIR posted Nov 30, 2026; findings dated December 2026; no agenda item found on Dec 8, and the Dec 15 agenda is still partial)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "san-carlos-northeast-area",
@@ -11787,7 +11972,7 @@
         "the City's own plan-area boundary (sancarlosnortheastplan.com and the City's GIS could not be reached; the boundary drawn is the listed parcels, 140 acres against the stated 145)",
         "any development applications filed under the plan since adoption"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "guadalupe-quarry-innovation-center",
@@ -11893,7 +12078,7 @@
         "the parcel list: the CEQAnet record names seven APNs, the notice of completion four",
         "the Quarry Road plan set (May 8, 2026) on the City's project page, not opened"
       ],
-      "lastVerified": "2026-12-01"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "harvest-lombardo-ranch",
@@ -11982,7 +12167,7 @@
         "the site outlines against Solano County's parcels for the APNs the notice lists (traced from the notice's Figure 1)",
         "any affordable-housing commitment (none stated in the notice)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "east-of-leisure-town",
@@ -12062,7 +12247,7 @@
         "the developers' names beyond the three property names in the notice",
         "any affordable-housing commitment (none stated in the notice)"
       ],
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     }
   ]
 }

@@ -88,6 +88,8 @@ const OFFICIAL_PREFIXES = [
   'webapi.legistar.com/v1/sfgov/',
   'webapi.legistar.com/v1/santaclara/',
   'webapi.legistar.com/v1/mountainview/',
+  'webapi.legistar.com/v1/sanjose/',
+  'webapi.legistar.com/v1/sunnyvaleca/',
   'webapi.legistar.com/v1/oakland/',
   'webapi.legistar.com/v1/sonoma-county/', // County of Sonoma Board of Supervisors
   'webapi.legistar.com/v1/alameda/',
