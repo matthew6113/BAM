@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Bay Area megaprojects: researched project list",
     "preparedBy": "Claude (claude.ai chat) for Matthew Huguet",
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-05",
     "notes": [
       "Every figure here came from the listed sources as of the lastVerified date. Items in each project's 'verify' list are known gaps; do not fill them by guessing.",
       "approxCenter values are rough [lon, lat] points for placing a marker only. Real site boundaries must come from official plan documents or parcel data, saved per project with their source.",
@@ -4028,7 +4028,7 @@
         "retailSqft": 17300,
         "hotelKeys": 160,
         "openSpaceAcres": 162,
-        "notes": "Proposed maximums from the draft Esmeralda Specific Plan development budget (Table 2-3): 605 homes (236 detached single-family, 169 attached condominium or rental, 200 senior living), 160 hotel rooms (up to 30 may be hotel-run residences), 14,000 sq ft spa, 17,300 sq ft retail outside the hotel, 18,400 sq ft office and co-working, 8,000 sq ft light industrial or maker space and 8,000 sq ft preschool or daycare; a K–6 school (up to 200 students) and a 500-seat amphitheater would each need a later use permit. Hotel floor area is not capped. About 162 acres of publicly accessible open space, including a 4.75-acre public sports park to be dedicated to the City. The draft development agreement has the developer pay an inclusionary housing in-lieu fee (about $2.9 million at full build-out) instead of building affordable units on site. The approved but unbuilt Alexander Valley Resort plan it would replace allowed a hotel, spa and golf course, over 100,000 sq ft of commercial uses and up to 235 low-density homes. The City's EIR addendum estimates up to 1,524 new residents. Its eight build-out phases (2027–2036) are estimates, not guaranteed dates; site preparation and the resort-hotel phase must come first, and the development agreement would run 20 years."
+        "notes": "Proposed maximums from the draft Esmeralda Specific Plan development budget (Table 2-3): 605 homes (236 detached single-family, 169 attached condominium or rental, 200 senior living), 160 hotel rooms (up to 30 may be hotel-run residences), 14,000 sq ft spa, 17,300 sq ft retail outside the hotel, 18,400 sq ft office and co-working, 8,000 sq ft light industrial or maker space and 8,000 sq ft preschool or daycare; a K–6 school (up to 200 students) and a 500-seat amphitheater would each need a later use permit. Hotel floor area is not capped. About 162 acres of publicly accessible open space, including a 4.75-acre public sports park to be dedicated to the City. The draft development agreement has the developer pay an inclusionary housing in-lieu fee (about $2.9 million at full build-out) instead of building affordable units on site. The approved but unbuilt Alexander Valley Resort plan it would replace allowed a hotel, spa and golf course, over 100,000 sq ft of commercial uses and up to 235 low-density homes. The City's EIR addendum estimates up to 1,524 new residents. Its eight build-out phases (2027–2036) are estimates, not guaranteed dates; site preparation and the resort-hotel phase must come first, and the development agreement would run 20 years. The adopted development agreement (ordinance adopted Nov 11, 2026) runs 20 years; Phase 1 must include the resort hotel, the public sports park and the public water storage system; no more than 100 homes can get building permits before the hotel has a certificate of occupancy and the sports park is built and dedicated to the City; and if the hotel has no certificate of occupancy within nine years of the agreement's effective date, the City may terminate the agreement. The adopted plan (Version 7.1, Nov 9, 2026) keeps the same development budget (Table 2-3)."
       },
       "developer": "Esmeralda Land Company, LP (applicant, in contract to buy the land); Spight Properties II, LLC (property owner)",
       "publicPartners": [
@@ -4036,7 +4036,7 @@
         "Sonoma County Airport Land Use Commission"
       ],
       "stage": "entitled",
-      "stageNote": "Approved. The City Council approved the project on Nov 11, 2026: a General Plan amendment, the Esmeralda Specific Plan and its zoning, objective design standards and a development agreement with a master tentative map, with an addendum to the 2009 Alexander Valley Resort EIR rather than a new EIR; the City filed its notice of determination on Nov 18. The Planning Commission had recommended approval 4–1 on Oct 1. The Council held hearings on Oct 7 and 14, then three question-and-answer sessions (Oct 28, Nov 4 and Nov 11); it reintroduced the development agreement ordinance with changes on Nov 4, when the applicant agreed to a sitewide human health risk assessment. The minutes recording the Nov 11 vote aren't posted yet. No development phase can be approved until that risk assessment and a risk management plan are final.",
+      "stageNote": "Approved. The City Council approved the project on Nov 11, 2026: a General Plan amendment, the Esmeralda Specific Plan (Version 7.1) and its SP-2 zoning, objective design standards and an amended and restated development agreement with a master tentative map, with an addendum to the 2009 Alexander Valley Resort EIR rather than a new EIR; it waived the second reading of the two ordinances and adopted them that night, and the City filed its notice of determination on Nov 18. The ordinances take effect 30 days after adoption. The Planning Commission had recommended approval 4–1 on Oct 1, and the Council held hearings on Oct 7 and 14 and question-and-answer sessions on Oct 28, Nov 4 and Nov 11. The minutes recording the Nov 11 vote are to be published on Dec 8 for approval on Dec 9, 2026. No development phase can be approved until a sitewide human health risk assessment and a risk management plan are final.",
       "timeline": [
         {
           "date": "2003-07-28",
@@ -4107,12 +4107,12 @@
           "event": "The City files a notice of determination for the addendum (SCH 2003072142)."
         }
       ],
-      "nextMilestone": "None scheduled. The human health risk assessment and risk management plan must be final before the City can approve the first development phase application ('Phase 0'); the specific plan's phasing estimates run from 2027 to 2036.",
+      "nextMilestone": "The ordinances take effect 30 days after their Nov 11, 2026 adoption, and the Council is to approve the Nov 11 minutes on Dec 9, 2026. Then the human health risk assessment and risk management plan, which must be final before the City can approve the first development phase application ('Phase 0'). Under the development agreement, the first phase must include the resort hotel, the public sports park and the public water storage system, and the hotel must have a certificate of occupancy within nine years or the City may end the agreement.",
       "summary": "A former sawmill site on the Russian River at Cloverdale's southern edge, long approved for a golf resort that was never built, now proposed as a walkable village with up to 605 homes, a 160-room hotel, shops and about 162 acres of publicly accessible open space. Building would be concentrated west of the SMART rail line, with the land toward the river kept mostly as parks and habitat.",
-      "massingNotes": "Boundary: County of Sonoma parcels (socogis CRAPublic/ParcelsPublicShapeFile, layer 0), the 11 APNs in the Planning Commission staff report (Oct 1, 2026, p. 1); CC BY-SA 3.0 US, attribution \"County of Sonoma\". Drawn as approximate: the parcel shapes come to 265.4 acres against the Plan Area's 261.44 (256.8 assessor acres). They leave out the 80-foot SMART rail corridor, as the plan's land-use districts do, but include about 3.8 acres of parcel 116-310-014 outside Cloverdale's city limits, a narrow strip running northwest from the site's north corner that is the unincorporated Panhandle the plan excludes (checked against Specific Plan Figure 1-5, PDF p. 11, Addendum Exhibit 3, PDF p. 23, and the County's city limits layer). Approximate center from those parcels' centroids. Land use: the draft Specific Plan's districts (Figure 2-1, PDF p. 22; revised Sept 29, 2026), fitted to the parcel outline (RMS 1.9 m) and labelled draft, not yet adopted, with each district's height limit from Table 2-2 in its note (35 ft VMU and VR-1/VR-2, 25 ft VR-3 to VR-5, hotel up to 50 ft, open space 15 ft; airport limits may lower them). The illustrative site plan (Figure 1-2) is not drawn: plan-scale projects get zones, not buildings.",
+      "massingNotes": "Boundary: County of Sonoma parcels (socogis CRAPublic/ParcelsPublicShapeFile, layer 0), the 11 APNs in the Planning Commission staff report (Oct 1, 2026, p. 1); CC BY-SA 3.0 US, attribution \"County of Sonoma\". Drawn as approximate: the parcel shapes come to 265.4 acres against the Plan Area's 261.44 (256.8 assessor acres). They leave out the 80-foot SMART rail corridor, as the plan's land-use districts do, but include about 3.8 acres of parcel 116-310-014 outside Cloverdale's city limits, a narrow strip running northwest from the site's north corner that is the unincorporated Panhandle the plan excludes (checked against Specific Plan Figure 1-5, PDF p. 11, Addendum Exhibit 3, PDF p. 23, and the County's city limits layer). Approximate center from those parcels' centroids. Land use: the Specific Plan's districts (Figure 2-1, PDF p. 22; Version 7, revised Sept 29, 2026), fitted to the parcel outline (RMS 1.9 m); the adopted Version 7.1 (Nov 11, 2026) has the same Figure 2-1 (compared Dec 5, 2026), with each district's height limit from Table 2-2 in its note (35 ft VMU and VR-1/VR-2, 25 ft VR-3 to VR-5, hotel up to 50 ft, open space 15 ft; airport limits may lower them). The illustrative site plan (Figure 1-2) is not drawn: plan-scale projects get zones, not buildings.",
       "officialLinks": [
         "https://www.cloverdale.net/esmeralda",
-        "https://www.cloverdale.net/DocumentCenter/View/7035/Draft-Specific-Plan---Revised-92926"
+        "https://www.cloverdale.net/DocumentCenter/View/7138/Draft-Specific-Plan---Revised-111026"
       ],
       "sources": [
         "https://www.cloverdale.net/esmeralda",
@@ -4135,13 +4135,17 @@
         "https://ceqanet.lci.ca.gov/2003072142/5",
         "https://www.cloverdale.net/DocumentCenter/View/7140/Agenda-Report",
         "https://cloverdale.granicus.com/services/legistar/download/pdf/4480131/CC_Minutes_-_November_4__2026.pdf",
-        "https://www.cloverdale.net/DocumentCenter/View/7138/Draft-Specific-Plan---Revised-111026"
+        "https://www.cloverdale.net/DocumentCenter/View/7138/Draft-Specific-Plan---Revised-111026",
+        "https://www.cloverdale.net/DocumentCenter/View/7155/Agenda---November-11-2026",
+        "https://www.cloverdale.net/DocumentCenter/View/7141/Attachment-1---Ordinance---ZA",
+        "https://www.cloverdale.net/DocumentCenter/View/7142/Attachment-2---Ordinance---DA",
+        "https://www.cloverdale.net/DocumentCenter/View/7154/Attachment-3---Resolution---SP-and-ODS-As-Adopted-111126",
+        "https://www.cloverdale.net/DocumentCenter/View/7151/Draft-Specific-Plan---Revised-111126",
+        "https://www.cloverdale.net/AgendaCenter/ViewFile/Agenda/_12092026-1448"
       ],
       "verify": [
-        "the City Council's Nov 11, 2026 vote count and the ordinance and resolution numbers (minutes not posted as of Nov 23, 2026; the approval date is from the City's notice of determination)",
-        "whether the SP-2 zoning ordinance was introduced on Oct 14, 2026 (the Nov 4 report names only the development agreement ordinance; the Nov 11 agenda lists both for second reading)",
-        "whether a referendum petition is filed against the ordinances (they take effect 30 days after adoption; no official record read mentions one)",
-        "the program against the adopted specific plan (revised Nov 10, 2026): the Nov 11 report still gives up to 605 homes and 160 hotel rooms, but Table 2-3 of the adopted version wasn't re-read"
+        "the City Council's Nov 11, 2026 vote count and the ordinance and resolution numbers (the posted ordinances and resolutions are unsigned forms with blank numbers and vote lines; the draft minutes are to be published on Dec 8 for approval on Dec 9, 2026)",
+        "whether a referendum petition is filed against the ordinances, which take effect 30 days after their Nov 11, 2026 adoption (no City record mentions one as of Dec 5, 2026)"
       ],
       "reported": {
         "note": "Reported by the press but not yet confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city, UC or other public records confirm each one.",
@@ -4152,7 +4156,7 @@
           "https://www.cp-dr.com/post/sonoma-development-hopes-to-break-california-s-new-urbanist-drought"
         ]
       },
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "the-portal",

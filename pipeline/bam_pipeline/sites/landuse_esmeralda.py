@@ -1,14 +1,15 @@
-"""Esmeralda (Cloverdale): land-use districts from the draft Esmeralda Specific Plan.
+"""Esmeralda (Cloverdale): land-use districts from the Esmeralda Specific Plan, adopted Nov 11, 2026.
 
-Esmeralda is a plan-scale project still in hearings, so the map draws its boundary and
+Esmeralda is a plan-scale project with no building designs yet, so the map draws its boundary and
 land-use zones only, no buildings (SPEC §7).
 
 Zones
 - Source: the City of Cloverdale's draft Esmeralda Specific Plan, Version 7 (Sept 25, 2026,
   posted as "Revised 9/29/26"), Chapter 2, Figure 2-1 "Land Use Districts" (PDF p. 22,
-  printed p. 16). It's the newest official land-use map for the site. The Planning
-  Commission heard it on Oct 1, 2026 and the City Council takes it up on Oct 7 and 14, 2026,
-  so it is not adopted. It would replace the 2009 Alexander Valley Resort Specific Plan,
+  printed p. 16). The City Council adopted the plan on Nov 11, 2026 as Version 7.1 (Nov 9, 2026;
+  posted as "Revised 11/10/26", DocumentCenter/View/7138), whose Figure 2-1 is the same map:
+  compared side by side on Dec 5, 2026, only the caption's weight differs, and the City's
+  V7-to-V7.1 redline lists text changes only. It replaces the 2009 Alexander Valley Resort Specific Plan,
   which was approved but never built and isn't drawn. No City GIS layer of the SP-2
   districts was found.
 - Heights per district are Table 2-2 (PDF p. 26, printed p. 20), all subject to the Airport
@@ -47,7 +48,7 @@ from .. import config, trace
 from . import traced_boundaries as tb
 
 PROJECT_ID = "esmeralda"
-STAGE = "entitlement"
+STAGE = "entitled"
 UTM = tb.UTM
 ACRE_M2 = tb.ACRE_M2
 DOCS = config.ROOT / "data" / "raw" / "docs"
@@ -146,7 +147,8 @@ DISTRICTS = {
     },
 }
 HEIGHT_CAVEAT = "Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them."
-DRAFT = "Draft specific plan land use, not yet adopted."
+ADOPTED_SP = "https://www.cloverdale.net/DocumentCenter/View/7138/Draft-Specific-Plan---Revised-111026"
+DRAFT = "Specific plan land use, adopted Nov 11, 2026."
 
 
 # ---------------------------------------------------------------- documents
@@ -424,22 +426,22 @@ def main() -> None:
         "properties": {
             "project": PROJECT_ID,
             "summary": (
-                "Land-use districts traced from Figure 2-1 of the City of Cloverdale's draft Esmeralda Specific Plan "
-                "(Version 7, revised Sept 29, 2026), which the Planning Commission heard on Oct 1, 2026 and the City "
-                "Council has not yet adopted. Six zones are drawn: village mixed use and village hospitality around "
+                "Land-use districts traced from Figure 2-1 of the City of Cloverdale's Esmeralda Specific Plan "
+                "(Version 7, revised Sept 29, 2026). The City Council adopted the plan on Nov 11, 2026 as Version 7.1, "
+                "whose Figure 2-1 is the same map. Six zones are drawn: village mixed use and village hospitality around "
                 "the entry, village residential split into its two height groups, and open space recreation and "
                 "conservation, mostly east of the SMART rail line and along the Russian River. The plan's publicly "
                 "accessible circulation parcels (streets and paths) and the SMART corridor aren't zones and are left "
                 "out, and the overlays (restricted use, airport, piazza, hilltop, amphitheater) aren't drawn; no "
                 "buildings are drawn."
             ),
-            "note": "Land-use districts from the draft 2026 specific plan, not yet adopted; zones, not buildings.",
+            "note": "Land-use districts from the specific plan adopted Nov 11, 2026; zones, not buildings.",
             "sourceUrl": SP["url"],
-            "sourceLabel": "Draft specific plan land use, 2026 (PDF)",
+            "sourceLabel": "Specific plan land use, adopted 2026 (PDF)",
             "georeference": {"figure_2_1": georef},
             "license": ("Zone shapes: traced from a public City of Cloverdale planning document. Fitted to County of "
                         "Sonoma parcels (CC BY-SA 3.0 US, County of Sonoma)."),
-            "documents": [PROJECT_PAGE, SP["url"], PC_REPORT, SONOMA_PARCELS],
+            "documents": [PROJECT_PAGE, SP["url"], ADOPTED_SP, PC_REPORT, SONOMA_PARCELS],
             "superseded": ("The 2009 Alexander Valley Resort Specific Plan (amended 2016 and 2018), approved for the same "
                            "site but never built, would be replaced; it isn't drawn."),
         },

@@ -3,6 +3,28 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-05 (Esmeralda re-checked)
+
+Matthew asked for Esmeralda specifically. Checked against the City of Cloverdale's project page and its Nov 11, 2026
+packet, the adopted specific plan, the Dec 9 Council agenda and CEQAnet (SCH 2003072142). `lastVerified` moves to
+2026-12-05.
+
+- **esmeralda, stageNote and nextMilestone:** the Council waived the second reading of the zoning and development
+  agreement ordinances and adopted them on Nov 11, 2026 (agenda items, https://www.cloverdale.net/DocumentCenter/View/7155/Agenda---November-11-2026);
+  they take effect 30 days after adoption (each ordinance's Section 7 or 5). The Nov 11 minutes, which will carry the
+  vote, are to be published Dec 8 for approval Dec 9 (https://www.cloverdale.net/AgendaCenter/ViewFile/Agenda/_12092026-1448).
+  No new CEQAnet filing since the Nov 18 notice of determination; no City record of a referendum.
+- **esmeralda, program.notes:** added the adopted development agreement's phasing rules: Phase 1 must include the resort
+  hotel, public sports park and public water storage; no more than 100 homes before the hotel's certificate of
+  occupancy and the sports park's dedication; the City may terminate the agreement if the hotel has no certificate of
+  occupancy within nine years (ordinance recitals, https://www.cloverdale.net/DocumentCenter/View/7142/Attachment-2---Ordinance---DA).
+  The adopted plan (Version 7.1) keeps the same development budget (Table 2-3), so the key numbers are unchanged.
+- **esmeralda, verify:** settled the adopted-plan program and whether both ordinances were introduced before Nov 11;
+  the vote count and ordinance numbers stay open (the posted documents are unsigned forms).
+- **esmeralda, land use (`data/landuse/esmeralda.geojson`):** relabelled from "draft, not yet adopted" to adopted
+  Nov 11, 2026, and the zones' stage set to entitled. Figure 2-1 of the adopted Version 7.1 was compared side by side
+  with the traced Version 7: the map is the same (only the caption's weight differs), so the shapes are unchanged.
+
 ## 2026-12-01 (the six-weekly update merged with main; 98 Franklin's revised building)
 
 The six-weekly update and its ten new projects (below) were written against the map as it stood on Nov 4. Main has since gained ten projects and massing for ten more (below), so the two were merged record by record: where only one side changed a field it is kept, and lists of sources and open questions are combined. Two records needed more than that:

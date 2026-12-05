@@ -2,10 +2,10 @@
  "type": "FeatureCollection",
  "properties": {
   "project": "esmeralda",
-  "summary": "Land-use districts traced from Figure 2-1 of the City of Cloverdale's draft Esmeralda Specific Plan (Version 7, revised Sept 29, 2026), which the Planning Commission heard on Oct 1, 2026 and the City Council has not yet adopted. Six zones are drawn: village mixed use and village hospitality around the entry, village residential split into its two height groups, and open space recreation and conservation, mostly east of the SMART rail line and along the Russian River. The plan's publicly accessible circulation parcels (streets and paths) and the SMART corridor aren't zones and are left out, and the overlays (restricted use, airport, piazza, hilltop, amphitheater) aren't drawn; no buildings are drawn.",
-  "note": "Land-use districts from the draft 2026 specific plan, not yet adopted; zones, not buildings.",
+  "summary": "Land-use districts traced from Figure 2-1 of the City of Cloverdale's Esmeralda Specific Plan (Version 7, revised Sept 29, 2026). The City Council adopted the plan on Nov 11, 2026 as Version 7.1, whose Figure 2-1 is the same map. Six zones are drawn: village mixed use and village hospitality around the entry, village residential split into its two height groups, and open space recreation and conservation, mostly east of the SMART rail line and along the Russian River. The plan's publicly accessible circulation parcels (streets and paths) and the SMART corridor aren't zones and are left out, and the overlays (restricted use, airport, piazza, hilltop, amphitheater) aren't drawn; no buildings are drawn.",
+  "note": "Land-use districts from the specific plan adopted Nov 11, 2026; zones, not buildings.",
   "sourceUrl": "https://www.cloverdale.net/DocumentCenter/View/7035/Draft-Specific-Plan---Revised-92926",
-  "sourceLabel": "Draft specific plan land use, 2026 (PDF)",
+  "sourceLabel": "Specific plan land use, adopted 2026 (PDF)",
   "georeference": {
    "figure_2_1": {
     "scale_m_per_unit": 0.92571,
@@ -30,6 +30,7 @@
   "documents": [
    "https://www.cloverdale.net/esmeralda",
    "https://www.cloverdale.net/DocumentCenter/View/7035/Draft-Specific-Plan---Revised-92926",
+   "https://www.cloverdale.net/DocumentCenter/View/7138/Draft-Specific-Plan---Revised-111026",
    "https://www.cloverdale.net/DocumentCenter/View/6998/Agenda-Report",
    "https://socogis.sonomacounty.ca.gov/map/rest/services/CRAPublic/ParcelsPublicShapeFile/FeatureServer/0"
   ],
@@ -43,8 +44,8 @@
     "category": "mixed-use",
     "label": "Village mixed use (VMU)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. Retail, restaurants, hotel, offices, maker space, childcare and all housing types around the Entry Circle; up to 35 ft, net FAR 2.5, 10-30 homes per acre (senior housing 60) (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 15.1 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. Retail, restaurants, hotel, offices, maker space, childcare and all housing types around the Entry Circle; up to 35 ft, net FAR 2.5, 10-30 homes per acre (senior housing 60) (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 15.1 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -282,8 +283,8 @@
     "category": "commercial",
     "label": "Village hospitality (VH)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. The resort hotel with its spa, event and conference space, dining and shared parking, plus homes and the Piazza; up to 50 ft for the hotel and other non-residential uses, 35 ft for homes; net FAR 0.3, 5 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). Mapped to commercial: hotel-led. Part of it is in the Restricted Use Overlay (no homes, schools or day care without further cleanup) and the airport's safety zones. Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 33.5 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. The resort hotel with its spa, event and conference space, dining and shared parking, plus homes and the Piazza; up to 50 ft for the hotel and other non-residential uses, 35 ft for homes; net FAR 0.3, 5 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). Mapped to commercial: hotel-led. Part of it is in the Restricted Use Overlay (no homes, schools or day care without further cleanup) and the airport's safety zones. Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 33.5 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -561,8 +562,8 @@
     "category": "residential",
     "label": "Village residential (VR-1, VR-2)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. Detached and attached homes, senior housing and small neighborhood uses; up to 35 ft, net FAR 1.0, 4-20 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 18.2 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. Detached and attached homes, senior housing and small neighborhood uses; up to 35 ft, net FAR 1.0, 4-20 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 18.2 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -953,8 +954,8 @@
     "category": "residential",
     "label": "Village residential (VR-3 to VR-5)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. Detached and attached homes, senior housing and small neighborhood uses; up to 25 ft, net FAR 0.75, 4-15 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). VR-5A and VR-5B, east of the rail line, are an optional housing area. Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 21.2 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. Detached and attached homes, senior housing and small neighborhood uses; up to 25 ft, net FAR 0.75, 4-15 homes per acre (Table 2-1, p. 18; Table 2-2, p. 20). VR-5A and VR-5B, east of the rail line, are an optional housing area. Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 21.2 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -1540,8 +1541,8 @@
     "category": "open-space",
     "label": "Open space recreation (OSR)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. Sports fields, playgrounds, picnic areas, gardens, farming and trails, including the 4.75-acre public sports park (OSR-1); an amphitheater only with a use permit; structures up to 15 ft (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 38.6 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. Sports fields, playgrounds, picnic areas, gardens, farming and trails, including the 4.75-acre public sports park (OSR-1); an amphitheater only with a use permit; structures up to 15 ft (Table 2-1, p. 18; Table 2-2, p. 20). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 38.6 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -1872,8 +1873,8 @@
     "category": "open-space",
     "label": "Open space conservation (OSC)",
     "source": "traced: Draft Esmeralda Specific Plan, Version 7 (City of Cloverdale, Sept 25, 2026; posted as revised 9/29/26), Figure 2-1, Land Use Districts, p. 16 (PDF p. 22)",
-    "note": "Draft specific plan land use, not yet adopted. Habitat protection and restoration along the Russian River and in the groves, with trails and small utility structures; up to 15 ft, tree houses in the Hilltop Overlay up to 20 ft (Table 2-1, p. 18; Table 2-2, p. 20). The plan puts the district at 123 acres (Table 2-2 note; Figure 2-2 on p. 21 says 93.4). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 117.3 acres as drawn.",
-    "stage": "entitlement"
+    "note": "Specific plan land use, adopted Nov 11, 2026. Habitat protection and restoration along the Russian River and in the groves, with trails and small utility structures; up to 15 ft, tree houses in the Hilltop Overlay up to 20 ft (Table 2-1, p. 18; Table 2-2, p. 20). The plan puts the district at 123 acres (Table 2-2 note; Figure 2-2 on p. 21 says 93.4). Heights are subject to the Airport Safety Zones and FAA Part 77 overlays, which can lower them. About 117.3 acres as drawn.",
+    "stage": "entitled"
    },
    "geometry": {
     "type": "MultiPolygon",
