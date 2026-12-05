@@ -1,0 +1,125 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "san-carlos-northeast-area",
+  "source": "County of San Mateo parcels (data.smcgov.org nr6j-72z7) for the 87 assessor's parcel numbers in the City of San Carlos's list \"Northeast Area Specific Plan - APNs\" (attached to the notices of determination of June 9 and June 25, 2026; CEQAnet SCH 2024070063), joined across the streets between them",
+  "sourceLabel": "San Mateo County parcels",
+  "sourceUrl": "https://data.smcgov.org/d/nr6j-72z7",
+  "query": "https://data.smcgov.org/resource/nr6j-72z7.json?%24where=apn+in+%28%27046020260%27%2C+%27046020370%27%2C+%27046020380%27%2C+%27046020430%27%2C+%27046020470%27%2C+%27046020480%27%2C+%27046021080%27%2C+%27046022010%27%2C+%27046040030%27%2C+%27046040050%27%2C+%27046040300%27%2C+%27046040320%27%2C+%27046040350%27%2C+%27046040360%27%2C+%27046040370%27%2C+%27046041360%27%2C+%27046041370%27%2C+%27046041380%27%2C+%27046051020%27%2C+%27046051070%27%2C+%27046051999%27%2C+%27046052030%27%2C+%27046052040%27%2C+%27046052060%27%2C+%27046052070%27%2C+%27046052080%27%2C+%27046052090%27%2C+%27046052110%27%2C+%27046052200%27%2C+%27046052220%27%2C+%27046052230%27%2C+%27046052250%27%2C+%27046052260%27%2C+%27046052270%27%2C+%27046052280%27%2C+%27046052290%27%2C+%27046052300%27%2C+%27046052330%27%2C+%27046052340%27%2C+%27046053060%27%2C+%27046053070%27%2C+%27046053080%27%2C+%27046053160%27%2C+%27046053170%27%2C+%27046053180%27%2C+%27046053190%27%2C+%27046053200%27%2C+%27046053210%27%2C+%27046053270%27%2C+%27046053280%27%2C+%27046053290%27%2C+%27046053310%27%2C+%27046053320%27%2C+%27046053330%27%2C+%27046053340%27%2C+%27046053350%27%2C+%27046054010%27%2C+%27046054020%27%2C+%27046054080%27%2C+%27046054090%27%2C+%27046054100%27%2C+%27046054120%27%2C+%27046054130%27%2C+%27046054190%27%2C+%27046054210%27%2C+%27046054220%27%2C+%27046054250%27%2C+%27046054260%27%2C+%27046054270%27%2C+%27046054280%27%2C+%27046054300%27%2C+%27046054310%27%2C+%27046054390%27%2C+%27046054410%27%2C+%27046054420%27%2C+%27046054440%27%2C+%27046054450%27%2C+%27111880010%27%2C+%27111880020%27%2C+%27111880030%27%2C+%27111880040%27%2C+%27111880050%27%2C+%27111880060%27%2C+%27111880070%27%2C+%27111880080%27%2C+%27111880090%27%2C+%27111880999%27%29&%24limit=5000",
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2024070063/5",
+   "https://ceqanet.lci.ca.gov/2024070063/5/Attachment/VrAgFO",
+   "https://data.smcgov.org/d/nr6j-72z7"
+  ],
+  "documentSha256": "b55ba1338ca21ee1e34b7e75060eec4c29e90e67f534522d3637f2d90fa0c65e",
+  "accuracy": "approximate",
+  "accuracyNote": "The 87 parcels the City lists for the plan area, as the County of San Mateo maps them (124.3 acres of parcels), joined across the streets inside the area (streets and the land the parcels enclose are filled): 140.0 acres as drawn. The City gives the plan area as approximately 145 acres. It stands in for the plan's own boundary map (Draft EIR Figure 2.1-3), which runs along Belmont Creek, U.S. 101, the rear lot lines of the homes on Northwood and Fairfield drives and Old County Road: the drawn edge follows parcel lines, so it leaves out the bordering half-streets and any creek or highway land the plan boundary takes in.",
+  "license": "Public Domain (County of San Mateo)",
+  "features_used": 87,
+  "parcelAcres": 124.3,
+  "closing_m": 34.0,
+  "addedBetweenParcelsAcres": [
+   14.28
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.2591657,
+       37.5127293
+      ],
+      [
+       -122.2592492,
+       37.5126095
+      ],
+      [
+       -122.26049,
+       37.5129791
+      ],
+      [
+       -122.2604379,
+       37.5131102
+      ],
+      [
+       -122.2624153,
+       37.5136985
+      ],
+      [
+       -122.2626474,
+       37.5135292
+      ],
+      [
+       -122.2627706,
+       37.5136257
+      ],
+      [
+       -122.2646524,
+       37.5122414
+      ],
+      [
+       -122.2674511,
+       37.514661
+      ],
+      [
+       -122.2675136,
+       37.5147781
+      ],
+      [
+       -122.2676684,
+       37.5148393
+      ],
+      [
+       -122.2701068,
+       37.5169093
+      ],
+      [
+       -122.2649805,
+       37.5212977
+      ],
+      [
+       -122.2598235,
+       37.5167467
+      ],
+      [
+       -122.2582618,
+       37.51514
+      ],
+      [
+       -122.2581359,
+       37.5149886
+      ],
+      [
+       -122.2580031,
+       37.5147383
+      ],
+      [
+       -122.2579545,
+       37.514561
+      ],
+      [
+       -122.2578925,
+       37.5138995
+      ],
+      [
+       -122.2592948,
+       37.5128594
+      ],
+      [
+       -122.2591657,
+       37.5127293
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

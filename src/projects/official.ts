@@ -26,6 +26,7 @@ const OFFICIAL_HOSTS = [
   'suisunexpansion.com', // City of Suisun City's annexation site
   'acgov.org', // Alameda County
   'sccgov.org', // Santa Clara County (data.sccgov.org)
+  'gis.cccounty.us', // Contra Costa County's ArcGIS server (Assessor's parcels)
   'cityofvallejo.net', // City of Vallejo's document and ArcGIS servers (portal.cityofvallejo.net)
   'permitsonoma.org', // Permit Sonoma, Sonoma County's planning department
   'cloverdale.net', // City of Cloverdale (agendas, staff reports)
@@ -87,7 +88,10 @@ const OFFICIAL_PREFIXES = [
   'webapi.legistar.com/v1/sfgov/',
   'webapi.legistar.com/v1/santaclara/',
   'webapi.legistar.com/v1/mountainview/',
+  'webapi.legistar.com/v1/sanjose/',
+  'webapi.legistar.com/v1/sunnyvaleca/',
   'webapi.legistar.com/v1/oakland/',
+  'webapi.legistar.com/v1/sonoma-county/', // County of Sonoma Board of Supervisors
   'webapi.legistar.com/v1/alameda/',
   'd3n9y02raazwpg.cloudfront.net/suisuncityca/', // Suisun City agenda packets
   'd3n9y02raazwpg.cloudfront.net/cityofepa/', // East Palo Alto agenda packets (Granicus)

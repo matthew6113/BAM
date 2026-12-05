@@ -382,3 +382,11 @@ Nov 4 without massing; the closed branch held massing for each. How they were br
 Open for Matthew (details in `docs/official-research/massing-sf-ten-2026-12.md`): the Matson Block's tower is drawn in
 one of the three positions the EIR will study; 98 Franklin is the 2020 design, not the 400-ft revision awaiting its
 development agreement; 524 Howard is a placeholder volume; Freedom West's envelopes fill whole parcels.
+
+## 2026-12-05: 98 Franklin shows the revised building (Matthew)
+
+Matthew: "yes, switch 98 Franklin to the revised building". The six-weekly update found that the 400-ft revision's
+development agreement passed in July 2023, so the revision is the approved project. The record's key numbers (385 homes)
+and the massing (a 38-story, 400-ft tower, traced from the March 2023 plans) now follow it; the 2020 approval is kept as
+history in the notes and timeline. This is the same rule as One Oak and 725 Harrison on Dec 1: the map draws the plans
+of the approval in force, not an earlier one.

@@ -1,0 +1,178 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "bridgehead-industrial",
+  "source": "Contra Costa County Assessor's parcels (gis.cccounty.us, CCMAP Assessment Parcels): APNs 037-020-007, 037-040-007 and 037-040-015, the three parcels the City of Oakley's Notice of Preparation (May 10, 2024; CEQAnet SCH 2024050471, p. 1) names for the Bridgehead Industrial Project site",
+  "sourceLabel": "Contra Costa County Assessor's parcels",
+  "sourceUrl": "https://gis.cccounty.us/arcgis/rest/services/CCMAP/Assessment_Parcels_ArcPro/MapServer/0",
+  "query": "https://gis.cccounty.us/arcgis/rest/services/CCMAP/Assessment_Parcels_ArcPro/MapServer/0/query?where=APN+in+%28%27037020007%27%2C+%27037040007%27%2C+%27037040015%27%29&outFields=%2A&outSR=4326&f=geojson",
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2024050471",
+   "https://ceqanet.lci.ca.gov/2024050471/Attachment/uIyp7E",
+   "https://gis.cccounty.us/arcgis/rest/services/CCMAP/Assessment_Parcels_ArcPro/MapServer/0"
+  ],
+  "accuracy": "official",
+  "accuracyNote": "The three parcels the Notice of Preparation names (between Bridgehead Road, Big Break Road and Main Street, either side of the BNSF railroad; \"approximately 164-acre\"), as the Contra Costa County Assessor maps them. 165.5 acres as drawn: 85.4 acres north of the railroad (the notice says approximately 87.6) and 80.1 acres south of it (approximately 76.4). The Assessor's own acreage for the three parcels totals 165.2. The railroad right-of-way between the two areas is not part of the site. The County calls the layer \"for demonstrative purposes only\".",
+  "license": "Contra Costa County Assessor's Office (public record; the service states no license and describes the layer as \"for demonstrative purposes only\")",
+  "features_used": 3,
+  "assessorAcres": {
+   "037-040-015": 69.861,
+   "037-040-007": 6.542,
+   "037-020-007": 88.757
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -121.7405719,
+        38.0113794
+       ],
+       [
+        -121.7391976,
+        38.0111557
+       ],
+       [
+        -121.7385457,
+        38.0110073
+       ],
+       [
+        -121.7364497,
+        38.0110228
+       ],
+       [
+        -121.735142,
+        38.0105438
+       ],
+       [
+        -121.7349715,
+        38.0102422
+       ],
+       [
+        -121.7346415,
+        38.0102295
+       ],
+       [
+        -121.734612,
+        38.0108336
+       ],
+       [
+        -121.7324537,
+        38.0108353
+       ],
+       [
+        -121.7324407,
+        38.0095636
+       ],
+       [
+        -121.7324489,
+        38.0053825
+       ],
+       [
+        -121.7324676,
+        38.0052998
+       ],
+       [
+        -121.7381868,
+        38.0071195
+       ],
+       [
+        -121.7401037,
+        38.0075428
+       ],
+       [
+        -121.7400663,
+        38.0075913
+       ],
+       [
+        -121.7402432,
+        38.0076959
+       ],
+       [
+        -121.7403902,
+        38.0078446
+       ],
+       [
+        -121.7404939,
+        38.008026
+       ],
+       [
+        -121.7405356,
+        38.0081594
+       ],
+       [
+        -121.7405666,
+        38.0089051
+       ],
+       [
+        -121.7405719,
+        38.0113794
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -121.750702,
+        38.0088766
+       ],
+       [
+        -121.7433198,
+        38.0078066
+       ],
+       [
+        -121.741748,
+        38.0075219
+       ],
+       [
+        -121.7397557,
+        38.0070036
+       ],
+       [
+        -121.7392316,
+        38.006836
+       ],
+       [
+        -121.7346659,
+        38.0053128
+       ],
+       [
+        -121.7346658,
+        38.0052011
+       ],
+       [
+        -121.741624,
+        38.0052526
+       ],
+       [
+        -121.7485533,
+        38.0051865
+       ],
+       [
+        -121.7485501,
+        38.0063684
+       ],
+       [
+        -121.7507166,
+        38.0063514
+       ],
+       [
+        -121.750702,
+        38.0088766
+       ]
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

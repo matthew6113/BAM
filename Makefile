@@ -95,6 +95,16 @@ sites:
 	$(PY) bam_pipeline.sites.massing_the_orchards
 	$(PY) bam_pipeline.sites.boundary_santa_clara_station_area
 	$(PY) bam_pipeline.sites.boundary_redwood_life
+	$(PY) bam_pipeline.sites.boundary_harvest_lombardo_ranch
+	$(PY) bam_pipeline.sites.boundary_east_of_leisure_town
+	$(PY) bam_pipeline.sites.boundary_sonoma_county_administration_center
+	$(PY) bam_pipeline.sites.boundary_san_carlos_northeast_area
+	$(PY) bam_pipeline.sites.boundary_guadalupe_quarry_innovation_center
+	$(PY) bam_pipeline.sites.boundary_rose_estates
+	$(PY) bam_pipeline.sites.boundary_suisun_logistics_center
+	$(PY) bam_pipeline.sites.boundary_bridgehead_industrial
+	$(PY) bam_pipeline.sites.boundary_apple_north_san_jose
+	$(PY) bam_pipeline.sites.boundary_river_oaks_station
 	$(PY) bam_pipeline.sites.boundary_southline
 	$(PY) bam_pipeline.sites.massing_southline
 	$(PY) bam_pipeline.sites.lines_eastridge_bart_regional_connector

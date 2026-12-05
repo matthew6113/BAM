@@ -1,0 +1,128 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "guadalupe-quarry-innovation-center",
+  "source": "County of San Mateo parcels (data.smcgov.org nr6j-72z7): APNs 005-270-070, -080, -090 and -110, the quarry property, four of the seven parcels on the CEQAnet record of the City of Brisbane's revised Notice of Preparation for the Quarry Innovation Center Project (Aug 5, 2026; SCH 2022060358)",
+  "sourceLabel": "San Mateo County parcels",
+  "sourceUrl": "https://data.smcgov.org/d/nr6j-72z7",
+  "query": "https://data.smcgov.org/resource/nr6j-72z7.json?%24where=apn+in+%28%27005270110%27%2C+%27005270090%27%2C+%27005270080%27%2C+%27005270070%27%2C+%27005270100%27%2C+%27005260480%27%2C+%27005260470%27%29&%24limit=5000",
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2022060358/5",
+   "https://ceqanet.lci.ca.gov/2022060358/5/Attachment/WghDjT",
+   "https://data.smcgov.org/d/nr6j-72z7"
+  ],
+  "documentSha256": "30404f400cf6b7116adfe4e39ed56476b2b33a83694fe35b2cb47dc305a7cbc9",
+  "accuracy": "approximate",
+  "accuracyNote": "The four parcels of the quarry property, as the County of San Mateo maps them: 144.3 acres as drawn. The notice gives the project site as approximately 153 acres (154 on the CEQAnet record): the quarry property, which it puts at approximately 146 acres, and portions of Quarry Road. The Quarry Road portions, the proposed secondary access route to South Hill Drive and the off-site transmission tower in the notice's Figure 2 are not drawn; the other three parcels on the record (005-270-100, 005-260-480, 005-260-470) are left out because the project takes only strips of them (all seven come to 181.6 acres). Most of the site stays open: the notice says 82 acres would be preserved as open space, and the building, garage and substation sit on the quarry floor.",
+  "license": "Public Domain (County of San Mateo)",
+  "features_used": 4,
+  "parcelAcres": {
+   "005260470": 9.79,
+   "005260480": 19.47,
+   "005270070": 5.7,
+   "005270080": 2.23,
+   "005270090": 1.04,
+   "005270100": 7.92,
+   "005270110": 135.36
+  },
+  "parts": [
+   144.34
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4273207,
+       37.6821803
+      ],
+      [
+       -122.4242147,
+       37.6857193
+      ],
+      [
+       -122.419698,
+       37.6890281
+      ],
+      [
+       -122.4194958,
+       37.688682
+      ],
+      [
+       -122.4193772,
+       37.6885505
+      ],
+      [
+       -122.4192358,
+       37.6884337
+      ],
+      [
+       -122.4190742,
+       37.6883342
+      ],
+      [
+       -122.4184577,
+       37.6880499
+      ],
+      [
+       -122.4181583,
+       37.6878827
+      ],
+      [
+       -122.4178811,
+       37.687693
+      ],
+      [
+       -122.4173816,
+       37.6872819
+      ],
+      [
+       -122.4188371,
+       37.6866499
+      ],
+      [
+       -122.4164397,
+       37.6833925
+      ],
+      [
+       -122.4203437,
+       37.6804926
+      ],
+      [
+       -122.4204734,
+       37.6802371
+      ],
+      [
+       -122.420778,
+       37.6790276
+      ],
+      [
+       -122.4221288,
+       37.6790071
+      ],
+      [
+       -122.4241985,
+       37.6796613
+      ],
+      [
+       -122.427036,
+       37.6811684
+      ],
+      [
+       -122.4273207,
+       37.6821803
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

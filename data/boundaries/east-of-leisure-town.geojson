@@ -1,0 +1,408 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "east-of-leisure-town",
+  "source": "traced: City of Vacaville, Notice of Preparation, Environmental Impact Report, East of Leisure Town Specific Plan Project (Nov 21, 2025; CEQAnet SCH 2025110955), Figure 1 (PDF p. 3)",
+  "sourceLabel": "Notice of Preparation, Figure 1 (Nov 2025)",
+  "sourceUrl": "https://ceqanet.lci.ca.gov/2025110955/Attachment/eOCgoO",
+  "documents": [
+   "https://ceqanet.lci.ca.gov/2025110955",
+   "https://ceqanet.lci.ca.gov/2025110955/Attachment/eOCgoO"
+  ],
+  "documentSha256": "2aa7fc1b7a00c7e50d4fd3280d778cd8d667c37ebdfce53a8313f2155c300c86",
+  "accuracy": "approximate",
+  "accuracyNote": "Approximate boundary: the Project Site and Non-Participating Properties traced from the Notice of Preparation's Figure 1, a small scanned location map (about 4.2 m per pixel), placed on OpenStreetMap main-road centrelines (trimmed RMS 5.5 m, median 6.6 m). 604 acres as drawn, in two blocks (467 acres north of Hawkins Road and 137 south of Fry Road); the notice says approximately 601 acres, of which the developers' three properties are about 508 and the non-participating parcels about 93. The figure draws the sphere-of-influence and city-limit lines, 30 to 70 m wide at this scale, along the site's edges; the outline runs down the middle of them, so it is good to a few tens of metres.",
+  "license": "Traced facts from a public City of Vacaville CEQA notice (the PDF is not redistributed). Georeference: OpenStreetMap contributors (ODbL 1.0), via Overture Maps.",
+  "areas": {
+   "blocks": [
+    467.0,
+    136.8
+   ],
+   "fills_before_growing_to_the_lines": {
+    "participating (grey fill)": 428.4,
+    "non-participating (hatched)": 69.1
+   }
+  },
+  "officialAcres": {
+   "site": 601,
+   "Rayson's-Chen": 127.3,
+   "Donaldson-Ramos": 247.8,
+   "A&P Children Investments": 133.1,
+   "Non-participating parcels": 93
+  },
+  "georeference": {
+   "method": "trimmed ICP",
+   "scale_m_per_unit": 4.22325,
+   "rotation_deg": 0.614,
+   "rms_m": 5.47,
+   "controls": [
+    {
+     "label": "base-map main-road lines vs OpenStreetMap: trimmed RMS over the closest 70% of 31113 points",
+     "residual_m": 5.47
+    }
+   ],
+   "points": 31113,
+   "inlier_share": 0.7,
+   "median_m": 6.56,
+   "p90_m": 23.93,
+   "start": {
+    "m_per_px": 4.3,
+    "anchor": "Leisure Town Road at Elmira Road"
+   }
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -121.9247709,
+        38.3354832
+       ],
+       [
+        -121.9231765,
+        38.335444
+       ],
+       [
+        -121.9230317,
+        38.3352536
+       ],
+       [
+        -121.9230324,
+        38.3347208
+       ],
+       [
+        -121.9231774,
+        38.3346829
+       ],
+       [
+        -121.9231775,
+        38.3345687
+       ],
+       [
+        -121.9232742,
+        38.3345307
+       ],
+       [
+        -121.9233227,
+        38.3343785
+       ],
+       [
+        -121.9237096,
+        38.3340363
+       ],
+       [
+        -121.9237581,
+        38.3338841
+       ],
+       [
+        -121.9239999,
+        38.333694
+       ],
+       [
+        -121.924,
+        38.3336179
+       ],
+       [
+        -121.9245799,
+        38.3335422
+       ],
+       [
+        -121.9245804,
+        38.3331616
+       ],
+       [
+        -121.9247256,
+        38.3329334
+       ],
+       [
+        -121.9248706,
+        38.3328954
+       ],
+       [
+        -121.9248707,
+        38.3327812
+       ],
+       [
+        -121.9250157,
+        38.3327813
+       ],
+       [
+        -121.9251124,
+        38.3327053
+       ],
+       [
+        -121.9251127,
+        38.3324389
+       ],
+       [
+        -121.9260791,
+        38.3323635
+       ],
+       [
+        -121.9260803,
+        38.331374
+       ],
+       [
+        -121.9261769,
+        38.331336
+       ],
+       [
+        -121.9262254,
+        38.3311838
+       ],
+       [
+        -121.9264187,
+        38.331184
+       ],
+       [
+        -121.9265154,
+        38.3311079
+       ],
+       [
+        -121.9265159,
+        38.3306893
+       ],
+       [
+        -121.9267094,
+        38.3304991
+       ],
+       [
+        -121.9279172,
+        38.3305
+       ],
+       [
+        -121.9279658,
+        38.3302717
+       ],
+       [
+        -121.9296568,
+        38.3302729
+       ],
+       [
+        -121.9297535,
+        38.3301968
+       ],
+       [
+        -121.9336187,
+        38.3301994
+       ],
+       [
+        -121.9336179,
+        38.3309225
+       ],
+       [
+        -121.9337144,
+        38.3310367
+       ],
+       [
+        -121.9337095,
+        38.3357178
+       ],
+       [
+        -121.9335645,
+        38.3357938
+       ],
+       [
+        -121.9335152,
+        38.3366691
+       ],
+       [
+        -121.9333702,
+        38.3367451
+       ],
+       [
+        -121.9323555,
+        38.3367445
+       ],
+       [
+        -121.932259,
+        38.3366302
+       ],
+       [
+        -121.9280552,
+        38.3366273
+       ],
+       [
+        -121.9279099,
+        38.3369317
+       ],
+       [
+        -121.9247692,
+        38.3369294
+       ],
+       [
+        -121.9247709,
+        38.3354832
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -121.9203752,
+        38.3731947
+       ],
+       [
+        -121.9200851,
+        38.3731945
+       ],
+       [
+        -121.9200446,
+        38.3669531
+       ],
+       [
+        -121.9198513,
+        38.3669148
+       ],
+       [
+        -121.9198032,
+        38.3667626
+       ],
+       [
+        -121.9198616,
+        38.3587326
+       ],
+       [
+        -121.9205383,
+        38.3587331
+       ],
+       [
+        -121.9205865,
+        38.3588853
+       ],
+       [
+        -121.9269665,
+        38.3588901
+       ],
+       [
+        -121.9270149,
+        38.358814
+       ],
+       [
+        -121.9283199,
+        38.358815
+       ],
+       [
+        -121.9284167,
+        38.3587009
+       ],
+       [
+        -121.930785,
+        38.3587025
+       ],
+       [
+        -121.9308335,
+        38.3586264
+       ],
+       [
+        -121.9320418,
+        38.3586272
+       ],
+       [
+        -121.9321384,
+        38.3587034
+       ],
+       [
+        -121.9335884,
+        38.3587044
+       ],
+       [
+        -121.9335874,
+        38.3595797
+       ],
+       [
+        -121.9333941,
+        38.3595796
+       ],
+       [
+        -121.9332489,
+        38.3597317
+       ],
+       [
+        -121.9332453,
+        38.3631188
+       ],
+       [
+        -121.9332903,
+        38.3662395
+       ],
+       [
+        -121.9333869,
+        38.3662777
+       ],
+       [
+        -121.9333863,
+        38.3668105
+       ],
+       [
+        -121.933483,
+        38.3668486
+       ],
+       [
+        -121.9334808,
+        38.3689037
+       ],
+       [
+        -121.9336741,
+        38.3689799
+       ],
+       [
+        -121.933671,
+        38.3718723
+       ],
+       [
+        -121.9335742,
+        38.3719483
+       ],
+       [
+        -121.933573,
+        38.3730139
+       ],
+       [
+        -121.9328962,
+        38.3730135
+       ],
+       [
+        -121.9328478,
+        38.3731276
+       ],
+       [
+        -121.9304306,
+        38.373126
+       ],
+       [
+        -121.9302372,
+        38.3732019
+       ],
+       [
+        -121.9283518,
+        38.3732006
+       ],
+       [
+        -121.9278682,
+        38.3733144
+       ],
+       [
+        -121.9204234,
+        38.3733089
+       ],
+       [
+        -121.9203752,
+        38.3731947
+       ]
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
