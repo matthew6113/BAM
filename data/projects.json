@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Bay Area megaprojects: researched project list",
     "preparedBy": "Claude (claude.ai chat) for Matthew Huguet",
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2026-12-09",
     "notes": [
       "Every figure here came from the listed sources as of the lastVerified date. Items in each project's 'verify' list are known gaps; do not fill them by guessing.",
       "approxCenter values are rough [lon, lat] points for placing a marker only. Real site boundaries must come from official plan documents or parcel data, saved per project with their source.",
@@ -12248,6 +12248,105 @@
         "any affordable-housing commitment (none stated in the notice)"
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "82-88-first-street",
+      "name": "82–88 First Street",
+      "aliases": [
+        "82-84 First Street",
+        "88 First Street",
+        "510 Mission Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.398,
+        37.7898
+      ],
+      "acres": 0.17,
+      "acresNote": "Lots 3708/008 and 009 together, 3,948 and 3,300 sq ft in the assessor's 2025 roll (7,248 sq ft, about 0.17 acres). No official record yet names the site's lots, so they are assumed, not confirmed; the press account also names 512 Mission Street, which is lot 010, a 1,392-sq-ft vacant lot.",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "No program is on the public record yet. The Planning Department's records hold no application for lots 3708/008, 009 or 010 (DataSF, current through Dec 8, 2026; the city's Accela portal, searched Dec 9). On the lots now, per the assessor's 2025 roll: a three-story commercial building of 11,072 sq ft built in 1908 at 82-84 First Street (lot 008, which wraps around the corner lot to Mission Street and also carries 510 Mission Street; Planning's 2014 record counts two buildings on it with 5,925 sq ft of retail and 5,130 sq ft of office), and a six-story, 19,800-sq-ft office building built in 1907 at 88 First Street (lot 009), on the corner of First and Mission, which the Planning Department has called a historic resource (2015-014949PRV)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "Not yet in the official record. A residential tower for the corner was reported in the press on Dec 9, 2026, with a preliminary application to be filed that day; neither the Planning Department's records on DataSF (current through Dec 8) nor its Accela portal (searched Dec 9) show it yet. Held off the map until the filing can be read.",
+      "timeline": [
+        {
+          "date": "2014-08-12",
+          "event": "A 24-story, 255-ft residential building of 42 homes on lot 3708/008, wrapping around the historic corner building at 88 First Street, is brought to the Planning Department for review (2014.1227U); project review meetings follow in 2015 (2015-001485PRV, 2015-006056PRV)."
+        },
+        {
+          "date": "2026-10-11",
+          "event": "An application to modify the approved Oceanwide Center project next door (2026-008984PRJ) says 88 First Street is no longer within that project's scope."
+        }
+      ],
+      "nextMilestone": "The preliminary application appearing in the Planning Department's records.",
+      "summary": "The corner of First and Mission streets in the Financial District, beside the stalled Oceanwide Center site, where a three-story commercial building at 82-84 First Street and a six-story 1907 office building at 88 First Street, which the Planning Department has called a historic resource, now stand. A residential tower for the site was reported in December 2026; no application appears in the Planning Department's published records yet, so nothing about it is shown.",
+      "massingNotes": "Not mapped: no boundary file, so the project stays off the map. When the filing is confirmed, the site would be DataSF parcels (acdm-wktn, ODC-PDDL) for the lots the application names, probably block 3708 lots 008 and 009 (about 0.17 acres); add it to pipeline/bam_pipeline/sites/boundary_sf_scan_sites.py. Lot 009 (and lot 010, if named) is inside Oceanwide Center's drawn boundary, the 2016 approval's lots; the October 2026 modification would drop 88 First Street from that project but isn't approved, so settle the overlap when mapping. No massing: no plans read.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sf.gov/resource/acdm-wktn.json?blklot=3708008",
+        "https://data.sf.gov/resource/acdm-wktn.json?blklot=3708009",
+        "https://data.sf.gov/resource/acdm-wktn.json?blklot=3708010",
+        "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=3708008&closed_roll_year=2025",
+        "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=3708009&closed_roll_year=2025",
+        "https://data.sf.gov/resource/wv5m-vpq2.json?parcel_number=3708010&closed_roll_year=2025",
+        "https://data.sf.gov/resource/y673-d69b.json?record_id=2014.1227U",
+        "https://data.sf.gov/resource/y673-d69b.json?record_id=2015-001485PRV",
+        "https://data.sf.gov/resource/y673-d69b.json?record_id=2015-006056PRV",
+        "https://data.sf.gov/resource/y673-d69b.json?record_id=2015-014949PRV",
+        "https://data.sf.gov/resource/qvu5-m3a2.json?record_id=2026-008984PRJ",
+        "https://data.sf.gov/resource/qvu5-m3a2.json?block=3708&lot=008",
+        "https://data.sf.gov/resource/qvu5-m3a2.json?block=3708&lot=009"
+      ],
+      "verify": [
+        "the preliminary application: record number, filing date, applicant and approval pathway (reported as filed Dec 9, 2026 under SB 330 and the state Density Bonus Law; not on DataSF, current through Dec 8, or in the Accela portal when searched Dec 9)",
+        "which lots the site takes in: the press names 82-84 First, 88 First and 512 Mission streets on two parcels; Planning's records put 82-84 First and 510 Mission on lot 008 and 88 First on lot 009, while 512 Mission is lot 010, a vacant lot that Planning's portal still lists under the Oceanwide Center modification (2026-008984)",
+        "the height, story count, home count and mix, affordable share, floor area and parking, all press-only so far",
+        "demolition of 88 First Street, which the Planning Department has called a historic resource (2015-014949PRV), and the review that would need",
+        "the developer and the owner of the lots (the assessor's roll on DataSF names no owner)",
+        "the Chronicle article's web address, which wasn't given and wasn't yet findable by web search on Dec 9, 2026"
+      ],
+      "lastVerified": "2026-12-09",
+      "reported": {
+        "note": "From the San Francisco Chronicle article “Exclusive: 45-story apartment tower proposed for major downtown S.F. corner” (Laura Waxmann, Dec 9, 2026), which Matthew pasted into the session in full on Dec 9; it cites the application, which the Chronicle viewed. Its web address wasn't given and a web search didn't find it yet, so `sources` is empty until it can be added. Not confirmed by an official source (Matthew, 2026-10-02: official sources only). Held out of the map until city records confirm each one.",
+        "aliases": [
+          "First at Mission"
+        ],
+        "developer": "Winhall Investment Company, a Nashville private investment fund (its first San Francisco development)",
+        "program": {
+          "homes": 181,
+          "affordableHomes": 9,
+          "affordablePct": 5,
+          "notes": "A 449-ft, 45-story tower with about 280,000 sq ft of residential space: 100 one-bedroom, 62 two-bedroom and 19 three-bedroom rental apartments. Nine (about 5%) affordable to households earning 50% of area median income; the city's affordable housing fee paid for any further inclusionary requirement. No parking. All three existing buildings demolished. Architect: Solomon Cordwell Buenz."
+        },
+        "stageNote": "A preliminary application under SB 330, using the state Density Bonus Law to exceed local height and density limits, to be filed Dec 9, 2026; the city must still decide whether the project meets those laws' requirements. No financing or schedule announced.",
+        "timeline": [
+          {
+            "date": "2023",
+            "event": "Winhall acquires its two properties out of foreclosure; the parcels had been assembled for the early Oceanwide Center concept."
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Winhall plans to file a preliminary SB 330 application for First at Mission, a 45-story tower of 181 rental apartments."
+          }
+        ],
+        "sources": []
+      }
     }
   ]
 }

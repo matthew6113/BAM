@@ -3,6 +3,12 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-09 (82–88 First Street added, unmapped)
+
+Matthew pasted the full text of a Chronicle article (“Exclusive: 45-story apartment tower proposed for major downtown S.F. corner”, Dec 9, 2026) on a 45-story, 181-apartment tower called First at Mission, to be filed that day as a preliminary SB 330 application, and asked for it on the map. No official record of it exists yet: the Planning Department's records on DataSF (current through Dec 8) and its Accela portal (searched by parcel and project name on Dec 9) hold no application for lots 3708/008, 009 or 010, and DBI's permits show none. As with 300 Lake Street, it is added unmapped. `_meta.lastVerified` moves to 2026-12-09 for this record only; no other project was re-checked.
+
+- **82-88-first-street** (new, buildings, not mapped): proposed. Named for its addresses, not the developer's name, which is close to the Oceanwide site's official “First and Mission Project”. Official facts only: lots 3708/008 (82-84 First and 510 Mission, a three-story 1908 commercial building; Planning counts two buildings on the lot) and 009 (88 First, a six-story 1907 office building on the corner that Planning has called a historic resource), about 0.17 acres (DataSF parcels, assessor's 2025 roll, Planning records 2014.1227U, 2015-001485PRV, 2015-006056PRV, 2015-014949PRV); a 2014–15 review of a 24-story, 42-home tower on lot 008; and the Oct 2026 Oceanwide modification (2026-008984PRJ) dropping 88 First Street from that project. The article's facts (developer Winhall Investment Company, 449 ft and 45 stories, 181 homes with 9 affordable at 50% AMI, about 280,000 sq ft, no parking, SB 330 and the Density Bonus Law, architect SCB) are in `reported`, with no source address yet: the article's web address wasn't given and wasn't findable. The site's lots are in `verify`: the article names 512 Mission Street, which is lot 010, a vacant lot still listed under the Oceanwide modification, while lot 008 carries 510 Mission. No boundary file.
+
 ## 2026-12-05 (what changed since the Nov 23 update)
 
 A pass over all 105 projects for anything new since their last check, starting with hearings and deadlines that had
