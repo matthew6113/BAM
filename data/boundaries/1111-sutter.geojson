@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "1111-sutter",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 0692030",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%270692030%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot created on May 7, 2025 by merging lots 001 and 019 of block 0692, the two the approvals name; the parcel map addresses it as 1111 Sutter Street. The environmental record gives an approximately 29,700-sq-ft site. 0.7 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4194159,
+       37.7877499
+      ],
+      [
+       -122.4185584,
+       37.7878588
+      ],
+      [
+       -122.4184898,
+       37.7875201
+      ],
+      [
+       -122.4193477,
+       37.7874128
+      ],
+      [
+       -122.4194159,
+       37.7877499
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

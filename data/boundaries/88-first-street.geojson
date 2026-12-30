@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "88-first-street",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3708008, 3708009, 3708010",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273708008%27%2C+%273708009%27%2C+%273708010%27%29&%24limit=5000",
+  "accuracy": "approximate",
+  "accuracyNote": "The preliminary application (2026-010654PPS) names lot 3708/008 and three buildings: 82-84 First Street, 88 First Street and 510 Mission Street. The parcel map puts the first two on lots 008 and 009; lot 010, which it addresses as 512 Mission Street, is taken as the third. Lots 009 and 010 are also inside the approved Oceanwide Center site, so the two outlines overlap. 0.2 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3982267,
+       37.7897138
+      ],
+      [
+       -122.3979619,
+       37.7899231
+      ],
+      [
+       -122.3977652,
+       37.7897685
+      ],
+      [
+       -122.39803,
+       37.7895592
+      ],
+      [
+       -122.3982267,
+       37.7897138
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

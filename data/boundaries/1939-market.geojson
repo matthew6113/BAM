@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "1939-market",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3501015",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273501015%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot created on Mar 24, 2025 by merging lots 006 and 007 of block 3501, the two the project record names (2022-009171PRJ). 0.3 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4257757,
+       37.7697732
+      ],
+      [
+       -122.4253483,
+       37.7701109
+      ],
+      [
+       -122.4251359,
+       37.7699418
+      ],
+      [
+       -122.4251235,
+       37.7698123
+      ],
+      [
+       -122.4257757,
+       37.7697732
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

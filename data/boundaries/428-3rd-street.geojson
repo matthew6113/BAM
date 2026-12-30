@@ -1,0 +1,58 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "428-3rd-street",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3762003",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273762003%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot the preliminary applications name (2026-010459PPS and 2026-010461PPS, block 3762 lot 003). No site area is given in the records read. 0.2 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3975714,
+       37.7819287
+      ],
+      [
+       -122.3973813,
+       37.7820783
+      ],
+      [
+       -122.3972927,
+       37.7820128
+      ],
+      [
+       -122.3970992,
+       37.7821649
+      ],
+      [
+       -122.396988,
+       37.7820763
+      ],
+      [
+       -122.3973748,
+       37.781772
+      ],
+      [
+       -122.3975714,
+       37.7819287
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

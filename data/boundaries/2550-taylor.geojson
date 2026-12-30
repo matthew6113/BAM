@@ -1,0 +1,58 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "2550-taylor",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 0030008, 0030009, 0030010, 0030011, 0030011A, 0030012, 0030013",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%270030008%27%2C+%270030009%27%2C+%270030010%27%2C+%270030011%27%2C+%270030011A%27%2C+%270030012%27%2C+%270030013%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lots the preliminary application names (2026-011016PPS): \"Assessor Block/Lots 0030/12, 11, 11A, 013, 008, 009, and 0010\", an \"approximately 1.5-acre site\". 1.5 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4152931,
+       37.8062643
+      ],
+      [
+       -122.4143547,
+       37.8063855
+      ],
+      [
+       -122.4142011,
+       37.8056398
+      ],
+      [
+       -122.4147997,
+       37.8055662
+      ],
+      [
+       -122.4148569,
+       37.8058358
+      ],
+      [
+       -122.4151953,
+       37.8057955
+      ],
+      [
+       -122.4152931,
+       37.8062643
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

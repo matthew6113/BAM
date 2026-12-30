@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "598-bryant",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3762032, 3762121",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273762032%27%2C+%273762121%27%29&%24limit=5000",
+  "accuracy": "approximate",
+  "accuracyNote": "The two lots the project's records name: 3762/032 (2018-014043PRJ and its environmental record) and 3762/121 (2018-014043ENX, CUA and PRV). No record read lists the whole site or its area. 0.4 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3984555,
+       37.7800257
+      ],
+      [
+       -122.3981733,
+       37.7802484
+      ],
+      [
+       -122.3977894,
+       37.7799425
+      ],
+      [
+       -122.398072,
+       37.7797201
+      ],
+      [
+       -122.3984555,
+       37.7800257
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

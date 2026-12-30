@@ -1,0 +1,58 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "180-hawthorne",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3750009",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273750009%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "\"The Site is one parcel (Block 3750 / Lot 009) with a parcel area of 11,090 SF\" (2017-004921PRJ). 0.2 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3970166,
+       37.7835043
+      ],
+      [
+       -122.3967476,
+       37.783716
+      ],
+      [
+       -122.3964266,
+       37.783462
+      ],
+      [
+       -122.396585,
+       37.7833373
+      ],
+      [
+       -122.3967808,
+       37.783492
+      ],
+      [
+       -122.3968941,
+       37.7834074
+      ],
+      [
+       -122.3970166,
+       37.7835043
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "321-florida",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3965022",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273965022%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot the project record and the Planning Commission's Feb 25, 2021 minutes name (block 3965 lot 022). 0.5 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4112795,
+       37.7651735
+      ],
+      [
+       -122.4109345,
+       37.7651944
+      ],
+      [
+       -122.4108826,
+       37.7646467
+      ],
+      [
+       -122.4112275,
+       37.7646258
+      ],
+      [
+       -122.4112795,
+       37.7651735
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

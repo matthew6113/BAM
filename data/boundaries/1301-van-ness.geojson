@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "1301-van-ness",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 0671002",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%270671002%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot the project record names (2026-009027PRJ, block 0671 lot 002). No site area is given in the records read. 0.5 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4226277,
+       37.7878671
+      ],
+      [
+       -122.4220564,
+       37.7879396
+      ],
+      [
+       -122.4219905,
+       37.7876142
+      ],
+      [
+       -122.4225618,
+       37.7875417
+      ],
+      [
+       -122.4226277,
+       37.7878671
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "85-west-portal",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 2979A012A, 2979A019, 2979A024A",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%272979A012A%27%2C+%272979A019%27%2C+%272979A024A%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lots the preliminary applications name (2026-007785PPS and 2026-007786PPS): \"three adjoining lots (Block 2979a, Lots 24a, 12a and 019)\". 0.6 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4666534,
+       37.7398336
+      ],
+      [
+       -122.466471,
+       37.739982
+      ],
+      [
+       -122.4663311,
+       37.739886
+      ],
+      [
+       -122.4662651,
+       37.7399375
+      ],
+      [
+       -122.4664025,
+       37.7400412
+      ],
+      [
+       -122.4662892,
+       37.740144
+      ],
+      [
+       -122.4658834,
+       37.7398893
+      ],
+      [
+       -122.4659424,
+       37.7397974
+      ],
+      [
+       -122.4659726,
+       37.7398351
+      ],
+      [
+       -122.4661778,
+       37.7397135
+      ],
+      [
+       -122.466126,
+       37.7396734
+      ],
+      [
+       -122.4663429,
+       37.7394715
+      ],
+      [
+       -122.46659,
+       37.739625
+      ],
+      [
+       -122.4664938,
+       37.7397162
+      ],
+      [
+       -122.4666534,
+       37.7398336
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

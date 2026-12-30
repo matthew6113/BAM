@@ -1,0 +1,62 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "2670-geary",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 1071003",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%271071003%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot the project record names (2014-002181PRJ, block 1071 lot 003). The Planning Commission's Sept 7, 2017 packet gives a lot area of 12,730 sq ft. 0.3 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4476279,
+       37.7830245
+      ],
+      [
+       -122.4473008,
+       37.7830661
+      ],
+      [
+       -122.4472828,
+       37.7829356
+      ],
+      [
+       -122.4472887,
+       37.7828165
+      ],
+      [
+       -122.447329,
+       37.7826713
+      ],
+      [
+       -122.4473552,
+       37.7826415
+      ],
+      [
+       -122.4475461,
+       37.7826142
+      ],
+      [
+       -122.4476279,
+       37.7830245
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

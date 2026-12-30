@@ -1,0 +1,58 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "360-5th-street",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3753005, 3753006A, 3753007, 3753057, 3753058, 3753059, 3753100, 3753101, 3753147",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273753005%27%2C+%273753006A%27%2C+%273753007%27%2C+%273753057%27%2C+%273753058%27%2C+%273753059%27%2C+%273753100%27%2C+%273753101%27%2C+%273753147%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lots the Planning Commission's Dec 3, 2026 approval names: \"Block 3753, Lots 005-007, 057-059, 100-101, and 147\". Lot 006 is 006A in the parcel map and in the packet's environmental record; the packet gives a total lot area of 25,125 sq ft. 0.6 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.4033244,
+       37.7793733
+      ],
+      [
+       -122.4028965,
+       37.7797099
+      ],
+      [
+       -122.4025214,
+       37.7794111
+      ],
+      [
+       -122.4028883,
+       37.7791222
+      ],
+      [
+       -122.4030785,
+       37.7792741
+      ],
+      [
+       -122.403143,
+       37.7792284
+      ],
+      [
+       -122.4033244,
+       37.7793733
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

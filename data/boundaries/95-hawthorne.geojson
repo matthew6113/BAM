@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "project": "95-hawthorne",
+  "source": "DataSF Parcels \u2013 Active and Retired, lots 3735012",
+  "sourceLabel": "DataSF parcels",
+  "sourceUrl": "https://data.sf.gov/d/acdm-wktn",
+  "query": "https://data.sf.gov/resource/acdm-wktn.geojson?%24where=blklot+in+%28%273735012%27%29&%24limit=5000",
+  "accuracy": "official",
+  "accuracyNote": "The lot the project record names (2026-010924PRJ, block 3735 lot 012). No site area is given in the records read. 0.4 acres as drawn.",
+  "license": "ODC Public Domain Dedication and License (DataSF)",
+  "features_used": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "site",
+    "name": "Project site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.3982199,
+       37.7850866
+      ],
+      [
+       -122.3979441,
+       37.7853046
+      ],
+      [
+       -122.3975765,
+       37.7850138
+      ],
+      [
+       -122.3978524,
+       37.7847958
+      ],
+      [
+       -122.3982199,
+       37.7850866
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
