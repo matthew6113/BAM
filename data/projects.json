@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Bay Area megaprojects: researched project list",
     "preparedBy": "Claude (claude.ai chat) for Matthew Huguet",
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2026-12-30",
     "notes": [
       "Every figure here came from the listed sources as of the lastVerified date. Items in each project's 'verify' list are known gaps; do not fill them by guessing.",
       "approxCenter values are rough [lon, lat] points for placing a marker only. Real site boundaries must come from official plan documents or parcel data, saved per project with their source.",
@@ -6286,7 +6286,7 @@
       ],
       "nextMilestone": "Planning review of the modification application filed Oct 11, 2026 (2026-008984PRJ), including a new downtown project authorization and office allocation; no hearing date published.",
       "summary": "Two towers approved in 2016 at First and Mission streets: an 850-ft office and residential tower on First Street (910 ft to its top) and a 605-ft hotel and residential tower on Mission Street, with 265 homes, a 169-room hotel and about 1.08 million sq ft of office. Demolition, excavation and foundation work ran from 2017, but neither tower rose above ground.",
-      "massingNotes": "Added at Matthew's request (2026-10-12); a single-site project below the usual 1,000-home bar. Boundary: DataSF parcels (acdm-wktn), block 3708 lots 003, 006, 007, 009, 010, 011, 012 and 055 named in Motion 19635, plus lots 176 and 177, the vacated parts of Jessie Street and Elim Alley; about 1.36 acres as drawn, matching the CPE checklist. Massing (pipeline/bam_pipeline/sites/massing_oceanwide_center.py): the two towers' footprints traced from the CPE checklist's Figure 2 (level 1) and Figure 3 (typical office floor), registered to the parcels' corners (RMS 0.3 m), extruded to the roof heights in Motion 19635 (850 and 605 ft). Illustrative, drawn as paused.",
+      "massingNotes": "Added at Matthew's request (2026-10-12); a single-site project below the usual 1,000-home bar. Boundary: DataSF parcels (acdm-wktn), block 3708 lots 003, 006, 007, 009, 010, 011, 012 and 055 named in Motion 19635, plus lots 176 and 177, the vacated parts of Jessie Street and Elim Alley; about 1.36 acres as drawn, matching the CPE checklist. Massing (pipeline/bam_pipeline/sites/massing_oceanwide_center.py): the two towers' footprints traced from the CPE checklist's Figure 2 (level 1) and Figure 3 (typical office floor), registered to the parcels' corners (RMS 0.3 m), extruded to the roof heights in Motion 19635 (850 and 605 ft). Illustrative, drawn as paused. First at Mission (88-first-street), a separate proposal filed Dec 10, 2026, would take 88 First Street and its neighbors at the corner, so the two outlines overlap.",
       "officialLinks": [
         "https://sfgov.legistar.com/LegislationDetail.aspx?ID=2694215&GUID=FE35D8F3-4DA8-432E-A2A3-BD70AD9B1EA0",
         "https://sfmea.sfplanning.org/2006.1523E_Checklist.pdf"
@@ -12248,6 +12248,1073 @@
         "any affordable-housing commitment (none stated in the notice)"
       ],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "2550-taylor",
+      "name": "2550 Taylor Street",
+      "aliases": [
+        "Cost Plus site",
+        "2552 Taylor Street",
+        "2598 Taylor Street",
+        "455 North Point Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4147,
+        37.806
+      ],
+      "camera": {
+        "center": [
+          -122.4147,
+          37.806
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 1.5,
+      "acresNote": "The preliminary application gives an \"approximately 1.5-acre site\"; the seven lots it names come to 1.50 acres in DataSF's parcel map.",
+      "program": {
+        "homes": 344,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "An eight-story building with 344 homes, ground-floor retail and parking, after demolishing two commercial buildings and a surface lot. The sponsor intends to use the city's Housing Choice-San Francisco program, including its 85-ft height limit and the option of paying the inclusionary housing fee, and anticipates exemptions from the dwelling unit exposure and open space requirements (2026-011016PPS)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "A preliminary filing only. A preliminary application to fix the planning standards that apply as of Dec 18, 2026 (Government Code section 65941.1) was opened on Dec 22, 2026 and is recorded as accepted. It says it \"is not a development application\".",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "A preliminary application for 344 homes is opened with the Planning Department, fixing the applicable standards as of Dec 18, 2026 (2026-011016PPS)."
+        }
+      ],
+      "nextMilestone": "A development application to the Planning Department; no date published.",
+      "summary": "A proposal for an eight-story building with 344 homes and ground-floor retail on seven lots at Taylor and North Point streets, near Fisherman's Wharf. It would replace two commercial buildings and a surface lot on about 1.5 acres. Only a preliminary application has been filed, in December 2026.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 0030, the seven lots the preliminary application names; 1.50 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the record read carries no plans.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-011016PPS",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the developer and property owner: the record names only the applicant, the law firm Reuben, Junius & Rose, LLP",
+        "the plans, the building's height in feet and the amount of retail and parking",
+        "how many homes would be affordable, or whether the project would pay the fee instead"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "site": "The site of the original Cost Plus store.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "1301-van-ness",
+      "name": "1301 Van Ness Avenue",
+      "aliases": [
+        "BevMo site"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4223,
+        37.7877
+      ],
+      "camera": {
+        "center": [
+          -122.4223,
+          37.7877
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.46,
+      "acresNote": "No site area is given in the records read. The lot comes to about 20,050 sq ft (0.46 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 443,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 4525,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A residential high-rise about 360 ft tall, about 390 ft with its rooftop structures, with 443 homes (105 studios, 209 one-bedrooms, 84 two-bedrooms and 45 three-bedrooms), about 4,525 sq ft of street-level retail and 108 parking spaces, using the city's Housing Choice-SF program. The project record lists all 443 homes as market rate (2026-009027PRJ)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitlement",
+      "stageNote": "The application is under review. The project and a preliminary application fixing the planning standards as of Oct 9, 2026 were filed on Oct 13, 2026; the environmental and historic resource reviews were opened on Oct 28, 2026.",
+      "timeline": [
+        {
+          "date": "2026-10-13",
+          "event": "The project application and a preliminary application are filed with the Planning Department (2026-009027PRJ and PPS)."
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Environmental and historic resource reviews are opened (2026-009027ENV and HRR)."
+        }
+      ],
+      "nextMilestone": "Completion of the environmental and historic resource reviews; no date published.",
+      "summary": "A tower about 360 ft tall proposed for Van Ness Avenue at Fern Street, in place of a retail building, with 443 homes above about 4,500 sq ft of retail. The application was filed in October 2026 under the city's Housing Choice-SF program and is under review.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 0671 lot 002, the lot the project record names; about 0.46 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the records read give the height but carry no plans.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2026-009027PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-009027PPS",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-009027ENV",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-009027HRR",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-009027TDM",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the developer and property owner: the records name only the applicant, the law firm J. Abrams Law, P.C.",
+        "the plans and the number of stories",
+        "how the project meets the affordable housing requirement: the record lists no affordable homes on site"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "stories": "36 stories.",
+        "site": "The site is now a BevMo store.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "95-hawthorne",
+      "name": "95 Hawthorne Street",
+      "aliases": [],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.3979,
+        37.7851
+      ],
+      "camera": {
+        "center": [
+          -122.3979,
+          37.7851
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.39,
+      "acresNote": "No site area is given in the records read. The lot comes to about 16,860 sq ft (0.39 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 291,
+        "affordableHomes": 13,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A 30-story apartment building of about 330,880 gross sq ft replacing the existing office building: 291 homes (18 studios, 204 one-bedrooms and 69 two-bedrooms), 13 of them affordable, over a multi-level podium, with about 4,800 sq ft of terraces on the 7th and 29th floors, 109 parking spaces, four car share spaces and 148 Class 1 bicycle spaces. It uses the state density bonus for a 20% increase by providing 5% of the base homes at 50% of area median income (2026-010924PRJ)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "Just filed. The project application and a preliminary application fixing the planning standards as of Dec 18, 2026 were both opened on Dec 21, 2026 and are recorded as submitted. An October 2020 building permit application for an earlier, 42-story design with 412 homes is still listed as filed.",
+      "timeline": [
+        {
+          "date": "2020-10-01",
+          "event": "A building permit application is filed for an earlier design: a 42-story building about 444 ft tall with 412 homes (202010015608)."
+        },
+        {
+          "date": "2026-12-21",
+          "event": "The 30-story project is filed with the Planning Department, with a preliminary application (2026-010924PRJ and PPS)."
+        }
+      ],
+      "nextMilestone": "The Planning Department's acceptance of the application; no date published.",
+      "summary": "A proposal for a 30-story apartment building at Hawthorne Street near Folsom Street, with 291 homes, 13 of them affordable, in place of an office building. It was filed in December 2026 and would use the state density bonus. An earlier design from 2020 had 42 stories and 412 homes.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3735 lot 012, the lot the project record names; about 0.39 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the records read carry no plans and give no height in feet.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2026-010924PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-010924PPS",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202010015608",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the developer and property owner: the records name only the applicant, the law firm Reuben, Junius & Rose, LLP",
+        "the plans and the building's height in feet",
+        "whether the 2020 permit application and the approvals behind it will be withdrawn"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "address": "The Chronicle gives the address as 95 Howard Street. No filing for 95 Howard Street was found in the Planning records; this filing, made Dec 21, 2026, is taken to be the one meant.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "88-first-street",
+      "name": "First at Mission (88 First Street)",
+      "aliases": [
+        "First at Mission",
+        "88 1st Street",
+        "82-84 First Street",
+        "510 Mission Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.398,
+        37.7897
+      ],
+      "camera": {
+        "center": [
+          -122.398,
+          37.7897
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.2,
+      "acresNote": "No site area is given in the records read. The three lots taken as the site come to about 8,630 sq ft (0.20 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 181,
+        "affordableHomes": 9,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A residential building about 449 ft tall, not counting rooftop mechanical space, with 181 homes, after demolishing three buildings at 82-84 First Street, 88 First Street and 510 Mission Street. Nine homes would be affordable at 50% of area median income, 5% of the base homes, to qualify for the state density bonus; any further inclusionary requirement would be met by paying the affordable housing fee (2026-010654PPS)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "A preliminary filing only: a preliminary application under the Housing Crisis Act (SB 330) was submitted on Dec 10, 2026. 88 First Street is part of the approved Oceanwide Center project, which would keep its historic building; an October 2026 application to modify that project would take it out (2026-008984PRJ, not yet approved).",
+      "timeline": [
+        {
+          "date": "2026-10-11",
+          "event": "An application to modify the Oceanwide Center project next door would remove 88 First Street from it (2026-008984PRJ)."
+        },
+        {
+          "date": "2026-12-10",
+          "event": "A preliminary application for \"First at Mission\", 181 homes, is submitted to the Planning Department (2026-010654PPS)."
+        }
+      ],
+      "nextMilestone": "A development application to the Planning Department; no date published.",
+      "summary": "A proposal for a residential tower about 449 ft tall at the corner of First and Mission streets, with 181 homes, nine of them affordable. It would replace three buildings beside the stalled Oceanwide Center site. Only a preliminary application has been filed, in December 2026.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3708 lots 008, 009 and 010, matched to the three addresses the preliminary application gives; about 0.20 acres; approximate (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the record read gives the height but carries no plans. How it relates to nearby projects: Oceanwide Center (oceanwide-center) is next door, and its approved site includes lots 009 and 010, so the two outlines overlap.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-010654PPS",
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2026-008984PRJ",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the developer and property owner: the record names only the applicant, Dylan Rodolf of J. Abrams Law, P.C.",
+        "the site's exact lots: the record names lot 008 and three addresses, and the parcel map gives lot 010 the address 512 Mission Street, not 510",
+        "whether the Oceanwide Center modification that releases 88 First Street is approved",
+        "the plans and the number of stories"
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "428-3rd-street",
+      "name": "428 3rd Street",
+      "aliases": [
+        "428 Third Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.3973,
+        37.782
+      ],
+      "camera": {
+        "center": [
+          -122.3973,
+          37.782
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.23,
+      "acresNote": "No site area is given in the records read. The lot comes to about 9,890 sq ft (0.23 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": null,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A 21-story building replacing a one-story commercial building. Both preliminary applications describe \"a new 20-unit, 21-story building\" (2026-010459PPS and 2026-010461PPS). Twenty homes is few for a building that tall, so the count isn't shown as a key number until another record confirms it."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "Preliminary filings only. Two preliminary applications were submitted on Dec 3, 2026: one to fix the planning standards that apply as of Dec 1, 2026 (Government Code section 65941.1), and one as notice of intent to apply under the state's streamlined approval law (section 65913.4). Each says it \"is not a development application\".",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "Two preliminary applications for a 21-story building are submitted to the Planning Department (2026-010459PPS and 2026-010461PPS)."
+        }
+      ],
+      "nextMilestone": "A development application to the Planning Department; no date published.",
+      "summary": "A proposal for a 21-story residential building on 3rd Street near Harrison Street, in place of a one-story commercial building. Only preliminary filings have been made, in December 2026, signalling an application under the state's streamlined approval law.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3762 lot 003, the lot the preliminary applications name; about 0.23 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the records read carry no plans and give no height in feet.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-010459PPS",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-010461PPS",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the number of homes: both filings say 20, which looks low for 21 stories",
+        "the developer and property owner: the records name only the applicant, Eric Gonzalez of Stanton Architecture",
+        "the plans and the building's height in feet"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "address": "The Chronicle gives the address as 438 Third Street. No filing for that number was found; this one, made Dec 3, 2026, is taken to be the one meant.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "180-hawthorne",
+      "name": "180 Hawthorne Street",
+      "aliases": [
+        "650 Harrison Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.3967,
+        37.7835
+      ],
+      "camera": {
+        "center": [
+          -122.3967,
+          37.7835
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.25,
+      "acresNote": "The project record gives a parcel area of 11,090 sq ft (0.25 acres); the lot comes to about 10,720 sq ft in DataSF's parcel map.",
+      "program": {
+        "homes": 320,
+        "affordableHomes": 48,
+        "affordablePct": 15,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A rental building with 320 homes (46 studios, 176 one-bedrooms and 98 two-bedrooms), 48 of them affordable, and 40 parking spaces, replacing a two-story concrete building and using the state density bonus (2017-004921PRJ). A 2024 project review describes it as 40 stories over one parking level (2024-007392PRV)."
+      },
+      "developer": "Allrise Capital Inc (named on the project record); N17, LLC (named on the 2024 project review)",
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved on Oct 8, 2025; the Planning Department issued its approval letter and closed the record on Oct 15, 2025. No building permit application for the new building was found in DataSF's permit records on Dec 30, 2026.",
+      "timeline": [
+        {
+          "date": "2017-04-27",
+          "event": "The project is filed with the Planning Department (2017-004921PRJ)."
+        },
+        {
+          "date": "2024-08-14",
+          "event": "A project review is requested for a 40-story building with 320 homes (2024-007392PRV)."
+        },
+        {
+          "date": "2025-10-08",
+          "event": "The Planning Department approves the project: 320 homes."
+        }
+      ],
+      "nextMilestone": "A building permit application; none was on file on Dec 30, 2026.",
+      "summary": "An approved residential tower at Hawthorne and Harrison streets with 320 rental homes, 48 of them affordable, on a quarter-acre lot in the Central SoMa plan area. The Planning Department approved it in October 2025, using the state density bonus. Construction hasn't started.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3750 lot 009, the lot the project record names; about 0.25 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the approved plans weren't reachable.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2017-004921PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2024-007392PRV",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2017-004921ENX",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2017-004921ENV",
+        "https://data.sfgov.org/resource/6jgi-cpb4.json?case_no=2017-004921PRJ",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the approved building's height in feet and final story count (40 stories in the 2024 review)",
+        "which company leads the project: the records name Allrise Capital Inc and N17, LLC",
+        "the approval letter and plans, not read"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "timeline": "N17 hopes to break ground in late 2027 or early 2028.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "598-bryant",
+      "name": "598 Bryant Street",
+      "aliases": [
+        "181 Stillman Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.3981,
+        37.78
+      ],
+      "camera": {
+        "center": [
+          -122.3981,
+          37.78
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.41,
+      "acresNote": "No site area is given in the records read. The two lots the records name come to about 18,060 sq ft (0.41 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 395,
+        "affordableHomes": 47,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A 33-story, 337-ft rental building with 395 homes, 47 of them affordable, using the state density bonus, with an amenity floor and pool deck on the roof (2018-014043PRV, Aug 2025; the project record gives the home counts). The project record also lists 5,648 sq ft of production, distribution and repair space and 34 parking spaces. Its description, and the Planning Commission applications, still give the earlier design: 25 stories, about 259 ft and 353 homes."
+      },
+      "developer": "N17, LLC (named on the 2025 project review); Allrise Capital Inc (named on the project record)",
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitlement",
+      "stageNote": "Under review. The environmental review closed with clearance issued on June 18, 2026; the large project authorization is still under review and the conditional use application is on hold.",
+      "timeline": [
+        {
+          "date": "2018-10-15",
+          "event": "A preliminary project assessment is filed (2018-014043PPA)."
+        },
+        {
+          "date": "2019-04-15",
+          "event": "The project is filed: 353 homes in place of a gas station and an industrial building (2018-014043PRJ)."
+        },
+        {
+          "date": "2025-08-14",
+          "event": "A project review is requested for a revised design: 33 stories, 337 ft and 395 homes (2018-014043PRV)."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "Environmental clearance is issued (2018-014043ENV)."
+        }
+      ],
+      "nextMilestone": "A decision on the large project authorization; no date published.",
+      "summary": "A 33-story, 337-ft rental tower proposed for the gas station site on Bryant Street near 4th Street, with 395 homes, 47 of them affordable. First filed in 2019 at 25 stories, it was enlarged in 2025 and cleared environmental review in June 2026. The city hasn't approved it yet.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3762 lots 032 and 121, the lots the records name; about 0.41 acres; approximate, since no record read lists the whole site (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the records read give the height but carry no plans.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2018-014043PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-014043PRV",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-014043ENV",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-014043ENX",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-014043CUA",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-014043PPA",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the site's full lot list and area",
+        "whether the project still needs a Planning Commission hearing, given the conditional use application on hold",
+        "which company leads the project: the records name N17, LLC, Allrise Capital Inc and Bryant Investors, LLC"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "timeline": "N17 hopes to break ground in late 2027 or early 2028.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "1111-sutter",
+      "name": "1111 Sutter Street",
+      "aliases": [
+        "1101-1123 Sutter Street",
+        "1101 Sutter Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.419,
+        37.7876
+      ],
+      "camera": {
+        "center": [
+          -122.419,
+          37.7876
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.72,
+      "acresNote": "The environmental record gives an approximately 29,700-sq-ft site (0.68 acres); the merged lot comes to about 31,250 sq ft (0.72 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 303,
+        "affordableHomes": 101,
+        "affordablePct": 33,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 2732,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A new 22-story, 235-ft building at 1123 Sutter Street with 303 rental homes, 101 of them affordable, a ground-floor childcare center, 2,732 sq ft of commercial space, four shared roof decks, 28 parking spaces and two car share spaces. The parking garage at 1101 Sutter Street stays, renovated, with a new corner shop, and the two lots become one (2019-022850IKA). The building permits split the homes as 201 market rate and 102 affordable. As first approved in 2022: a 14-story, 152-ft building and the converted garage with 221 homes, 44 of them affordable."
+      },
+      "developer": "1101 Sutter Affordable, LP",
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "construction",
+      "stageNote": "Under construction. The sponsor's February 2026 filing with the Planning Department says construction began on Oct 10, 2025, and the city's pipeline lists the project as in construction. The two building permits were issued on June 26 and Oct 16, 2025, and permits for its fire sprinklers, exterior framing and window-washing equipment followed in 2026.",
+      "timeline": [
+        {
+          "date": "2019-12-12",
+          "event": "The project is filed with the Planning Department (2019-022850PRJ)."
+        },
+        {
+          "date": "2022-03-24",
+          "event": "The Planning Commission approves a 14-story building and the reuse of the garage, 221 homes in all."
+        },
+        {
+          "date": "2024-10-31",
+          "event": "The Planning Department approves the enlarged project: 22 stories and 303 homes."
+        },
+        {
+          "date": "2025-06-26",
+          "event": "The city issues the permit for the building's base, core and shell and its 102 affordable homes (202411215486)."
+        },
+        {
+          "date": "2025-10-10",
+          "event": "Construction begins, according to the sponsor's filing (2019-022850IKA)."
+        },
+        {
+          "date": "2025-10-16",
+          "event": "The permit for the 201 market-rate homes is issued (202411215452)."
+        }
+      ],
+      "nextMilestone": "Completion; no official date published.",
+      "summary": "A 22-story, 235-ft building going up on Sutter Street at Larkin Street, with 303 rental homes, about a third of them affordable, a childcare center and a shop. The historic garage next door at 1101 Sutter stays and is being renovated. First approved in 2022 at 14 stories, it was enlarged in 2024 and has been under construction since October 2025.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 0692 lot 030, created in 2025 from the two lots the approvals name; about 0.72 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the plans read are the 2022 approval's 14-story design, which the 2024 approval replaced.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2019-022850PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2019-022850IKA",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2019-022850ENV",
+        "https://data.sfgov.org/resource/6jgi-cpb4.json?case_no=2019-022850PRJ",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202411215486",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202411215452",
+        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/20220324_cal_min.pdf",
+        "https://citypln-m-extnl.sfgov.org/Commissions/CPC/3_24_2022/Commission%20Packet/2019-022850ENVCUA.pdf",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the number of affordable homes: 101 in the approval, 102 in the building permits",
+        "the plans approved on Oct 31, 2024",
+        "the expected completion date",
+        "the first construction document date, which DataSF's permit records don't show"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "developer": "Martin Building Company.",
+        "timeline": "Slated to open in 2027.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "321-florida",
+      "name": "321 Florida Street",
+      "aliases": [],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4111,
+        37.7649
+      ],
+      "camera": {
+        "center": [
+          -122.4111,
+          37.7649
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.46,
+      "acresNote": "No site area is given in the records read. The lot comes to about 19,990 sq ft (0.46 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 168,
+        "affordableHomes": 31,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 1336,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A nine-story, 92-ft building of 154,396 sq ft with 168 homes, 1,336 sq ft of retail and 47 parking spaces on a private parking lot, using the state density bonus, as the Planning Commission approved it in 2021. The project record lists 31 affordable homes. The building permit issued in November 2026 is also for nine stories and 168 homes."
+      },
+      "developer": "DM Development",
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved, with the building permit just issued. The Planning Commission approved the project on Feb 25, 2021, and the city issued the building permit on Nov 6, 2026. The shoring permit was still in plan check on Dec 22, 2026, and the permit records show no construction start.",
+      "timeline": [
+        {
+          "date": "2019-04-09",
+          "event": "The project is filed with the Planning Department (2018-016808PRJ)."
+        },
+        {
+          "date": "2021-02-25",
+          "event": "The Planning Commission approves the project: nine stories and 168 homes (Motion 20865)."
+        },
+        {
+          "date": "2026-11-06",
+          "event": "The city issues the building permit (202010287628)."
+        }
+      ],
+      "nextMilestone": "Excavation shoring: its permit was still in plan check in December 2026 (202111172596).",
+      "summary": "A nine-story apartment building approved for a parking lot on Florida Street between 16th and 17th streets in the Mission, with 168 homes, 31 of them affordable, and a small shop. Approved in 2021, it got its building permit in November 2026.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3965 lot 022, the lot the approvals name; about 0.46 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the approved plans weren't reachable.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2018-016808PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-016808ENX",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-016808ENX-02",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2018-016808MCM",
+        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/20210225_cal_min.pdf",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202010287628",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202111172596",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "whether construction has started: the building permit is issued, but the shoring permit isn't",
+        "the home count: 168 in the approval and the building permit",
+        "the plans approved in 2021"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "stage": "Broke ground in 2026.",
+        "homes": "152 homes.",
+        "investor": "Ascentris, a Denver private equity firm.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "360-5th-street",
+      "name": "360 5th Street",
+      "aliases": [
+        "360 Fifth Street",
+        "214 Clara Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4029,
+        37.7794
+      ],
+      "camera": {
+        "center": [
+          -122.4029,
+          37.7794
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.58,
+      "acresNote": "The Planning Commission's packet gives a total lot area of 25,125 sq ft (0.58 acres); the nine lots come to about the same in DataSF's parcel map.",
+      "program": {
+        "homes": 273,
+        "affordableHomes": 42,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 315,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A 21-story building about 250 ft tall with 273 rental homes, 42 of them affordable, 315 sq ft of retail, 9,545 sq ft of usable open space, 55 parking spaces and 144 bicycle spaces, using the state density bonus for a 100% increase. A vacant single-family house at 214 Clara Street would come down (Planning Commission packet, Dec 3, 2026). The building permit application gives 272 homes, and the project record 272 in its description and 260 in its unit count."
+      },
+      "developer": "360 Fifth Street LLC",
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved. The Planning Commission approved the project on Dec 3, 2026 (Motion 22001), and the record closed as approved on Dec 14. The building permit application is filed, not issued. An earlier project of 127 homes was approved in 2017 and stalled after its foundation was dug; the packet says the site has been an open pit for six years.",
+      "timeline": [
+        {
+          "date": "2017",
+          "event": "The Planning Commission approves an earlier project with 127 homes (Motions 20015 and 20016)."
+        },
+        {
+          "date": "2025-08-12",
+          "event": "The current project is filed with the Planning Department (2025-007399PRJ)."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "The Planning Department issues a general plan evaluation, the project's environmental review."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "The Planning Commission approves the 21-story project with 273 homes (Motion 22001)."
+        }
+      ],
+      "nextMilestone": "A building permit: the application (202512010589) was still filed, not issued, on Dec 30, 2026.",
+      "summary": "A 21-story rental building approved for 5th Street between Shipley and Clara streets, with 273 homes, 42 of them affordable. The site has been an excavated pit since an earlier, smaller project stalled. The Planning Commission approved the new one unanimously in December 2026.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3753, the nine lots the Dec 3, 2026 approval names; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the approved plans are in the Planning Commission packet and could be traced later.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2025-007399PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2025-007399CUA",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2025-007399ENV",
+        "https://data.sfgov.org/resource/6jgi-cpb4.json?case_no=2025-007399PRJ",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202512010589",
+        "https://citypln-m-extnl.sfgov.org/Commissions/CPC/12_3_2026/Commission%20Packet/2025-007399CUA.pdf",
+        "https://citypln-m-extnl.sfgov.org/Commissions/CPC/12_17_2026/Commission%20Packet/20261203_cpc_min.pdf",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the final home count: 273 in the approval, 272 in the building permit application",
+        "the building's exact height: about 250 ft in the approval, 255 and 257 ft in earlier records"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "developer": "DM Development.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "85-west-portal",
+      "name": "85 West Portal Avenue",
+      "aliases": [
+        "West Portal theater site"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4663,
+        37.7398
+      ],
+      "camera": {
+        "center": [
+          -122.4663,
+          37.7398
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.58,
+      "acresNote": "No site area is given in the records read. The three lots the preliminary applications name come to about 25,320 sq ft (0.58 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 172,
+        "affordableHomes": 26,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": 6965,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A mixed-use building with 172 homes, 26 of them affordable (13 for very low-income and 13 for moderate-income households), about 6,965 sq ft of ground-floor retail and 89 parking spaces below ground. It would replace a vacant movie theater, temporarily used by a social service organization, and shops on West Portal Avenue, using the state density bonus for a 100% increase (2026-007785PPS and 2026-007786PPS)."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "proposed",
+      "stageNote": "Preliminary filings only. Two preliminary applications were filed on Aug 31, 2026: one to fix the planning standards as of Aug 30, 2026, recorded as accepted, and one as notice of intent to apply under the state's streamlined approval law (SB 423), under review. Each says it \"is not a development application\". An earlier application for 64 homes on the theater lot alone was withdrawn the same day.",
+      "timeline": [
+        {
+          "date": "2026-07-01",
+          "event": "An application for 64 homes on the theater lot is filed (2026-000038PRJ)."
+        },
+        {
+          "date": "2026-08-31",
+          "event": "That application is withdrawn, and two preliminary applications for 172 homes on three lots are filed (2026-007785PPS and 2026-007786PPS)."
+        }
+      ],
+      "nextMilestone": "A development application to the Planning Department; no date published.",
+      "summary": "A proposal for 172 homes, 26 of them affordable, over shops on West Portal Avenue, in place of a vacant movie theater and storefronts. It grew from a 64-home plan for the theater lot alone, withdrawn in August 2026. Only preliminary filings have been made, signalling an application under the state's streamlined approval law.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 2979A lots 012A, 019 and 024A, the lots the preliminary applications name; about 0.58 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the records read carry no plans and give no height.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-007785PPS",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-007786PPS",
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2026-000038PRJ",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "the developer and property owner: the records name only the applicant, Nick Roosevelt of J. Abrams Law, P.C.",
+        "the plans, the height and the number of stories"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "developer": "DM Development.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "2670-geary",
+      "name": "2670 Geary Boulevard",
+      "aliases": [
+        "Lucky Penny site"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4475,
+        37.7828
+      ],
+      "camera": {
+        "center": [
+          -122.4475,
+          37.7828
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.29,
+      "acresNote": "The Planning Commission's Sept 7, 2017 packet gives a lot area of 12,730 sq ft (0.29 acres).",
+      "program": {
+        "homes": 101,
+        "affordableHomes": null,
+        "affordablePct": null,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "An eight-story building with 101 homes over about 1,756 sq ft of ground-floor commercial space, replacing the vacant one-story building that was the Lucky Penny restaurant (2014-002181PRJ). The Planning Commission approved it in 2017 with 95 homes and 16 parking spaces; the building permit application of October 2019, like the current project record, has 101 homes. The zoning district created for it calls for a combination of low-income, moderate-income and market-rate homes, but the records read don't give the numbers."
+      },
+      "developer": null,
+      "publicPartners": [
+        "San Francisco Planning Department"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved in 2017 and not built. The Planning Commission approved the conditional use on Nov 30, 2017 (Motion 20065), and the Geary-Masonic Special Use District that allows it closed as approved in May 2018. A building permit application filed on Oct 23, 2019 hasn't been issued. The records read don't say whether the 2017 approval has been extended.",
+      "timeline": [
+        {
+          "date": "2015-05-15",
+          "event": "The project is filed with the Planning Department (2014-002181PRJ)."
+        },
+        {
+          "date": "2017-11-30",
+          "event": "The Planning Commission approves an eight-story building with 95 homes (Motion 20065)."
+        },
+        {
+          "date": "2018-05-10",
+          "event": "The Geary-Masonic Special Use District records close as approved (2014-002181PCA and MAP)."
+        },
+        {
+          "date": "2019-10-23",
+          "event": "A building permit application is filed for 101 homes (201910235331)."
+        }
+      ],
+      "nextMilestone": "A building permit: the application filed in October 2019 was still not issued on Dec 30, 2026.",
+      "summary": "An eight-story building with about 100 homes approved for the former Lucky Penny restaurant at Geary Boulevard and Masonic Avenue. The Planning Commission approved it in 2017 and the city created a zoning district for it, but its building permit, applied for in 2019, hasn't been issued.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 1071 lot 003, the lot the project record names; about 0.29 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the plans read are an earlier 10-story design from September 2017, not the eight-story building approved that November.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2014-002181PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2014-002181CUA",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2014-002181PCA",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2014-002181MAP",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=201910235331",
+        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/20171130_cal_min.pdf",
+        "https://sfplanning.s3.amazonaws.com/commissions/cpcpackets/2014-002181CUA.pdf",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "whether the 2017 approval is still in force",
+        "the home count: 95 in the 2017 approval, 101 in the project record and the 2019 permit application",
+        "the number of affordable homes: the project record lists none, though the special use district requires some",
+        "the current owner and developer"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "developer": "Presidio Bay, which plans to revive the project, called The Laurel, in 2027.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
+    },
+    {
+      "id": "1939-market",
+      "name": "1939 Market Street",
+      "aliases": [
+        "1961 Market Street"
+      ],
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "subregion": "San Francisco",
+      "category": "buildings",
+      "approxCenter": [
+        -122.4254,
+        37.7699
+      ],
+      "camera": {
+        "center": [
+          -122.4254,
+          37.7699
+        ],
+        "zoom": 16.6,
+        "pitch": 55,
+        "bearing": -45
+      },
+      "acres": 0.28,
+      "acresNote": "No site area is given in the records read. The merged lot comes to about 12,040 sq ft (0.28 acres) in DataSF's parcel map.",
+      "program": {
+        "homes": 187,
+        "affordableHomes": 187,
+        "affordablePct": 100,
+        "officeLabSqft": null,
+        "commercialSqftTotal": null,
+        "retailSqft": null,
+        "hotelKeys": null,
+        "openSpaceAcres": null,
+        "notes": "A 15-story building with 187 affordable apartments for seniors (studios, one-bedrooms and two-bedrooms), some reserved for seniors who have been homeless, for households earning 15% to 60% of area median income, with a ground-floor commercial space, bicycle parking and no car parking (2022-009171PRJ)."
+      },
+      "developer": "Mercy Housing 109, L.P.",
+      "publicPartners": [
+        "San Francisco Planning Department",
+        "Mayor's Office of Housing and Community Development"
+      ],
+      "stage": "entitled",
+      "stageNote": "Approved and permitted; the records don't yet show demolition or construction under way. The city issued the building permit on Oct 13, 2023. On Nov 25, 2026 it issued the permits to remove asbestos from the existing two-story building and demolish it; permits for the shoring and the tower crane's foundation are filed.",
+      "timeline": [
+        {
+          "date": "2022-09-20",
+          "event": "The project is filed with the Planning Department (2022-009171PRJ)."
+        },
+        {
+          "date": "2023-05-31",
+          "event": "The Planning Department closes the project record as approved."
+        },
+        {
+          "date": "2023-10-13",
+          "event": "The city issues the building permit (202211045959)."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "The city issues the demolition permit for the existing building (202605080916)."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "A permit application is filed for the tower crane's foundation (202612031491)."
+        }
+      ],
+      "nextMilestone": "Demolition of the existing building, permitted on Nov 25, 2026, then the shoring and foundation permits.",
+      "summary": "A 15-story building of 187 affordable apartments for seniors at Market Street and Duboce Avenue, on city-owned land that Mercy Housing will lease. The building permit was issued in 2023, and the city cleared the existing building for demolition in November 2026.",
+      "massingNotes": "Boundary: DataSF parcels (acdm-wktn, ODC-PDDL), block 3501 lot 015, created in 2025 from the two lots the project record names; about 0.28 acres; official (pipeline/bam_pipeline/sites/boundary_sf_dec_2026_sites.py). No massing is drawn: the approved plans weren't reachable.",
+      "officialLinks": [],
+      "sources": [
+        "https://data.sfgov.org/resource/qvu5-m3a2.json?record_id=2022-009171PRJ",
+        "https://data.sfgov.org/resource/y673-d69b.json?record_id=2025-000502FED",
+        "https://data.sfgov.org/resource/6jgi-cpb4.json?case_no=2022-009171PRJ",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202211045959",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202605080916",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202608196826",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202612031491",
+        "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202611251224",
+        "https://data.sf.gov/d/acdm-wktn"
+      ],
+      "verify": [
+        "whether demolition has begun: the permit was issued on Nov 25, 2026",
+        "the building's height in feet and the approved plans"
+      ],
+      "lastVerified": "2026-12-30",
+      "reported": {
+        "note": "Reported by the press but not confirmed by an official source; held out of the map until one does.",
+        "timeline": "The Chronicle lists 187 affordable homes in Upper Market among projects set to break ground in 2027.",
+        "sources": [
+          "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php"
+        ]
+      }
     }
   ]
 }

@@ -3,6 +3,29 @@
 Data changes to `data/projects.json` and other project facts, newest first. Each entry
 says what changed, why and against which source. Code changes live in git history.
 
+## 2026-12-30 (thirteen San Francisco housing projects)
+
+Matthew asked to add the projects in a Dec 29, 2026 Chronicle article that weren't on the map. The article was used only
+to find them; every fact shown comes from Planning Department records, Planning Commission minutes and packets, and
+building permits (`docs/official-research/candidates-sf-housing-2026-12-30.md`). What only the article says is in each
+record's `reported` field. All are boundary only, from DataSF parcels. They are single buildings below the usual size
+bar, added by request. The map now has 118 projects.
+
+- **2550-taylor** (new, buildings): proposed. 344 homes. 1.5 acres.
+- **1301-van-ness** (new, buildings): in entitlement. 443 homes. 0.46 acres.
+- **95-hawthorne** (new, buildings): proposed. 291 homes. 0.39 acres.
+- **88-first-street** (new, buildings): proposed. 181 homes. 0.2 acres.
+- **428-3rd-street** (new, buildings): proposed. Home count unconfirmed. 0.23 acres.
+- **180-hawthorne** (new, buildings): entitled. 320 homes. 0.25 acres.
+- **598-bryant** (new, buildings): in entitlement. 395 homes. 0.41 acres.
+- **1111-sutter** (new, buildings): under construction. 303 homes. 0.72 acres.
+- **321-florida** (new, buildings): entitled. 168 homes. 0.46 acres.
+- **360-5th-street** (new, buildings): entitled. 273 homes. 0.58 acres.
+- **85-west-portal** (new, buildings): proposed. 172 homes. 0.58 acres.
+- **2670-geary** (new, buildings): entitled. 101 homes. 0.29 acres.
+- **1939-market** (new, buildings): entitled. 187 homes. 0.28 acres.
+- **oceanwide-center**: a note that the First at Mission site overlaps its outline. Not re-checked, so its date is unchanged.
+
 ## 2026-12-05 (what changed since the Nov 23 update)
 
 A pass over all 105 projects for anything new since their last check, starting with hearings and deadlines that had
